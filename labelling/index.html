@@ -1,0 +1,714 @@
+<title>Vetting Desk Labels</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: registry desk. Company list on the left, the record in the middle, the label sheet pinned on the right. Stacks on narrow screens. */
+:root {
+  --bg: #f4f6f6;
+  --panel: #ffffff;
+  --ink: #18242a;
+  --muted: #5b6b72;
+  --line: #d8e0e2;
+  --accent: #1f5f66;
+  --accent-soft: #e2eff0;
+  --warn: #9a5b00;
+  --warn-soft: #fbefdc;
+  --bad: #a3302a;
+  --bad-soft: #f8e3e1;
+  --good: #2f6b3a;
+  --good-soft: #e3f1e5;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-head: "IBM Plex Sans Condensed", "IBM Plex Sans", system-ui, sans-serif;
+  --font-num: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11181b; --panel: #172126; --ink: #e3eaec; --muted: #93a4ab; --line: #2a383e;
+    --accent: #6fb7bf; --accent-soft: #1d3236; --warn: #e3a54a; --warn-soft: #33281a;
+    --bad: #ee8a83; --bad-soft: #3a2121; --good: #8fcf99; --good-soft: #1d3221; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11181b; --panel: #172126; --ink: #e3eaec; --muted: #93a4ab; --line: #2a383e;
+  --accent: #6fb7bf; --accent-soft: #1d3236; --warn: #e3a54a; --warn-soft: #33281a;
+  --bad: #ee8a83; --bad-soft: #3a2121; --good: #8fcf99; --good-soft: #1d3221; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 14px; line-height: 1.5; }
+.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 40px; max-width: 1500px; margin: 0 auto; }
+h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; margin: 0; }
+h1 { font-size: 1.5rem; font-weight: 600; }
+h2 { font-size: 1.15rem; font-weight: 600; }
+h3 { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.num, td.n, th.n { font-family: var(--font-num); font-variant-numeric: tabular-nums; }
+header.top { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; justify-content: space-between; margin-bottom: 16px; }
+.brief { color: var(--muted); max-width: 70ch; margin: 4px 0 0; }
+.progress { font-family: var(--font-num); color: var(--accent); font-weight: 500; white-space: nowrap; }
+.status-line { font-size: 0.85rem; color: var(--muted); margin-top: 2px; }
+.status-line.err { color: var(--bad); }
+
+.grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+@media (min-width: 760px) { .grid { grid-template-columns: 210px minmax(0, 1fr); } .sheet { grid-column: 2; } }
+@media (min-width: 1180px) { .grid { grid-template-columns: 210px minmax(0, 1fr) 330px; } .sheet { grid-column: 3; grid-row: 1; } }
+
+nav.list { display: none; }
+@media (min-width: 760px) { nav.list { display: flex; flex-direction: column; gap: 2px; position: sticky; top: env(safe-area-inset-top, 0px); align-self: start; max-height: 100vh; overflow-y: auto; padding-top: 4px; } .picker { display: none; } }
+nav.list button { all: unset; cursor: pointer; display: grid; grid-template-columns: 14px minmax(0, 1fr); gap: 8px; align-items: center; padding: 7px 10px; border-radius: 6px; color: var(--ink); }
+nav.list button:hover { background: var(--accent-soft); }
+nav.list button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+nav.list button[aria-current="true"] { background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); }
+nav.list .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.86rem; }
+nav.list .id { display: block; font-family: var(--font-num); font-size: 0.72rem; color: var(--muted); }
+.dot { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--muted); }
+.dot.done { background: var(--accent); border-color: var(--accent); }
+.picker { display: flex; gap: 8px; align-items: center; }
+.picker select { flex: 1; min-width: 0; font: inherit; padding: 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+
+.record { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 20px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+.rec-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+.rec-head .sub { color: var(--muted); margin-top: 2px; }
+.rec-head .regno { font-family: var(--font-num); color: var(--muted); }
+.kv { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px 20px; margin-top: 10px; }
+.kv div { min-width: 0; }
+.kv dt { font-size: 0.75rem; color: var(--muted); }
+.kv dd { margin: 0; overflow-wrap: anywhere; }
+.chip { display: inline-block; font-size: 0.75rem; font-weight: 500; padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+.chip.bad { background: var(--bad-soft); color: var(--bad); }
+.chip.warn { background: var(--warn-soft); color: var(--warn); }
+section.block { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.tbl { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+th, td { padding: 6px 10px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+th { font-weight: 500; color: var(--muted); background: var(--bg); font-size: 0.78rem; }
+td.n, th.n { text-align: right; }
+tr.group td { background: var(--bg); color: var(--muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; padding-top: 8px; }
+td.neg { color: var(--bad); }
+.empty { color: var(--muted); font-style: italic; margin: 0; }
+details summary { cursor: pointer; color: var(--accent); font-size: 0.85rem; }
+
+.sheet { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px; display: flex; flex-direction: column; gap: 16px; align-self: start; min-width: 0; }
+@media (min-width: 1180px) { .sheet { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); max-height: calc(100vh - 24px); overflow-y: auto; } }
+fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+legend { font-weight: 600; margin-bottom: 6px; padding: 0; }
+.seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.seg input { position: absolute; opacity: 0; pointer-events: none; }
+.seg label { text-align: center; padding: 8px 6px; border: 1px solid var(--line); border-radius: 6px; cursor: pointer; font-weight: 500; }
+.seg input:focus-visible + label { outline: 2px solid var(--accent); outline-offset: 1px; }
+.seg input[value="yes"]:checked + label { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); }
+.seg input[value="no"]:checked + label { background: var(--good-soft); border-color: var(--good); color: var(--good); }
+.seg input[value="unsure"]:checked + label { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); }
+.checks label { display: flex; gap: 8px; align-items: flex-start; font-size: 0.88rem; cursor: pointer; }
+.checks input { margin-top: 3px; accent-color: var(--accent); }
+.hint { font-size: 0.8rem; color: var(--muted); margin: 0; }
+textarea { font: inherit; width: 100%; min-height: 76px; padding: 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); resize: vertical; }
+textarea:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+button.primary, button.ghost { font: inherit; font-weight: 600; padding: 9px 16px; border-radius: 6px; cursor: pointer; border: 1px solid var(--accent); }
+button.primary { background: var(--accent); color: var(--panel); }
+button.ghost { background: transparent; color: var(--accent); }
+button.primary:disabled { opacity: 0.5; cursor: not-allowed; }
+button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.saved-note { font-size: 0.82rem; color: var(--muted); }
+.timer { font-family: var(--font-num); font-size: 0.8rem; color: var(--muted); }
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 16px; flex-wrap: wrap; }
+.tabs button { all: unset; cursor: pointer; padding: 8px 14px; font-weight: 600; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.tabs button[aria-selected="true"] { color: var(--accent); border-bottom-color: var(--accent); }
+.tabs button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pair { display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 900px) { .pair { grid-template-columns: 1fr 1fr; } }
+.summary-card { border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; min-width: 0; background: var(--bg); }
+.summary-card h3 { margin-bottom: 8px; color: var(--accent); }
+.summary-card p { margin: 0 0 8px; }
+.summary-card ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+.gate { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+details.full > summary { font-weight: 600; }
+details.full[open] > summary { margin-bottom: 14px; }
+.inner-record { display: flex; flex-direction: column; gap: 22px; }
+@media (prefers-reduced-motion: no-preference) { nav.list button, .seg label { transition: background-color 0.12s, border-color 0.12s; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Vetting Desk Labels</h1>
+      <p class="brief" id="brief">Read each record the way an analyst on the vetting team would, then decide whether the company is worth a closer look and note what a summary must tell you. Label before you read any generated summaries.</p>
+      <div class="status-line" id="status">Loading records…</div>
+    </div>
+    <div class="progress" id="progress">0 / 15 labelled</div>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Steps">
+    <button type="button" role="tab" id="tab-label" aria-selected="true">1 · Label records</button>
+    <button type="button" role="tab" id="tab-compare" aria-selected="false">2 · Compare summaries</button>
+  </div>
+
+  <div class="picker" id="picker-wrap">
+    <label for="picker" class="hint">Company</label>
+    <select id="picker"></select>
+  </div>
+
+  <div class="grid">
+    <nav class="list" id="list" aria-label="Companies to label"></nav>
+    <article class="record" id="record" aria-live="polite">
+      <p class="empty">Loading the 15 sample records…</p>
+    </article>
+    <form class="sheet" id="sheet" novalidate>
+      <div>
+        <h2>Your label</h2>
+        <div class="timer" id="timer">Reading time 0:00</div>
+      </div>
+      <fieldset>
+        <legend>Worth a closer look?</legend>
+        <div class="seg">
+          <input type="radio" name="closer" id="closer-yes" value="yes"><label for="closer-yes">Yes</label>
+          <input type="radio" name="closer" id="closer-no" value="no"><label for="closer-no">No</label>
+          <input type="radio" name="closer" id="closer-unsure" value="unsure"><label for="closer-unsure">Unsure</label>
+        </div>
+        <p class="hint">Yes means something in the record needs an analyst's attention before going further.</p>
+      </fieldset>
+      <fieldset class="checks" id="issues">
+        <legend>What drove your call?</legend>
+      </fieldset>
+      <fieldset>
+        <legend><label for="must">A summary must tell me…</label></legend>
+        <textarea id="must" placeholder="e.g. Pending winding-up petition filed 2025 against the company, claim RM 1.2m"></textarea>
+      </fieldset>
+      <fieldset>
+        <legend><label for="mustnot">A summary must not say or imply…</label></legend>
+        <textarea id="mustnot" placeholder="e.g. That litigation is a risk — every case has the company as plaintiff"></textarea>
+      </fieldset>
+      <div class="actions">
+        <button type="submit" class="primary" id="save">Save and next</button>
+        <button type="button" class="ghost" id="skip">Skip</button>
+        <span class="saved-note" id="saved-note"></span>
+      </div>
+    </form>
+    <form class="sheet" id="cmp-sheet" novalidate hidden>
+      <div>
+        <h2>Your pick</h2>
+        <p class="hint">The two summaries come from different versions of the system, in random order. Read the record below them if you need to check a fact.</p>
+      </div>
+      <fieldset>
+        <legend>Which would you rather read first?</legend>
+        <div class="seg">
+          <input type="radio" name="pick" id="pick-a" value="A"><label for="pick-a">A</label>
+          <input type="radio" name="pick" id="pick-b" value="B"><label for="pick-b">B</label>
+          <input type="radio" name="pick" id="pick-same" value="same"><label for="pick-same">No difference</label>
+        </div>
+      </fieldset>
+      <fieldset class="checks">
+        <legend>Errors you spotted</legend>
+        <label for="err-a"><input type="checkbox" id="err-a"><span>A says something wrong or misleading</span></label>
+        <label for="err-b"><input type="checkbox" id="err-b"><span>B says something wrong or misleading</span></label>
+      </fieldset>
+      <fieldset>
+        <legend><label for="why">Why?</label></legend>
+        <textarea id="why" placeholder="e.g. B leads with the winding-up petition; A buries it under the financials"></textarea>
+      </fieldset>
+      <div class="actions">
+        <button type="submit" class="primary" id="cmp-save">Save and next</button>
+        <button type="button" class="ghost" id="cmp-skip">Skip</button>
+        <span class="saved-note" id="cmp-note"></span>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(() => {
+  const ISSUES = [
+    ["insolvency", "Winding up or insolvency signals"],
+    ["litigation_against", "Litigation against the company"],
+    ["audit", "Audit opinion problem"],
+    ["losses_cash", "Losses or negative cash flow"],
+    ["balance_sheet", "Weak balance sheet (equity, debt, liquidity)"],
+    ["decline", "Revenue decline"],
+    ["control_change", "Recent change in directors or ownership"],
+    ["ownership_structure", "Corporate or layered ownership"],
+    ["data_gaps", "Missing or old financials"],
+    ["name_change", "Recent name change"],
+    ["looks_fine", "Nothing material: looks sound"],
+    ["other", "Other (say below)"],
+  ];
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, attrs = {}, text) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (k === "class") n.className = v; else n.setAttribute(k, v);
+    }
+    if (text !== undefined && text !== null) n.textContent = String(text);
+    return n;
+  };
+
+  let records = [];
+  let labels = {};
+  let current = 0;
+  let db = null;
+  let shownAt = Date.now();
+  let carried = 0;
+  let mode = "label";
+  let pairs = null;
+  let prefs = {};
+  let showEarly = false;
+  const BRIEF = {
+    label: "Read each record the way an analyst on the vetting team would, then decide whether the company is worth a closer look and note what a summary must tell you. Label before you read any generated summaries.",
+    compare: "Two summaries of the same company from different versions of the system, shown in random order. Pick the one you would rather read first when deciding whether to look closer.",
+  };
+  const labelledCount = () => records.filter((r) => labels[r.registrationNumber]).length;
+
+  const rm = (v) => (v === null || v === undefined) ? "–" : (v < 0 ? "−" : "") + "RM " + Math.abs(Math.round(v)).toLocaleString("en-MY");
+  const pct = (v) => (v === null || v === undefined) ? "–" : (v * 100).toFixed(1) + "%";
+  const times = (v) => (v === null || v === undefined) ? "–" : v.toFixed(2) + "×";
+  const days = (v) => (v === null || v === undefined) ? "–" : Math.round(v) + " d";
+  const fmtDate = (s) => {
+    const d = new Date(s + "T00:00:00");
+    return isNaN(d) ? s : d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+  };
+
+  // Issue checkboxes
+  for (const [key, text] of ISSUES) {
+    const id = "issue-" + key;
+    const lab = el("label", { for: id });
+    const box = el("input", { type: "checkbox", id, value: key });
+    lab.append(box, el("span", {}, text));
+    $("issues").append(lab);
+  }
+
+  function setStatus(msg, isErr) {
+    $("status").textContent = msg;
+    $("status").classList.toggle("err", !!isErr);
+  }
+
+  function renderNav() {
+    const nav = $("list");
+    nav.replaceChildren();
+    const sel = $("picker");
+    sel.replaceChildren();
+    const store = mode === "label" ? labels : prefs;
+    const doneWord = mode === "label" ? "labelled" : "compared";
+    records.forEach((r, i) => {
+      const done = !!store[r.registrationNumber];
+      const b = el("button", { type: "button", "aria-current": i === current ? "true" : "false" });
+      b.append(el("span", { class: "dot" + (done ? " done" : ""), "aria-hidden": "true" }));
+      const t = el("span", { class: "nm" });
+      t.append(document.createTextNode(r.profile.companyName));
+      t.append(el("span", { class: "id" }, r.registrationNumber + (done ? " · " + doneWord : "")));
+      b.append(t);
+      b.addEventListener("click", () => go(i));
+      nav.append(b);
+      const o = el("option", { value: String(i) }, (done ? "✓ " : "") + r.profile.companyName);
+      if (i === current) o.selected = true;
+      sel.append(o);
+    });
+    const n = records.filter((r) => store[r.registrationNumber]).length;
+    $("progress").textContent = n + " / " + records.length + " " + doneWord;
+  }
+
+  function table(headers, rows, numericCols = []) {
+    const wrap = el("div", { class: "tbl" });
+    const t = el("table");
+    const thead = el("thead");
+    const hr = el("tr");
+    headers.forEach((h, i) => hr.append(el("th", { class: numericCols.includes(i) ? "n" : "" }, h)));
+    thead.append(hr);
+    const tb = el("tbody");
+    rows.forEach((row) => {
+      const tr = el("tr");
+      row.forEach((cell, i) => {
+        if (cell instanceof Node) { const td = el("td"); td.append(cell); tr.append(td); }
+        else tr.append(el("td", { class: numericCols.includes(i) ? "n" : "" }, cell));
+      });
+      tb.append(tr);
+    });
+    t.append(thead, tb);
+    wrap.append(t);
+    return wrap;
+  }
+
+  function renderRecord(box = $("record")) {
+    const r = records[current];
+    const p = r.profile;
+    box.replaceChildren();
+
+    // Head
+    const head = el("div", { class: "rec-head" });
+    const left = el("div");
+    left.append(el("h2", {}, p.companyName));
+    left.append(el("div", { class: "sub" }, p.industry + " · " + p.state));
+    const right = el("div");
+    right.append(el("div", { class: "regno" }, r.registrationNumber));
+    const st = el("span", { class: "chip" }, p.status);
+    right.append(st);
+    head.append(left, right);
+    box.append(head);
+
+    // Profile
+    const prof = el("section", { class: "block" });
+    prof.append(el("h3", {}, "Overview"));
+    const dl = el("dl", { class: "kv" });
+    const kv = (k, v) => { const d = el("div"); d.append(el("dt", {}, k), el("dd", {}, v)); dl.append(d); };
+    kv("Nature of business", p.natureOfBusiness);
+    kv("Company type", p.companyType);
+    kv("Incorporated", fmtDate(p.incorporationDate));
+    kv("Share capital", rm(p.shareCapital));
+    kv("Former names", p.formerNames.length ? p.formerNames.map((f) => f.name + " (until " + fmtDate(f.changedOn) + ")").join("; ") : "None");
+    kv("Record as of", "31 Dec 2025");
+    prof.append(dl);
+    box.append(prof);
+
+    // People
+    const rel = r.relationships;
+    const ppl = el("section", { class: "block" });
+    ppl.append(el("h3", {}, "Directors"));
+    ppl.append(rel.directors.length
+      ? table(["Name", "Designation", "Appointed"], rel.directors.map((d) => [d.name, d.designation, fmtDate(d.appointedOn)]))
+      : el("p", { class: "empty" }, "No directors listed."));
+    ppl.append(el("h3", {}, "Shareholders"));
+    const dirNames = new Set(rel.directors.map((d) => d.name));
+    ppl.append(rel.shareholders.length
+      ? table(["Name", "Type", "Holding", "Details"], rel.shareholders.slice().sort((a, b) => b.percentage - a.percentage).map((s) => [
+          s.name,
+          s.type === "company" ? "Company" : (dirNames.has(s.name) ? "Individual (director)" : "Individual"),
+          s.percentage.toFixed(2) + "%",
+          s.type === "company" ? (s.registrationNumber || "") + (s.incorporatedIn ? " · " + s.incorporatedIn : "") : "",
+        ]), [2])
+      : el("p", { class: "empty" }, "No shareholders listed."));
+    box.append(ppl);
+
+    // Financials
+    const fin = el("section", { class: "block" });
+    fin.append(el("h3", {}, "Financials"));
+    const yrs = (r.financials && r.financials.years) || [];
+    if (!yrs.length) {
+      fin.append(el("p", { class: "empty" }, "No financial statements on record."));
+    } else {
+      const heads = [""].concat(yrs.map((y) => "FY" + y.financialYear + " (to " + fmtDate(y.financialYearEnd) + ")"));
+      const numCols = yrs.map((_, i) => i + 1);
+      const rows = [];
+      const group = (name) => rows.push({ group: name });
+      const line = (label, fn, fmt) => rows.push([label].concat(yrs.map((y) => { const v = fn(y); return { v, s: fmt(v) }; })));
+      group("Audit");
+      rows.push(["Auditor"].concat(yrs.map((y) => ({ s: y.audit.firm }))));
+      rows.push(["Opinion"].concat(yrs.map((y) => ({ s: y.audit.opinion }))));
+      group("Income statement");
+      const S = (k) => (y) => y.statements[k];
+      line("Revenue", S("revenue"), rm);
+      line("Gross profit", S("grossProfit"), rm);
+      line("Operating profit", S("operatingProfit"), rm);
+      line("Interest expense", S("interestExpense"), rm);
+      line("Profit after tax", S("profitAfterTax"), rm);
+      group("Balance sheet");
+      line("Cash", S("cash"), rm);
+      line("Trade receivables", S("tradeReceivables"), rm);
+      line("Current assets", S("currentAssets"), rm);
+      line("Total assets", S("totalAssets"), rm);
+      line("Current liabilities", S("currentLiabilities"), rm);
+      line("Borrowings", S("borrowings"), rm);
+      line("Total liabilities", S("totalLiabilities"), rm);
+      line("Total equity", S("totalEquity"), rm);
+      group("Cash flow");
+      line("Operating cash flow", S("operatingCashFlow"), rm);
+      line("Capital expenditure", S("capitalExpenditure"), rm);
+      line("Free cash flow", (y) => y.ratiosAndMetrics.liquidityAndCashFlow.freeCashFlow, rm);
+      line("Borrowings repaid", S("borrowingsRepaid"), rm);
+      group("Key ratios");
+      const R = (g, k) => (y) => (y.ratiosAndMetrics[g] || {})[k];
+      line("Gross margin", R("profitability", "grossProfitMargin"), pct);
+      line("Net margin", R("profitability", "netProfitMargin"), pct);
+      line("Quick ratio", R("liquidityAndCashFlow", "quickRatio"), times);
+      line("Cash ratio", R("liquidityAndCashFlow", "cashRatio"), times);
+      line("Liabilities / equity", R("capitalStructure", "leverageRatio"), times);
+      line("Interest cover", R("capitalStructure", "interestCoverageRatio"), times);
+      line("Debt service cover", R("capitalStructure", "debtServiceCoverageRatio"), times);
+      line("Days sales outstanding", R("operationalEfficiency", "daysSalesOutstanding"), days);
+      line("Cash conversion cycle", R("operationalEfficiency", "cashConversionCycle"), days);
+
+      const wrap = el("div", { class: "tbl" });
+      const t = el("table");
+      const hr = el("tr");
+      heads.forEach((h, i) => hr.append(el("th", { class: i ? "n" : "" }, h)));
+      const thead = el("thead"); thead.append(hr);
+      const tb = el("tbody");
+      for (const row of rows) {
+        const tr = el("tr");
+        if (row.group) { tr.className = "group"; tr.append(el("td", { colspan: String(heads.length) }, row.group)); tb.append(tr); continue; }
+        tr.append(el("td", {}, row[0]));
+        row.slice(1).forEach((c) => {
+          const td = el("td", { class: "n" + (typeof c.v === "number" && c.v < 0 ? " neg" : "") });
+          if (c.flag) td.append(el("span", { class: "chip warn" }, c.s)); else td.textContent = c.s;
+          tr.append(td);
+        });
+        tb.append(tr);
+      }
+      t.append(thead, tb);
+      wrap.append(t);
+      fin.append(wrap);
+
+      // All ratios, collapsed
+      const det = el("details");
+      det.append(el("summary", {}, "All ratios and metrics"));
+      const allRows = [];
+      const groups = Object.keys(yrs[0].ratiosAndMetrics);
+      for (const g of groups) {
+        for (const k of Object.keys(yrs[0].ratiosAndMetrics[g])) {
+          allRows.push([g + " · " + k].concat(yrs.map((y) => { const v = (y.ratiosAndMetrics[g] || {})[k]; return v === null || v === undefined ? "–" : (Math.abs(v) >= 1000 ? Math.round(v).toLocaleString("en-MY") : Number(v).toFixed(4)); })));
+        }
+      }
+      det.append(table(["Metric"].concat(yrs.map((y) => "FY" + y.financialYear)), allRows, yrs.map((_, i) => i + 1)));
+      fin.append(det);
+    }
+    box.append(fin);
+
+    // Litigation
+    const lit = el("section", { class: "block" });
+    lit.append(el("h3", {}, "Litigation"));
+    const cases = (r.litigation && r.litigation.cases) || [];
+    if (!cases.length) lit.append(el("p", { class: "empty" }, "No court cases on record."));
+    else {
+      lit.append(table(["Case", "Company is", "Type", "Court", "Filed", "Status", "Claim"],
+        cases.slice().sort((a, b) => b.filedOn.localeCompare(a.filedOn)).map((c) => [
+          c.caseNumber,
+          c.role === "defendant" ? "Defendant" : "Plaintiff",
+          c.caseType, c.court, fmtDate(c.filedOn), c.status, rm(c.claimAmount),
+        ]), [6]));
+    }
+    box.append(lit);
+  }
+
+  // Summaries are model output: build them as DOM nodes (bold, bullets, paragraphs), never as HTML.
+  function inline(text, parent) {
+    text.split(/(\*\*[^*]+\*\*)/).forEach((part) => {
+      if (part.startsWith("**") && part.endsWith("**") && part.length > 4) parent.append(el("strong", {}, part.slice(2, -2)));
+      else if (part) parent.append(document.createTextNode(part));
+    });
+  }
+  function markdown(text) {
+    const frag = document.createDocumentFragment();
+    let list = null;
+    for (const raw of text.split("\n")) {
+      const line = raw.trim();
+      if (!line) { list = null; continue; }
+      const m = line.match(/^[-*]\s+(.*)$/);
+      if (m) {
+        if (!list) { list = el("ul"); frag.append(list); }
+        const li = el("li"); inline(m[1], li); list.append(li);
+      } else {
+        list = null;
+        const para = el("p"); inline(line, para); frag.append(para);
+      }
+    }
+    return frag;
+  }
+
+  async function renderCompare() {
+    const box = $("record");
+    box.replaceChildren();
+    const r = records[current];
+    if (labelledCount() < records.length && !showEarly) {
+      const gate = el("div", { class: "gate" });
+      gate.append(el("h2", {}, "Finish labelling first"));
+      gate.append(el("p", { class: "brief" }, "You've labelled " + labelledCount() + " of " + records.length + " companies. Seeing the generated summaries first could sway your labels, which are the ground truth for the evaluation."));
+      const btn = el("button", { type: "button", class: "ghost" }, "Show the summaries anyway");
+      btn.addEventListener("click", () => { showEarly = true; renderCompare(); });
+      gate.append(btn);
+      box.append(gate);
+      return;
+    }
+    if (!pairs) {
+      box.append(el("p", { class: "empty" }, "Loading summaries…"));
+      try {
+        const res = await fetch("compare.json");
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const list = await res.json();
+        pairs = Object.fromEntries(list.map((x) => [x.registrationNumber, x]));
+      } catch (err) {
+        box.replaceChildren(el("p", { class: "empty" }, "Couldn't load the summaries (" + err.message + "). Reload the page."));
+        return;
+      }
+      if (records[current] !== r || mode !== "compare") return;
+      box.replaceChildren();
+    }
+    const pair = pairs[r.registrationNumber];
+    const head = el("div", { class: "rec-head" });
+    const left = el("div");
+    left.append(el("h2", {}, r.profile.companyName));
+    left.append(el("div", { class: "sub" }, "Pair " + (current + 1) + " of " + records.length));
+    head.append(left, el("div", { class: "regno" }, r.registrationNumber));
+    box.append(head);
+    const grid = el("div", { class: "pair" });
+    for (const [label, text] of [["Summary A", pair.a], ["Summary B", pair.b]]) {
+      const card = el("section", { class: "summary-card" });
+      card.append(el("h3", {}, label));
+      card.append(markdown(text));
+      grid.append(card);
+    }
+    box.append(grid);
+    const det = el("details", { class: "full" });
+    det.append(el("summary", {}, "Full record, to check facts"));
+    const inner = el("div", { class: "inner-record" });
+    renderRecord(inner);
+    det.append(inner);
+    box.append(det);
+  }
+
+  function loadCmpForm() {
+    const p = prefs[records[current].registrationNumber] || {};
+    document.querySelectorAll('input[name="pick"]').forEach((i) => { i.checked = i.value === p.pick; });
+    $("err-a").checked = !!p.errorA;
+    $("err-b").checked = !!p.errorB;
+    $("why").value = p.why || "";
+    $("cmp-note").textContent = p.savedAt ? "Saved " + new Date(p.savedAt).toLocaleString() : "";
+  }
+
+  function setMode(next) {
+    mode = next;
+    $("tab-label").setAttribute("aria-selected", String(mode === "label"));
+    $("tab-compare").setAttribute("aria-selected", String(mode === "compare"));
+    $("sheet").hidden = mode !== "label";
+    $("cmp-sheet").hidden = mode !== "compare";
+    $("brief").textContent = BRIEF[mode];
+    go(current);
+  }
+  $("tab-label").addEventListener("click", () => setMode("label"));
+  $("tab-compare").addEventListener("click", () => setMode("compare"));
+
+  function loadForm() {
+    const r = records[current];
+    const l = labels[r.registrationNumber] || {};
+    document.querySelectorAll('input[name="closer"]').forEach((i) => { i.checked = i.value === l.closerLook; });
+    document.querySelectorAll('#issues input').forEach((i) => { i.checked = (l.issues || []).includes(i.value); });
+    $("must").value = l.mustMention || "";
+    $("mustnot").value = l.mustNotSay || "";
+    carried = l.secondsSpent || 0;
+    shownAt = Date.now();
+    $("saved-note").textContent = l.savedAt ? "Saved " + new Date(l.savedAt).toLocaleString() : "";
+  }
+
+  function go(i) {
+    current = (i + records.length) % records.length;
+    renderNav();
+    if (mode === "label") { renderRecord(); loadForm(); }
+    else { renderCompare(); loadCmpForm(); }
+    try { localStorage.setItem("vd-current", String(current)); } catch (e) { /* storage unavailable */ }
+    const rec = $("record");
+    if (rec.getBoundingClientRect().top < 0) rec.scrollIntoView({ block: "start" });
+  }
+
+  function elapsed() {
+    return carried + Math.round((Date.now() - shownAt) / 1000);
+  }
+  setInterval(() => {
+    if (document.hidden || !records.length) return;
+    const s = elapsed();
+    $("timer").textContent = "Reading time " + Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+  }, 1000);
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) { carried = elapsed(); }
+    else { shownAt = Date.now(); }
+  });
+
+  $("picker").addEventListener("change", (e) => go(Number(e.target.value)));
+  $("skip").addEventListener("click", () => go(current + 1));
+  $("sheet").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const r = records[current];
+    const closer = (document.querySelector('input[name="closer"]:checked') || {}).value;
+    if (!closer) { $("saved-note").textContent = "Pick Yes, No or Unsure first."; return; }
+    const body = {
+      registrationNumber: r.registrationNumber,
+      closerLook: closer,
+      issues: Array.from(document.querySelectorAll('#issues input:checked')).map((i) => i.value),
+      mustMention: $("must").value.trim(),
+      mustNotSay: $("mustnot").value.trim(),
+      secondsSpent: elapsed(),
+      savedAt: new Date().toISOString(),
+    };
+    if (!db) { $("saved-note").textContent = "Saving needs the page open on claude.ai while signed in."; return; }
+    $("save").disabled = true;
+    $("saved-note").textContent = "Saving…";
+    try {
+      await db.collection("labels").doc(r.registrationNumber).set(body);
+      labels[r.registrationNumber] = body;
+      const next = records.findIndex((x, i) => i > current && !labels[x.registrationNumber]);
+      go(next === -1 ? (records.findIndex((x) => !labels[x.registrationNumber]) === -1 ? current : records.findIndex((x) => !labels[x.registrationNumber])) : next);
+      $("saved-note").textContent = "Saved " + r.profile.companyName + ".";
+    } catch (err) {
+      $("saved-note").textContent = "Couldn't save: " + ((err && err.message) || "unknown error") + ". Try again.";
+    } finally {
+      $("save").disabled = false;
+    }
+  });
+
+  $("cmp-skip").addEventListener("click", () => go(current + 1));
+  $("cmp-sheet").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const r = records[current];
+    const pick = (document.querySelector('input[name="pick"]:checked') || {}).value;
+    if (!pick) { $("cmp-note").textContent = "Pick A, B or No difference first."; return; }
+    if (!db) { $("cmp-note").textContent = "Saving needs the page open on claude.ai while signed in."; return; }
+    const body = {
+      registrationNumber: r.registrationNumber,
+      pick,
+      errorA: $("err-a").checked,
+      errorB: $("err-b").checked,
+      why: $("why").value.trim(),
+      labelledFirst: labelledCount() === records.length,
+      savedAt: new Date().toISOString(),
+    };
+    $("cmp-save").disabled = true;
+    $("cmp-note").textContent = "Saving…";
+    try {
+      await db.collection("prefs").doc(r.registrationNumber).set(body);
+      prefs[r.registrationNumber] = body;
+      const next = records.findIndex((x, i) => i > current && !prefs[x.registrationNumber]);
+      const first = records.findIndex((x) => !prefs[x.registrationNumber]);
+      go(next !== -1 ? next : (first !== -1 ? first : current));
+      $("cmp-note").textContent = "Saved your pick for " + r.profile.companyName + ".";
+    } catch (err) {
+      $("cmp-note").textContent = "Couldn't save: " + ((err && err.message) || "unknown error") + ". Try again.";
+    } finally {
+      $("cmp-save").disabled = false;
+    }
+  });
+
+  async function start() {
+    try {
+      const res = await fetch("sample.json");
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      records = await res.json();
+    } catch (err) {
+      setStatus("Couldn't load the records (" + err.message + "). Reload the page.", true);
+      return;
+    }
+    let saved = 0;
+    try { saved = Number(localStorage.getItem("vd-current")) || 0; } catch (e) { saved = 0; }
+    go(Math.min(saved, records.length - 1));
+    setStatus("Connecting to the label store…");
+
+    db = window.claude && window.claude.use ? await window.claude.use("db") : null;
+    if (!db) { setStatus("Labels can't be saved in this view. Open the page on claude.ai while signed in.", true); return; }
+    let loaded = false;
+    const t = setTimeout(() => { if (!loaded) setStatus("The label store isn't answering yet. Your saves will go through once it does.", true); }, 10000);
+    db.collection("labels").onSnapshot((snap) => {
+      const next = {};
+      snap.docs.forEach((d) => { if (d.exists) next[d.id] = d.data(); });
+      labels = next;
+      if (!snap.metadata.fromCache) { loaded = true; clearTimeout(t); setStatus("Labels save automatically to this page's store."); }
+      renderNav();
+      if (mode === "compare" && !showEarly && !pairs && labelledCount() === records.length) renderCompare();
+    }, (err) => {
+      clearTimeout(t);
+      setStatus("Lost the connection to the label store (" + err.code + "). Reload to reconnect.", true);
+    });
+    db.collection("prefs").onSnapshot((snap) => {
+      const next = {};
+      snap.docs.forEach((d) => { if (d.exists) next[d.id] = d.data(); });
+      prefs = next;
+      renderNav();
+    }, () => { /* the label listener above reports connection problems */ });
+  }
+  start();
+})();
+</script>

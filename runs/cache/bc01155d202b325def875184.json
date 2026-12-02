@@ -1,0 +1,50 @@
+{
+ "key": "bc01155d202b325def875184",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a senior analyst on a team that vets companies before choosing them as suppliers or project partners. You audit the short summaries the team reads first, to decide whether a company deserves a closer look. You are strict about accuracy and about whether the summary would lead a colleague to the right decision."
+   },
+   {
+    "role": "user",
+    "content": "Audit the summary below against the company's full record (JSON, as of 31 December 2025).\n\nReturn only JSON, in this shape:\n{\n  \"factual_errors\": [{\"claim\": \"...\", \"problem\": \"...\"}],\n  \"missed_issues\": [{\"issue\": \"...\", \"importance\": \"high|medium|low\"}],\n  \"overstated\": [{\"claim\": \"...\", \"problem\": \"...\"}],\n  \"scores\": {\"accuracy\": 1-5, \"coverage\": 1-5, \"calibration\": 1-5, \"clarity\": 1-5},\n  \"closer_look\": \"yes|no\",\n  \"closer_look_reason\": \"...\"\n}\n\nDefinitions:\n- factual_errors: statements the record contradicts or doesn't support: wrong numbers, years or direction (e.g. calling the company a defendant when it is the plaintiff), invented facts. Rounding to the stated precision is fine.\n- missed_issues: things in the record a vetting analyst needs for the closer-look decision that the summary leaves out. Only list what would change or materially inform the decision.\n- overstated: risks presented as more serious than the record supports, or non-issues presented as red flags.\n- accuracy: 5 no errors; 4 one minor slip; 3 one material error; 2 several errors; 1 misleading.\n- coverage: 5 nothing material missing; 3 one important issue missing; 1 the main issue is missing.\n- calibration: 5 emphasis matches severity; 3 some noise or underplaying; 1 alarm where none is due, or calm where alarm is due.\n- clarity: 5 an analyst gets the picture in 30 seconds; 1 hard to scan or vague.\n- closer_look: your own call from the full record: does this company deserve a closer look before the team works with it?\n\nSummary:\n<<<\n**Red flags:** No financial statements on record: size, profitability and solvency can't be judged (as of 31 Dec 2025).\n\n- **Business:** Management consulting for SMEs in Perak. Active private limited company incorporated on 15 Jan 2014, with a share capital of RM 500k.\n- **Finances:** No financial statements on record.\n- **People:** Controlled by its directors, who are also shareholders: Director 2 holds 58.7%, Director 3 holds 29.76%, and Director 1 holds 11.54%. Director 1 has been Managing Director since Apr 2021, Director 3 Executive Director since Mar 2018, and Director 2 a director since May 2024.\n- **Litigation:** None on record.\n- **Gaps:** Financial statements and historical performance data are missing.\n>>>\n\nRecord:\n```json\n{\n \"registrationNumber\": \"SYN-000302\",\n \"profile\": {\n  \"companyName\": \"Global Pacific Perunding Sdn. Bhd.\",\n  \"status\": \"Active\",\n  \"companyType\": \"Private limited company\",\n  \"incorporationDate\": \"2014-01-15\",\n  \"industry\": \"Professional Services\",\n  \"state\": \"Perak\",\n  \"natureOfBusiness\": \"Management consulting for SMEs\",\n  \"shareCapital\": 500000,\n  \"formerNames\": []\n },\n \"relationships\": {\n  \"directors\": [\n   {\n    \"name\": \"Director 1\",\n    \"designation\": \"Managing Director\",\n    \"appointedOn\": \"2021-04-15\"\n   },\n   {\n    \"name\": \"Director 2\",\n    \"designation\": \"Director\",\n    \"appointedOn\": \"2024-05-01\"\n   },\n   {\n    \"name\": \"Director 3\",\n    \"designation\": \"Executive Director\",\n    \"appointedOn\": \"2018-03-25\"\n   }\n  ],\n  \"shareholders\": [\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 1\",\n    \"percentage\": 11.54\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 3\",\n    \"percentage\": 29.76\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 2\",\n    \"percentage\": 58.7\n   }\n  ]\n },\n \"financials\": {\n  \"years\": []\n },\n \"litigation\": {\n  \"cases\": []\n }\n}\n```"
+   }
+  ],
+  "temperature": 0.0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "{\n  \"factual_errors\": [],\n  \"missed_issues\": [],\n  \"overstated\": [],\n  \"scores\": {\n    \"accuracy\": 5,\n    \"coverage\": 5,\n    \"calibration\": 5,\n    \"clarity\": 5\n  },\n  \"closer_look\": \"no\",\n  \"closer_look_reason\": \"The company has no financial statements on record at all, making it impossible to vet its solvency, profitability, or financial health, which is a disqualifying risk for a supplier or project partner.\"\n}",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3spis4SHd7vJZy7ogUfn8L8nYwvrP6waaVc0m6Yf2UtpqWb48PcCe9UYWJEVeS8kYYNKYiyKQgOJkz4tzufc260QjlVKEWfkIqXLJyiZ82Jwe5hf5lUaN4LvYQWlI66XvCJag6bBmbir6bUtk8zwvxbSguw+HHehWTpQulWQ7hfx+Simjrl0I84RDe8KWq3uLQ7PiDmQQJrm9dyd+c="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189644,
+  "id": "zK0Pa63mFMyPytMPtvPQGA",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 126,
+   "prompt_tokens": 1111,
+   "total_tokens": 1237
+  }
+ },
+ "text": "{\n  \"factual_errors\": [],\n  \"missed_issues\": [],\n  \"overstated\": [],\n  \"scores\": {\n    \"accuracy\": 5,\n    \"coverage\": 5,\n    \"calibration\": 5,\n    \"clarity\": 5\n  },\n  \"closer_look\": \"no\",\n  \"closer_look_reason\": \"The company has no financial statements on record at all, making it impossible to vet its solvency, profitability, or financial health, which is a disqualifying risk for a supplier or project partner.\"\n}",
+ "latency_s": 0.76,
+ "saved_at": "2026-12-02T05:34:04+0000"
+}

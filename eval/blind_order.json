@@ -1,0 +1,66 @@
+{
+ "seed": 20261202,
+ "balanced": "8 pairs show v3 as A, 7 show v1 as A",
+ "order": {
+  "SYN-000029": {
+   "A": "v3-checked",
+   "B": "v1-baseline"
+  },
+  "SYN-000217": {
+   "A": "v1-baseline",
+   "B": "v3-checked"
+  },
+  "SYN-000267": {
+   "A": "v3-checked",
+   "B": "v1-baseline"
+  },
+  "SYN-000282": {
+   "A": "v3-checked",
+   "B": "v1-baseline"
+  },
+  "SYN-000286": {
+   "A": "v3-checked",
+   "B": "v1-baseline"
+  },
+  "SYN-000381": {
+   "A": "v1-baseline",
+   "B": "v3-checked"
+  },
+  "SYN-000451": {
+   "A": "v1-baseline",
+   "B": "v3-checked"
+  },
+  "SYN-000545": {
+   "A": "v1-baseline",
+   "B": "v3-checked"
+  },
+  "SYN-000546": {
+   "A": "v3-checked",
+   "B": "v1-baseline"
+  },
+  "SYN-001085": {
+   "A": "v1-baseline",
+   "B": "v3-checked"
+  },
+  "SYN-001203": {
+   "A": "v1-baseline",
+   "B": "v3-checked"
+  },
+  "SYN-001212": {
+   "A": "v3-checked",
+   "B": "v1-baseline"
+  },
+  "SYN-001389": {
+   "A": "v3-checked",
+   "B": "v1-baseline"
+  },
+  "SYN-001569": {
+   "A": "v1-baseline",
+   "B": "v3-checked"
+  },
+  "SYN-001970": {
+   "A": "v3-checked",
+   "B": "v1-baseline"
+  }
+ }
+}
