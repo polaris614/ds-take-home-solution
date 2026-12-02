@@ -1,0 +1,47 @@
+{
+ "key": "dc8db0766d2ee4c0163c744e",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is the company's full record as JSON, as of 31 December 2025. Decide for yourself what counts as a red flag: anything that should make a vetting analyst look closer before working with this company.\n\n```json\n{\n \"registrationNumber\": \"SYN-000333\",\n \"profile\": {\n  \"companyName\": \"Gemilang Harmoni Enterprise Sdn. Bhd.\",\n  \"status\": \"Active\",\n  \"companyType\": \"Private limited company\",\n  \"incorporationDate\": \"1997-10-21\",\n  \"industry\": \"Retail\",\n  \"state\": \"Sarawak\",\n  \"natureOfBusiness\": \"Retail of textiles and baju kurung\",\n  \"shareCapital\": 5000000,\n  \"formerNames\": [\n   {\n    \"name\": \"Unity Industries Sdn. Bhd.\",\n    \"changedOn\": \"2025-09-03\"\n   }\n  ]\n },\n \"relationships\": {\n  \"directors\": [\n   {\n    \"name\": \"Director 1\",\n    \"designation\": \"Managing Director\",\n    \"appointedOn\": \"2014-04-06\"\n   },\n   {\n    \"name\": \"Director 2\",\n    \"designation\": \"Director\",\n    \"appointedOn\": \"2023-01-28\"\n   },\n   {\n    \"name\": \"Director 3\",\n    \"designation\": \"Director\",\n    \"appointedOn\": \"2010-08-09\"\n   }\n  ],\n  \"shareholders\": [\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 1\",\n    \"percentage\": 25.02\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 2\",\n    \"percentage\": 45.57\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 3\",\n    \"percentage\": 29.41\n   }\n  ]\n },\n \"financials\": {\n  \"years\": []\n },\n \"litigation\": {\n  \"cases\": []\n }\n}\n```"
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Recent company name change from Unity Industries Sdn. Bhd. on 2025-09-03.\n\n- **Business:** Gemilang Harmoni Enterprise Sdn. Bhd. is an active private limited company in Sarawak, incorporated on 1997-10-21, with a share capital of RM 5.0m, operating in retail (textiles and baju kurung).\n- **Finances:** No financial data provided.\n- **People:** Controlled by three individual shareholders (Shareholder/Director 1 at 25.0%, Director 2 at 45.6%, and Director 3 at 29.4%). Director 2 was appointed on 2023-01-28.\n- **Litigation:** None on record.\n- **Gaps:** The record contains no financial years, revenue, profit, or balance sheet figures.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqMBCqABAVjVB3vd/0r5qKODKvCW8NEI8Cql6vSWteHP3N7TFOEZXvmYLiiMV2LHQ+G+fwz9ssYIMfTZIgBMfNFeZNn6otIGMsKBM9yG+pAbQUa3cTqFexxwkMlyL1cQG2Q/6ag34JwtoFtg2kegOJfwq/oHy9/pwFwbu3IbRPRJKR8qqqGswKNqDYhcTPab2hFVl3Ac6/Sb44nKMbE13CWOe7DaSw=="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187875,
+  "id": "46YPa--dBMOeiLMPyPaHsAg",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 194,
+   "prompt_tokens": 863,
+   "total_tokens": 1057
+  }
+ },
+ "text": "**Red flags:** Recent company name change from Unity Industries Sdn. Bhd. on 2025-09-03.\n\n- **Business:** Gemilang Harmoni Enterprise Sdn. Bhd. is an active private limited company in Sarawak, incorporated on 1997-10-21, with a share capital of RM 5.0m, operating in retail (textiles and baju kurung).\n- **Finances:** No financial data provided.\n- **People:** Controlled by three individual shareholders (Shareholder/Director 1 at 25.0%, Director 2 at 45.6%, and Director 3 at 29.4%). Director 2 was appointed on 2023-01-28.\n- **Litigation:** None on record.\n- **Gaps:** The record contains no financial years, revenue, profit, or balance sheet figures.",
+ "latency_s": 0.94,
+ "saved_at": "2026-12-02T05:04:35+0000"
+}

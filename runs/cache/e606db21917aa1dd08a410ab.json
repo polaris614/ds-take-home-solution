@@ -1,0 +1,47 @@
+{
+ "key": "e606db21917aa1dd08a410ab",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Kirana Everbright Packaging Sdn. Bhd. (SYN-000476)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Manufacturing, Sarawak. Business: Manufacture of plastic packaging for food products.\n- Status: Active. Private limited company, incorporated 26 Nov 2005 (20 years before the record date).\n- Share capital RM 2.5m.\n\n## Directors and shareholders\n- 4 directors: Director 1 (Managing Director, since Feb 2017); Director 2 (Director, since Jun 2010); Director 3 (Executive Director, since May 2014); Director 4 (Director, since Nov 2024).\n- Shareholders: Sejahtera Holdings Sdn. Bhd. 100% (a company, SYN-009086, incorporated in Malaysia).\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 8, Unqualified; FY2023 Audit Firm 8, Unqualified; FY2024 Audit Firm 8, Unqualified.\n- Revenue: FY2022 RM 37.6m, FY2023 RM 30.3m, FY2024 RM 24.2m.\n- Gross profit: FY2022 RM 10.2m, FY2023 RM 8.1m, FY2024 RM 5.6m.\n- Operating profit: FY2022 RM 3.2m, FY2023 RM 1.6m, FY2024 RM 554k.\n- Profit after tax: FY2022 RM 2.2m, FY2023 RM 1.0m, FY2024 RM 269k.\n- Operating cash flow: FY2022 RM 3.1m, FY2023 RM 2.8m, FY2024 RM 1.4m.\n- Cash: FY2022 RM 2.3m, FY2023 RM 2.2m, FY2024 RM 2.1m.\n- Borrowings: FY2022 RM 5.7m, FY2023 RM 4.6m, FY2024 RM 3.6m.\n- Total liabilities: FY2022 RM 13.4m, FY2023 RM 8.4m, FY2024 RM 7.0m.\n- Total equity: FY2022 RM 10.8m, FY2023 RM 11.5m, FY2024 RM 11.7m.\n- Revenue change FY2022 to FY2024: -36%; latest year on year: -20%.\n- FY2024 ratios: gross margin 23.3%, net margin 1.1%, quick ratio 1.57x, liabilities/equity 0.60x, interest cover 2.76x, debt service cover 1.56x, days sales outstanding 62.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] Revenue fell 36% from FY2022 to FY2024 (RM 37.6m to RM 24.2m).\n\n## Context (not red flags)\n- 100% held by Sejahtera Holdings Sdn. Bhd. (SYN-009086); the people behind it are not in this record."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Revenue fell 36% from FY2022 to FY2024 (RM 37.6m to RM 24.2m).\n\n- **Business:** Manufactures plastic packaging for food products in Sarawak; active private limited company incorporated on 26 Nov 2005 (20 years old).\n- **Finances:** FY2024 revenue RM 24.2m (down 20.0% year on year), profit after tax RM 269k, and cash RM 2.1m against borrowings of RM 3.6m and total equity of RM 11.7m, with three consecutive years of unqualified audits.\n- **People:** Controlled 100% by corporate shareholder Sejahtera Holdings Sdn. Bhd. and managed by four directors, including a recent appointment in Nov 2024.\n- **Litigation:** None on record.\n- **Gaps:** The record does not identify the ultimate individuals behind the corporate shareholder.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3v58Bqvgjw+XC/nlzO9KYttMY3ezi31fLJtzAVIJbyeD8p31iVhakzFPkyCqRATqM5VHdBVfJMAu50VvUF4HR+PTNGxdEq2N0O/O12sQRAIrc3T3jcR7AzqSqO7uu8mRLVlp045MRgKm8CsvIcCrwsZZ0L7ww207VSGCPE1llaboqozi23QSPu27U/+rx/QgIOPAGssBukNMPzf5dk="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187659,
+  "id": "CqYPa-DHIa2OiLMPneSbqQg",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 221,
+   "prompt_tokens": 1328,
+   "total_tokens": 1549
+  }
+ },
+ "text": "**Red flags:** Revenue fell 36% from FY2022 to FY2024 (RM 37.6m to RM 24.2m).\n\n- **Business:** Manufactures plastic packaging for food products in Sarawak; active private limited company incorporated on 26 Nov 2005 (20 years old).\n- **Finances:** FY2024 revenue RM 24.2m (down 20.0% year on year), profit after tax RM 269k, and cash RM 2.1m against borrowings of RM 3.6m and total equity of RM 11.7m, with three consecutive years of unqualified audits.\n- **People:** Controlled 100% by corporate shareholder Sejahtera Holdings Sdn. Bhd. and managed by four directors, including a recent appointment in Nov 2024.\n- **Litigation:** None on record.\n- **Gaps:** The record does not identify the ultimate individuals behind the corporate shareholder.",
+ "latency_s": 1.27,
+ "saved_at": "2026-12-02T05:00:59+0000"
+}

@@ -1,0 +1,47 @@
+{
+ "key": "fa71af3730434cf47a069ae1",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Delima Pacific Academy Sdn. Bhd. (SYN-000282)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Education, Kuala Lumpur. Business: Professional training courses in accounting and finance.\n- Status: Active. Private limited company, incorporated 5 Jun 1991 (35 years before the record date).\n- Share capital RM 250k.\n\n## Directors and shareholders\n- 2 directors: Director 1 (Managing Director, since Jun 2012); Director 2 (Executive Director, since Jun 1993).\n- Shareholders: Director 1 57.42% (director); Director 2 42.58% (director).\n- Directors together hold 100.0%.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Mar 2024 (21 months before the record date).\n- Audit: FY2022 Audit Firm 4, Unqualified; FY2023 Audit Firm 4, Unqualified; FY2024 Audit Firm 4, Unqualified.\n- Revenue: FY2022 RM 25.1m, FY2023 RM 26.6m, FY2024 RM 27.5m.\n- Gross profit: FY2022 RM 13.5m, FY2023 RM 13.8m, FY2024 RM 14.5m.\n- Operating profit: FY2022 RM 2.2m, FY2023 RM 3.0m, FY2024 RM 2.8m.\n- Profit after tax: FY2022 RM 1.4m, FY2023 RM 2.0m, FY2024 RM 1.9m.\n- Operating cash flow: FY2022 RM 3.2m, FY2023 RM 3.4m, FY2024 RM 3.8m.\n- Cash: FY2022 RM 1.8m, FY2023 RM 783k, FY2024 RM 1.4m.\n- Borrowings: FY2022 RM 5.9m, FY2023 RM 6.2m, FY2024 RM 6.4m.\n- Total liabilities: FY2022 RM 10.1m, FY2023 RM 9.7m, FY2024 RM 9.7m.\n- Total equity: FY2022 RM 6.8m, FY2023 RM 8.2m, FY2024 RM 9.5m.\n- Revenue change FY2022 to FY2024: +10%; latest year on year: +3%.\n- FY2024 ratios: gross margin 52.8%, net margin 6.8%, quick ratio 1.80x, liabilities/equity 1.02x, interest cover 7.92x, debt service cover 3.32x, days sales outstanding 93.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- None.\n\n## Context (not red flags)\n- Latest accounts are for the year ended 31 Mar 2024; accounts for the following year would normally have been filed by the record date."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** None found in the record.\n\n- **Business:** Provides professional training courses in accounting and finance in Kuala Lumpur. Active private limited company incorporated on 5 Jun 1991, with share capital of RM 250k.\n- **Finances:** In FY2024, revenue reached RM 27.5m with a 3.4% YoY increase, operating profit was RM 2.8m, profit after tax was RM 1.9m, and total equity stood at RM 9.5m against RM 6.4m in borrowings.\n- **People:** Controlled by two directors who own 100.0% of shares: Director 1 holds 57.42% (since Jun 2012) and Director 2 holds 42.58% (since Jun 1993). No recent changes.\n- **Litigation:** None on record.\n- **Gaps:** Latest accounts are for the year ended 31 Mar 2024; accounts for the following year would normally have been filed by the record date.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3tvjdTfPzcPRs3MqnUcsDufBv37rL8eKBohFRyjkqtdByfgTSSa83qAsIqLfaaEyZlEFsN2ZzroV5M1xeNdgXeMzPV+zOCAvhbTgkDXMs37yy4sSzWUcxb58qVIJq8Une8jrXdv50XaK7GH5Rt/gJAKJKD5OxlfIt66mBTxKvqBJpgiPlstIdv7psg+gnNQ460yUC7wUjU+eMsGoj4="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187624,
+  "id": "56UPa_74H7nP5NoP_5LP8Qg",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 241,
+   "prompt_tokens": 1268,
+   "total_tokens": 1509
+  }
+ },
+ "text": "**Red flags:** None found in the record.\n\n- **Business:** Provides professional training courses in accounting and finance in Kuala Lumpur. Active private limited company incorporated on 5 Jun 1991, with share capital of RM 250k.\n- **Finances:** In FY2024, revenue reached RM 27.5m with a 3.4% YoY increase, operating profit was RM 2.8m, profit after tax was RM 1.9m, and total equity stood at RM 9.5m against RM 6.4m in borrowings.\n- **People:** Controlled by two directors who own 100.0% of shares: Director 1 holds 57.42% (since Jun 2012) and Director 2 holds 42.58% (since Jun 1993). No recent changes.\n- **Litigation:** None on record.\n- **Gaps:** Latest accounts are for the year ended 31 Mar 2024; accounts for the following year would normally have been filed by the record date.",
+ "latency_s": 0.95,
+ "saved_at": "2026-12-02T05:00:24+0000"
+}

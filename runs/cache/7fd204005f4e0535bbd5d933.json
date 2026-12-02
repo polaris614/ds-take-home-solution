@@ -1,0 +1,47 @@
+{
+ "key": "7fd204005f4e0535bbd5d933",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Gemilang Mega Systems Sdn. Bhd. (SYN-000546)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Technology, Pulau Pinang. Business: Software development for small business accounting.\n- Status: Active. Private limited company, incorporated 14 Dec 1994 (31 years before the record date).\n- Share capital RM 100k.\n\n## Directors and shareholders\n- 2 directors: Director 1 (Managing Director, since Oct 2007); Director 2 (Director, since Jan 2003).\n- Shareholders: Director 1 55.65% (director); Director 2 44.35% (director).\n- Directors together hold 100.0%.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Mar 2024 (21 months before the record date).\n- Audit: FY2022 Audit Firm 5, Unqualified; FY2023 Audit Firm 5, Unqualified; FY2024 Audit Firm 5, Unqualified.\n- Revenue: FY2022 RM 205m, FY2023 RM 222m, FY2024 RM 266m.\n- Gross profit: FY2022 RM 130m, FY2023 RM 151m, FY2024 RM 155m.\n- Operating profit: FY2022 -RM 24.9m, FY2023 -RM 5.0m, FY2024 RM 25.0m.\n- Profit after tax: FY2022 -RM 27.1m, FY2023 -RM 7.4m, FY2024 RM 16.8m.\n- Operating cash flow: FY2022 -RM 25.3m, FY2023 RM 3.1m, FY2024 RM 24.0m.\n- Cash: FY2022 RM 14.0m, FY2023 RM 10.6m, FY2024 RM 12.6m.\n- Borrowings: FY2022 RM 40.8m, FY2023 RM 44.2m, FY2024 RM 53.0m.\n- Total liabilities: FY2022 RM 85.5m, FY2023 RM 109m, FY2024 RM 140m.\n- Total equity: FY2022 RM 112m, FY2023 RM 105m, FY2024 RM 117m.\n- Revenue change FY2022 to FY2024: +30%; latest year on year: +20%.\n- FY2024 ratios: gross margin 58.4%, net margin 6.3%, quick ratio 1.35x, liabilities/equity 1.20x, interest cover 8.59x, debt service cover 2.38x, days sales outstanding 93.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- None.\n\n## Context (not red flags)\n- Back in profit in FY2024 (RM 16.8m) after losses in FY2022 (-RM 27.1m), FY2023 (-RM 7.4m).\n- Latest accounts are for the year ended 31 Mar 2024; accounts for the following year would normally have been filed by the record date."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** None found in the record.\n\n- **Business:** Software development for small business accounting in Pulau Pinang; active private limited company incorporated 14 Dec 1994 with share capital RM 100k.\n- **Finances:** FY2024 revenue reached RM 266m (+20% y-o-y) with a gross profit of RM 155m and operating profit of RM 25.0m. Profit after tax recovered to RM 16.8m, and operating cash flow was RM 24.0m, backed by RM 12.6m in cash, RM 53.0m in borrowings, and total equity of RM 117m.\n- **People:** Controlled entirely by two directors; Shareholder 1 holds 55.65% and Shareholder 2 holds 44.35%. No recent changes.\n- **Litigation:** None on record.\n- **Gaps:** Latest accounts are for the year ended 31 Mar 2024; accounts for the following year are missing.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3tWfr40OmDsZy6dOVqwBfDxRKhTxbefZH8Ncqu/Qx4GqSuplhU8/BnFJTqetAUdiceMt5kvMnfMPuO+N/DIMc1sygjPx0dWTH5k4jy4Dj1vjfgkY7r2sfl5sdihM8aWsvqoXWxlBj8xMFocjrg4x8cXJ+3+VmyuschLZnUnvfNU9MFwT0AvKmjenXakQAodqr9T8jmdA7RRPlxIMcU="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187679,
+  "id": "HqYPa5GMIdzUiLMPqOjd8Ak",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 242,
+   "prompt_tokens": 1330,
+   "total_tokens": 1572
+  }
+ },
+ "text": "**Red flags:** None found in the record.\n\n- **Business:** Software development for small business accounting in Pulau Pinang; active private limited company incorporated 14 Dec 1994 with share capital RM 100k.\n- **Finances:** FY2024 revenue reached RM 266m (+20% y-o-y) with a gross profit of RM 155m and operating profit of RM 25.0m. Profit after tax recovered to RM 16.8m, and operating cash flow was RM 24.0m, backed by RM 12.6m in cash, RM 53.0m in borrowings, and total equity of RM 117m.\n- **People:** Controlled entirely by two directors; Shareholder 1 holds 55.65% and Shareholder 2 holds 44.35%. No recent changes.\n- **Litigation:** None on record.\n- **Gaps:** Latest accounts are for the year ended 31 Mar 2024; accounts for the following year are missing.",
+ "latency_s": 1.15,
+ "saved_at": "2026-12-02T05:01:19+0000"
+}

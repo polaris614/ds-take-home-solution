@@ -1,0 +1,47 @@
+{
+ "key": "59f8ca88c92ffbdbb9cb4333",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Kirana Mutiara Farm Sdn. Bhd. (SYN-001894)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Agriculture. Registered in: Labuan. Nature of business (as filed; any place named here may differ from the registered state): Oil palm plantation and fresh fruit bunch supply.\n- Status: Active. Private limited company, incorporated 15 Jul 2010 (15 years before the record date).\n- Share capital RM 100k.\n\n## Directors and shareholders\n- 2 directors: Director 1 (Managing Director, since Nov 2014); Director 2 (Director, since May 2015).\n- Shareholders: Harmoni Holdings Sdn. Bhd. 70% (a company, SYN-009067, incorporated in Malaysia); Director 1 21.05% (director); Director 2 8.95% (director).\n- Largest shareholder: Harmoni Holdings Sdn. Bhd. (70%).\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 1, Unqualified; FY2023 Audit Firm 1, Unqualified; FY2024 Audit Firm 1, Unqualified.\n- Revenue: FY2022 RM 6.6m, FY2023 RM 6.8m, FY2024 RM 7.3m.\n- Gross profit: FY2022 RM 1.6m, FY2023 RM 1.5m, FY2024 RM 1.5m.\n- Operating profit: FY2022 RM 497k, FY2023 RM 581k, FY2024 RM 555k.\n- Profit after tax: FY2022 RM 248k, FY2023 RM 308k, FY2024 RM 278k.\n- Operating cash flow: FY2022 RM 489k, FY2023 RM 281k, FY2024 RM 428k.\n- Cash: FY2022 RM 671k, FY2023 RM 438k, FY2024 RM 364k.\n- Borrowings: FY2022 RM 3.1m, FY2023 RM 3.2m, FY2024 RM 3.4m.\n- Total liabilities: FY2022 RM 5.0m, FY2023 RM 5.1m, FY2024 RM 5.4m.\n- Total equity: FY2022 RM 2.3m, FY2023 RM 2.5m, FY2024 RM 2.7m.\n- Revenue change FY2022 to FY2024: +11%; latest year on year: +7%.\n- FY2024 ratios: gross margin 21.2%, net margin 3.8%, quick ratio 0.98x, liabilities/equity 2.00x, interest cover 2.94x, debt service cover 1.35x, days sales outstanding 94.\n\n## Litigation\n- 3 court cases: 0 against the company (defendant), 3 brought by it.\n- Brought by the company: 3 (Debt recovery); 1 withdrawn, 1 judgment entered, 1 dismissed; total claimed RM 589k.\n\n## Red flags (computed by rules, most severe first)\n- None.\n\n## Context (not red flags)\n- 70% held by Harmoni Holdings Sdn. Bhd. (SYN-009067); the people behind it are not in this record.\n- All 3 court cases were brought by the company (mostly debt recovery); none are against it."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** None found in the record.\n\n- **Business:** Oil palm plantation and fresh fruit bunch supply; registered in Labuan; incorporated 15 Jul 2010 (15 years old); active private limited company with share capital RM 100k.\n- **Finances:** In FY2024, revenue was RM 7.3m (+7% year-on-year; +11% since FY2022), profit after tax was RM 278k, operating cash flow was RM 428k, cash was RM 364k, borrowings were RM 3.4m, total liabilities were RM 5.4m, and total equity was RM 2.7m.\n- **People:** Controlled by Harmoni Holdings Sdn. Bhd. (70%), Director 1 (21.05%), and Director 2 (8.95%), with no recent director or owner changes.\n- **Litigation:** 3 cases brought by the company; 0 cases against the company.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vkMqjtjMH8dCG8B5h+yeWm8NLwVxp9b/RSn8gkUSGFoaQbwCdAB4j0CRC+BzkOSD9muaPHPU5IxftNeMQfQPt4t7J8o1ZxLOaUIQX70UNcr1gt71J+cGtev9+z819WU7vAmJJ341s77lB5TrJ+TJoAN9nBLYr1J2neLj0FYNgFd43IA/UITDC4UXwuyN61m20OnynOp9xBI9MiOrQ="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189546,
+  "id": "aa0Pa-eTOPye5NoP7fe4wQc",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 228,
+   "prompt_tokens": 1406,
+   "total_tokens": 1634
+  }
+ },
+ "text": "**Red flags:** None found in the record.\n\n- **Business:** Oil palm plantation and fresh fruit bunch supply; registered in Labuan; incorporated 15 Jul 2010 (15 years old); active private limited company with share capital RM 100k.\n- **Finances:** In FY2024, revenue was RM 7.3m (+7% year-on-year; +11% since FY2022), profit after tax was RM 278k, operating cash flow was RM 428k, cash was RM 364k, borrowings were RM 3.4m, total liabilities were RM 5.4m, and total equity was RM 2.7m.\n- **People:** Controlled by Harmoni Holdings Sdn. Bhd. (70%), Director 1 (21.05%), and Director 2 (8.95%), with no recent director or owner changes.\n- **Litigation:** 3 cases brought by the company; 0 cases against the company.",
+ "latency_s": 1.02,
+ "saved_at": "2026-12-02T05:32:26+0000"
+}

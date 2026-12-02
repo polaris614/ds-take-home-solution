@@ -1,0 +1,55 @@
+{
+ "key": "a9231022831d52073be7c135",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Cahaya Golden Systems Sdn. Bhd. (SYN-000545)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Technology. Registered in: Selangor. Nature of business (as filed; any place named here may differ from the registered state): Software development for small business accounting.\n- Status: Winding up. Private limited company, incorporated 29 Sep 2019 (6 years before the record date).\n- Share capital RM 2.5m.\n\n## Directors and shareholders\n- 3 directors: Director 1 (Managing Director, since May 2025); Director 2 (Director, since Apr 2025); Director 3 (Executive Director, since Jan 2021).\n- 2 of 3 directors appointed in the 12 months to the record date: Director 1 (May 2025), Director 2 (Apr 2025).\n- Shareholders: Director 2 52.17% (director); Director 1 32.4% (director); Director 3 15.43% (director).\n- Largest shareholder: Director 2 (52.17%).\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Mar 2024 (21 months before the record date).\n- Audit: FY2022 Audit Firm 2, Unqualified with material uncertainty on going concern; FY2023 Audit Firm 2, Unqualified; FY2024 Audit Firm 2, Unqualified.\n- Revenue: FY2022 RM 12.4m, FY2023 RM 12.7m, FY2024 RM 13.0m.\n- Gross profit: FY2022 RM 7.7m, FY2023 RM 8.2m, FY2024 RM 7.9m.\n- Operating profit: FY2022 RM 1.7m, FY2023 RM 1.7m, FY2024 RM 1.9m.\n- Profit after tax: FY2022 RM 1.2m, FY2023 RM 1.1m, FY2024 RM 1.3m.\n- Operating cash flow: FY2022 RM 1.4m, FY2023 RM 1.9m, FY2024 RM 1.3m.\n- Cash: FY2022 RM 632k, FY2023 RM 1.8m, FY2024 RM 2.0m.\n- Borrowings: FY2022 RM 4.1m, FY2023 RM 4.2m, FY2024 RM 4.4m.\n- Total liabilities: FY2022 RM 6.7m, FY2023 RM 6.3m, FY2024 RM 5.8m.\n- Total equity: FY2022 RM 7.9m, FY2023 RM 8.7m, FY2024 RM 9.6m.\n- Revenue change FY2022 to FY2024: +5%; latest year on year: +2%.\n- FY2024 ratios: gross margin 60.8%, net margin 9.8%, quick ratio 1.62x, liabilities/equity 0.60x, interest cover 8.03x, debt service cover 3.01x, days sales outstanding 37.\n\n## Litigation\n- 8 court cases: 8 against the company (defendant), 0 brought by it.\n- Against the company: Breach of contract, Sessions Court (Selangor), filed 30 Jan 2022, Settled, claim RM 372k.\n- Against the company: Breach of contract, High Court (Selangor), filed 9 Jan 2023, Pending, claim RM 1.2m.\n- Against the company: Winding-up petition, High Court (Selangor), filed 13 Oct 2023, Judgment entered, claim RM 10k.\n- Against the company: Breach of contract, Sessions Court (Selangor), filed 6 Mar 2024, Pending, claim RM 607k.\n- Against the company: Winding-up petition, High Court (Selangor), filed 7 Dec 2024, Withdrawn, claim RM 3.8m.\n- Against the company: Breach of contract, Magistrates' Court (Selangor), filed 29 Mar 2025, Dismissed, claim RM 98k.\n- Against the company: Debt recovery, Sessions Court (Selangor), filed 13 Jul 2025, Pending, claim RM 690k.\n- Against the company: Breach of contract, Magistrates' Court (Selangor), filed 12 Oct 2025, Pending, claim RM 40k.\n\n## Red flags (computed by rules, most severe first)\n- [HIGH] Company status is 'Winding up'.\n- [HIGH] The FY2022 audit flagged material uncertainty about the company continuing as a going concern. Later years (FY2023, FY2024) were unqualified.\n- [HIGH] Judgment entered on 1 winding-up petition against the company (filed Oct 2023, claim RM 10k), consistent with its status 'Winding up'.\n- [MEDIUM] Largest shareholder Director 2 (52.17%) only became a director on 13 Apr 2025: a possible recent change of control.\n- [MEDIUM] 1 earlier winding-up petition against the company (filed Dec 2024: withdrawn): creditors have pressed for payment before.\n- [MEDIUM] Sued 8 times since 2022 (3 filed in 2025), mostly breach of contract; 4 other cases still pending, claims RM 2.5m, 26% of FY2024 equity.\n\n## Context (not red flags)\n- 2 of 3 directors appointed in 2025.\n- Latest accounts are for the year ended 31 Mar 2024; accounts for the following year would normally have been filed by the record date."
+   },
+   {
+    "role": "assistant",
+    "content": "**Red flags:** Company status is winding up; judgment entered on a winding-up petition filed 13 Oct 2023 for RM 10k; FY2022 audit flagged material uncertainty on going concern; 1 earlier winding-up petition filed 7 Dec 2024 was withdrawn; sued 8 times since 2022, with 4 cases pending for RM 2.5m; largest shareholder Director 2 became a director on Apr 2025.\n\n- **Business:** Software development for small business accounting in Selangor, 6-year-old private limited company, status: winding up.\n- **Finances:** FY2024 revenue RM 13.0m (+2%), profit after tax RM 1.3m, equity RM 9.6m, cash RM 2.0m, borrowings RM 4.4m.\n- **People:** Controlled by directors: Director 2 (52.17%), Director 1 (32.4%), Director 3 (15.43%). Director 1 appointed May 2025, Director 2 appointed Apr 2025.\n- **Litigation:** 8 cases against the company, 0 brought by it.\n- **Gaps:** Latest accounts are for FY2024 (ended 31 Mar 2024), 21 months before the record date."
+   },
+   {
+    "role": "user",
+    "content": "Your summary has these problems:\n- It is 150 words; the limit is 120. Cut the least decision-relevant detail.\n\nRewrite it to fix them, keeping the same format and everything else that was right. Output only the summary."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Company status is winding up; judgment entered on a winding-up petition filed 13 Oct 2023 for RM 10k; FY2022 audit flagged material uncertainty on going concern; 1 earlier winding-up petition filed 7 Dec 2024 was withdrawn; sued 8 times, with 4 cases pending for RM 2.5m; largest shareholder Director 2 became a director on Apr 2025.\n\n- **Business:** Software development in Selangor, 6-year-old private limited company, status: winding up.\n- **Finances:** FY2024 revenue RM 13.0m, profit after tax RM 1.3m, equity RM 9.6m, cash RM 2.0m, borrowings RM 4.4m.\n- **People:** Owned by directors: Director 2 (52.17%), Director 1 (32.4%), Director 3 (15.43%). Director 1 appointed May 2025, Director 2 appointed Apr 2025.\n- **Litigation:** 8 cases against the company, 0 brought by it.\n- **Gaps:** Latest accounts are for FY2024 (ended 31 Mar 2024), 21 months before the record date.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3ut/D54K6gA/99YPTKN5jayIJRtgjjb9bCIIGa/O2ztkZz3Ms/9jye5N55QnOzKxVA43LvipuyMUyX9RQ1YAy+YOAUQDYIlsdw8lxOGyYipxuiyzufumokjtAdszO/992s+ZMqJ38ODE8w0M2DOS3lEXFAe5u4BVLEZavBPRq/HB1M4SmxuvBji3t5jnINnaHwe7VL6ie01aTajN14="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189326,
+  "id": "jawPa-WFOpO7wbUP3KuayQg",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 295,
+   "prompt_tokens": 2295,
+   "total_tokens": 2590
+  }
+ },
+ "text": "**Red flags:** Company status is winding up; judgment entered on a winding-up petition filed 13 Oct 2023 for RM 10k; FY2022 audit flagged material uncertainty on going concern; 1 earlier winding-up petition filed 7 Dec 2024 was withdrawn; sued 8 times, with 4 cases pending for RM 2.5m; largest shareholder Director 2 became a director on Apr 2025.\n\n- **Business:** Software development in Selangor, 6-year-old private limited company, status: winding up.\n- **Finances:** FY2024 revenue RM 13.0m, profit after tax RM 1.3m, equity RM 9.6m, cash RM 2.0m, borrowings RM 4.4m.\n- **People:** Owned by directors: Director 2 (52.17%), Director 1 (32.4%), Director 3 (15.43%). Director 1 appointed May 2025, Director 2 appointed Apr 2025.\n- **Litigation:** 8 cases against the company, 0 brought by it.\n- **Gaps:** Latest accounts are for FY2024 (ended 31 Mar 2024), 21 months before the record date.",
+ "latency_s": 1.04,
+ "saved_at": "2026-12-02T05:28:46+0000"
+}

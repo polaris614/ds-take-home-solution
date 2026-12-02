@@ -1,0 +1,55 @@
+{
+ "key": "7141c99069880b8b542118c5",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Mega Murni Klinik Sdn. Bhd. (SYN-000677)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Healthcare. Registered in: Selangor. Nature of business (as filed; any place named here may differ from the registered state): Home nursing care for the elderly.\n- Status: Active. Private limited company, incorporated 6 Dec 1996 (29 years before the record date).\n- Share capital RM 500k.\n\n## Directors and shareholders\n- 5 directors: Director 1 (Managing Director, since Mar 2012); Director 2 (Director, since Mar 1998); Director 3 (Executive Director, since Feb 2016); Director 4 (Independent Director, since Apr 2011); Director 5 (Director, since Apr 2007).\n- Shareholders: Director 1 37.75% (director); Director 2 28.55% (director); Director 3 22.28% (director); Director 5 11.42% (director).\n- Largest shareholder: Director 1 (37.75%).\n- Directors holding no shares: Director 4.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 30 Sep 2024 (15 months before the record date).\n- Audit: FY2022 Audit Firm 7, Unqualified; FY2023 Audit Firm 7, Unqualified; FY2024 Audit Firm 7, Unqualified.\n- Revenue: FY2022 RM 9.1m, FY2023 RM 12.2m, FY2024 RM 16.9m.\n- Gross profit: FY2022 RM 3.8m, FY2023 RM 5.6m, FY2024 RM 8.3m.\n- Operating profit: FY2022 RM 1.0m, FY2023 RM 1.4m, FY2024 RM 2.5m.\n- Profit after tax: FY2022 RM 612k, FY2023 RM 828k, FY2024 RM 1.6m.\n- Operating cash flow: FY2022 RM 934k, FY2023 RM 1.1m, FY2024 RM 2.3m.\n- Cash: FY2022 RM 726k, FY2023 RM 1.5m, FY2024 RM 1.2m.\n- Borrowings: FY2022 RM 3.9m, FY2023 RM 5.2m, FY2024 RM 7.2m.\n- Total liabilities: FY2022 RM 5.5m, FY2023 RM 8.2m, FY2024 RM 12.2m.\n- Total equity: FY2022 RM 4.3m, FY2023 RM 4.9m, FY2024 RM 6.0m.\n- Revenue change FY2022 to FY2024: +86%; latest year on year: +39%.\n- FY2024 ratios: gross margin 48.9%, net margin 9.6%, quick ratio 1.32x, liabilities/equity 2.03x, interest cover 6.42x, debt service cover 2.42x, days sales outstanding 96.\n\n## Litigation\n- 5 court cases: 0 against the company (defendant), 5 brought by it.\n- Brought by the company: 5 (Breach of contract, Debt recovery); 1 withdrawn, 2 settled, 1 dismissed, 1 pending; total claimed RM 1.1m.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] Liabilities are 2.0x equity in FY2024 (RM 12.2m vs RM 6.0m).\n\n## Context (not red flags)\n- All 5 court cases were brought by the company (mostly debt recovery); none are against it."
+   },
+   {
+    "role": "assistant",
+    "content": "**Red flags:** Liabilities are 2.0x equity in FY2024, at RM 12.2m versus RM 6.0m on 30 Sep 2024.\n\n- **Business:** Provides home nursing care for the elderly, registered in Selangor. Active private limited company incorporated on 6 Dec 1996, 29 years old.\n- **Finances:** FY2024 revenue reached RM 16.9m (+39% year-on-year), operating profit RM 2.5m, and profit after tax RM 1.6m. Total equity was RM 6.0m and borrowings RM 7.2m.\n- **People:** Controlled by directors who hold shares: Director 1 (37.75%), Director 2 (28.55%), Director 3 (22.28%), and Director 5 (11.42%). Director 4 holds no shares. There are no recent changes in directors or owners.\n- **Litigation:** 0 cases against the company; 5 cases brought by it, totaling RM 1.1m claimed (1 withdrawn, 2 settled, 1 dismissed, 1 pending)."
+   },
+   {
+    "role": "user",
+    "content": "Your summary has these problems:\n- It is 129 words; the limit is 120. Cut the least decision-relevant detail.\n\nRewrite it to fix them, keeping the same format and everything else that was right. Output only the summary."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Liabilities are 2.0x equity in FY2024, at RM 12.2m versus RM 6.0m on 30 Sep 2024.\n\n- **Business:** Provides elderly home nursing care, registered in Selangor. Active private limited company incorporated on 6 Dec 1996, 29 years old.\n- **Finances:** FY2024 revenue reached RM 16.9m (+39% year-on-year), operating profit RM 2.5m, and profit after tax RM 1.6m. Total equity was RM 6.0m and borrowings RM 7.2m.\n- **People:** Controlled by shareholding directors: Director 1 (37.75%), Director 2 (28.55%), Director 3 (22.28%), and Director 5 (11.42%). Director 4 holds no shares.\n- **Litigation:** 0 cases against the company; 5 cases brought by it, totaling RM 1.1m claimed (1 withdrawn, 2 settled, 1 dismissed, 1 pending).",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vyhkEDcaftGKlrnVYwmLw5dVbxj8cPJvI2Xbh2PP9MDrcjnzifAcZVUxTzF89Ua8ZHKtHyWwM8IH3nxx3ZrG3kyJ7AM40x3CD99MTO352YJ7keONrIooY2maO7W1PoEVaDmOyD2mIwk//2QfwaBsN88OPajrP18DOQtjzdeX9RFEVRFCMPSOn/kcGjA0ga0yZqfhv79qaVN2VABBo="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189371,
+  "id": "uqwPa5uzNsuzytMP_eIz",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 252,
+   "prompt_tokens": 1783,
+   "total_tokens": 2035
+  }
+ },
+ "text": "**Red flags:** Liabilities are 2.0x equity in FY2024, at RM 12.2m versus RM 6.0m on 30 Sep 2024.\n\n- **Business:** Provides elderly home nursing care, registered in Selangor. Active private limited company incorporated on 6 Dec 1996, 29 years old.\n- **Finances:** FY2024 revenue reached RM 16.9m (+39% year-on-year), operating profit RM 2.5m, and profit after tax RM 1.6m. Total equity was RM 6.0m and borrowings RM 7.2m.\n- **People:** Controlled by shareholding directors: Director 1 (37.75%), Director 2 (28.55%), Director 3 (22.28%), and Director 5 (11.42%). Director 4 holds no shares.\n- **Litigation:** 0 cases against the company; 5 cases brought by it, totaling RM 1.1m claimed (1 withdrawn, 2 settled, 1 dismissed, 1 pending).",
+ "latency_s": 0.92,
+ "saved_at": "2026-12-02T05:29:31+0000"
+}

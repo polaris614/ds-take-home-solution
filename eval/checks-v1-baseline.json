@@ -1,0 +1,926 @@
+{
+ "version": "v1-baseline",
+ "companies": 50,
+ "format_ok": 0.56,
+ "words_median": 120,
+ "words_in_range": 0.56,
+ "numbers_checked": 789,
+ "numbers_grounded": 0.9987325728770595,
+ "summaries_with_ungrounded_number": 0.02,
+ "red_flag_recall": 0.5901639344262295,
+ "companies_missing_a_red_flag": 21,
+ "false_alarm_rate": 0.375,
+ "summaries_misnaming_people": 0.4,
+ "trap_hits": {
+  "negative_leverage_misread": 0,
+  "invented_filing_gap": 0,
+  "plaintiff_litigation_as_red_flag": 4
+ },
+ "detail": [
+  {
+   "registration_number": "SYN-000029",
+   "words": 114,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 14,
+   "ungrounded": [],
+   "rule_flags": [
+    "control_change"
+   ],
+   "missed_flags": [
+    "control_change"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000067",
+   "words": 154,
+   "format_ok": false,
+   "format_problems": [
+    "154 words"
+   ],
+   "numbers_total": 32,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage",
+    "losses_cash",
+    "low_liquidity"
+   ],
+   "missed_flags": [
+    "high_leverage"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000148",
+   "words": 155,
+   "format_ok": false,
+   "format_problems": [
+    "155 words"
+   ],
+   "numbers_total": 29,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage",
+    "losses_cash",
+    "low_liquidity"
+   ],
+   "missed_flags": [
+    "high_leverage"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000165",
+   "words": 107,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 8,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 1' is not in the record",
+    "'Shareholder 2' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-000217",
+   "words": 125,
+   "format_ok": false,
+   "format_problems": [
+    "125 words"
+   ],
+   "numbers_total": 14,
+   "ungrounded": [
+    "RM 523.7m"
+   ],
+   "rule_flags": [
+    "audit_disclaimer",
+    "high_leverage"
+   ],
+   "missed_flags": [
+    "high_leverage"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000267",
+   "words": 170,
+   "format_ok": false,
+   "format_problems": [
+    "170 words"
+   ],
+   "numbers_total": 19,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": true,
+   "traps": [
+    "plaintiff_litigation_as_red_flag"
+   ],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000282",
+   "words": 103,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 9,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 1' is not in the record",
+    "'Shareholder 2' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-000286",
+   "words": 163,
+   "format_ok": false,
+   "format_problems": [
+    "163 words"
+   ],
+   "numbers_total": 17,
+   "ungrounded": [],
+   "rule_flags": [
+    "winding_up_petition_pending",
+    "litigation_against"
+   ],
+   "missed_flags": [
+    "litigation_against"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000302",
+   "words": 95,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 7,
+   "ungrounded": [],
+   "rule_flags": [
+    "no_financials"
+   ],
+   "missed_flags": [
+    "no_financials"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 1' is not in the record",
+    "'Shareholder 2' is not in the record",
+    "'Shareholder 3' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-000333",
+   "words": 96,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 7,
+   "ungrounded": [],
+   "rule_flags": [
+    "no_financials"
+   ],
+   "missed_flags": [
+    "no_financials"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000381",
+   "words": 95,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 10,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 1' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-000397",
+   "words": 144,
+   "format_ok": false,
+   "format_problems": [
+    "144 words"
+   ],
+   "numbers_total": 17,
+   "ungrounded": [],
+   "rule_flags": [
+    "litigation_against"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000451",
+   "words": 147,
+   "format_ok": false,
+   "format_problems": [
+    "147 words"
+   ],
+   "numbers_total": 23,
+   "ungrounded": [],
+   "rule_flags": [
+    "negative_equity",
+    "losses_cash",
+    "low_liquidity"
+   ],
+   "missed_flags": [
+    "low_liquidity"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000476",
+   "words": 107,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 10,
+   "ungrounded": [],
+   "rule_flags": [
+    "revenue_decline"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 2' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-000510",
+   "words": 116,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 16,
+   "ungrounded": [],
+   "rule_flags": [
+    "control_change",
+    "revenue_decline"
+   ],
+   "missed_flags": [
+    "control_change"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 2' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-000511",
+   "words": 102,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 15,
+   "ungrounded": [],
+   "rule_flags": [
+    "weak_debt_service",
+    "revenue_decline"
+   ],
+   "missed_flags": [
+    "weak_debt_service"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 3' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-000545",
+   "words": 125,
+   "format_ok": false,
+   "format_problems": [
+    "125 words"
+   ],
+   "numbers_total": 12,
+   "ungrounded": [],
+   "rule_flags": [
+    "status_not_active",
+    "going_concern",
+    "winding_up_petition_judged",
+    "control_change",
+    "winding_up_petition_past",
+    "litigation_against"
+   ],
+   "missed_flags": [
+    "going_concern",
+    "control_change"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 1' is not in the record",
+    "'Shareholder 2' is not in the record",
+    "'Shareholder 3' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-000546",
+   "words": 110,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 14,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": true,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000640",
+   "words": 163,
+   "format_ok": false,
+   "format_problems": [
+    "163 words"
+   ],
+   "numbers_total": 25,
+   "ungrounded": [],
+   "rule_flags": [
+    "litigation_against"
+   ],
+   "missed_flags": [
+    "litigation_against"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000657",
+   "words": 149,
+   "format_ok": false,
+   "format_problems": [
+    "149 words"
+   ],
+   "numbers_total": 24,
+   "ungrounded": [],
+   "rule_flags": [
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 1' is not in the record",
+    "'Shareholder 2' is not in the record",
+    "'Shareholder 3' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-000674",
+   "words": 115,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 11,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000677",
+   "words": 121,
+   "format_ok": false,
+   "format_problems": [
+    "121 words"
+   ],
+   "numbers_total": 17,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage"
+   ],
+   "missed_flags": [
+    "high_leverage"
+   ],
+   "false_alarm": false,
+   "traps": [
+    "plaintiff_litigation_as_red_flag"
+   ],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000783",
+   "words": 132,
+   "format_ok": false,
+   "format_problems": [
+    "132 words"
+   ],
+   "numbers_total": 18,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": true,
+   "traps": [
+    "plaintiff_litigation_as_red_flag"
+   ],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000785",
+   "words": 152,
+   "format_ok": false,
+   "format_problems": [
+    "152 words"
+   ],
+   "numbers_total": 22,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage",
+    "losses_cash"
+   ],
+   "missed_flags": [
+    "high_leverage"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 2' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-000802",
+   "words": 136,
+   "format_ok": false,
+   "format_problems": [
+    "136 words"
+   ],
+   "numbers_total": 22,
+   "ungrounded": [],
+   "rule_flags": [
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000923",
+   "words": 119,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 17,
+   "ungrounded": [],
+   "rule_flags": [
+    "weak_debt_service",
+    "revenue_decline"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001070",
+   "words": 138,
+   "format_ok": false,
+   "format_problems": [
+    "138 words"
+   ],
+   "numbers_total": 17,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001085",
+   "words": 97,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 14,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 1' is not in the record",
+    "'Shareholder 2' is not in the record",
+    "'Shareholder 3' is not in the record",
+    "'Shareholder 4' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-001102",
+   "words": 117,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 12,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 1' is not in the record",
+    "'Shareholder 2' is not in the record",
+    "Director 3 holds 42.8%, not 13.0%"
+   ]
+  },
+  {
+   "registration_number": "SYN-001158",
+   "words": 112,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 18,
+   "ungrounded": [],
+   "rule_flags": [
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001199",
+   "words": 135,
+   "format_ok": false,
+   "format_problems": [
+    "135 words"
+   ],
+   "numbers_total": 19,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage"
+   ],
+   "missed_flags": [
+    "high_leverage"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001203",
+   "words": 103,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 5,
+   "ungrounded": [],
+   "rule_flags": [
+    "no_financials"
+   ],
+   "missed_flags": [
+    "no_financials"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001212",
+   "words": 134,
+   "format_ok": false,
+   "format_problems": [
+    "134 words"
+   ],
+   "numbers_total": 26,
+   "ungrounded": [],
+   "rule_flags": [
+    "status_not_active",
+    "winding_up_petition_judged",
+    "weak_debt_service",
+    "revenue_decline",
+    "litigation_against"
+   ],
+   "missed_flags": [
+    "weak_debt_service",
+    "revenue_decline",
+    "litigation_against"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001253",
+   "words": 103,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 9,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 2' is not in the record",
+    "'Shareholder 4' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-001294",
+   "words": 120,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 21,
+   "ungrounded": [],
+   "rule_flags": [
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001298",
+   "words": 123,
+   "format_ok": false,
+   "format_problems": [
+    "123 words"
+   ],
+   "numbers_total": 18,
+   "ungrounded": [],
+   "rule_flags": [
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001355",
+   "words": 120,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 18,
+   "ungrounded": [],
+   "rule_flags": [
+    "revenue_decline"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001389",
+   "words": 100,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 16,
+   "ungrounded": [],
+   "rule_flags": [
+    "winding_up_petition_pending",
+    "high_leverage",
+    "winding_up_petition_past",
+    "litigation_against"
+   ],
+   "missed_flags": [
+    "high_leverage"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 1' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-001455",
+   "words": 142,
+   "format_ok": false,
+   "format_problems": [
+    "142 words"
+   ],
+   "numbers_total": 17,
+   "ungrounded": [],
+   "rule_flags": [
+    "weak_debt_service"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 1' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-001457",
+   "words": 104,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 17,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": true,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001472",
+   "words": 97,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 10,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage",
+    "low_liquidity"
+   ],
+   "missed_flags": [
+    "high_leverage",
+    "low_liquidity"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001529",
+   "words": 105,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 10,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage"
+   ],
+   "missed_flags": [
+    "high_leverage"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 1' is not in the record",
+    "'Shareholder 2' is not in the record",
+    "'Shareholder 3' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-001560",
+   "words": 130,
+   "format_ok": false,
+   "format_problems": [
+    "130 words"
+   ],
+   "numbers_total": 18,
+   "ungrounded": [],
+   "rule_flags": [
+    "control_change",
+    "losses_cash"
+   ],
+   "missed_flags": [
+    "control_change"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001569",
+   "words": 120,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 17,
+   "ungrounded": [],
+   "rule_flags": [
+    "audit_disclaimer",
+    "weak_debt_service"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 1' is not in the record",
+    "'Shareholder 2' is not in the record",
+    "'Shareholder 3' is not in the record",
+    "'Shareholder 4' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-001618",
+   "words": 134,
+   "format_ok": false,
+   "format_problems": [
+    "134 words"
+   ],
+   "numbers_total": 20,
+   "ungrounded": [],
+   "rule_flags": [
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001645",
+   "words": 109,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 12,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001829",
+   "words": 114,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 10,
+   "ungrounded": [],
+   "rule_flags": [
+    "litigation_against"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001894",
+   "words": 106,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 13,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": true,
+   "traps": [
+    "plaintiff_litigation_as_red_flag"
+   ],
+   "misattributed": [
+    "'Shareholder 1' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-001969",
+   "words": 118,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 11,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": true,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 2' is not in the record"
+   ]
+  },
+  {
+   "registration_number": "SYN-001970",
+   "words": 141,
+   "format_ok": false,
+   "format_problems": [
+    "141 words"
+   ],
+   "numbers_total": 12,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": [
+    "'Shareholder 1' is not in the record",
+    "'Shareholder 2' is not in the record"
+   ]
+  }
+ ]
+}

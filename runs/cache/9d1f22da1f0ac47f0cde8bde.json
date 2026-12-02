@@ -1,0 +1,47 @@
+{
+ "key": "9d1f22da1f0ac47f0cde8bde",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Sejahtera Cahaya Technologies Sdn. Bhd. (SYN-000785)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Technology, Kuala Lumpur. Business: Mobile app development for e-commerce clients.\n- Status: Active. Private limited company, incorporated 19 Apr 1994 (32 years before the record date).\n- Share capital RM 500k.\n\n## Directors and shareholders\n- 5 directors: Director 1 (Managing Director, since Mar 2023); Director 2 (Director, since May 1999); Director 3 (Executive Director, since Jun 1994); Director 4 (Director, since Nov 1999); Director 5 (Independent Director, since Jan 2023).\n- Shareholders: Mutiara Holdings Sdn. Bhd. 100% (a company, SYN-008504, incorporated in Malaysia).\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 3, Unqualified; FY2023 Audit Firm 3, Unqualified; FY2024 Audit Firm 3, Unqualified.\n- Revenue: FY2022 RM 15.5m, FY2023 RM 15.0m, FY2024 RM 13.4m.\n- Gross profit: FY2022 RM 9.1m, FY2023 RM 9.4m, FY2024 RM 9.1m.\n- Operating profit: FY2022 -RM 1.8m, FY2023 -RM 2.1m, FY2024 -RM 2.6m.\n- Profit after tax: FY2022 -RM 1.9m, FY2023 -RM 2.3m, FY2024 -RM 2.7m.\n- Operating cash flow: FY2022 -RM 1.5m, FY2023 -RM 1.8m, FY2024 -RM 1.8m.\n- Cash: FY2022 RM 1.4m, FY2023 RM 1.2m, FY2024 RM 1.3m.\n- Borrowings: FY2022 RM 2.3m, FY2023 RM 2.2m, FY2024 RM 2.0m.\n- Total liabilities: FY2022 RM 6.2m, FY2023 RM 8.1m, FY2024 RM 9.6m.\n- Total equity: FY2022 RM 5.3m, FY2023 RM 3.1m, FY2024 RM 397k.\n- Revenue change FY2022 to FY2024: -14%; latest year on year: -11%.\n- FY2024 ratios: gross margin 67.8%, net margin -20.1%, quick ratio 1.15x, liabilities/equity 24.20x, interest cover -23.91x, debt service cover -4.08x, days sales outstanding 97.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [HIGH] Liabilities are 24.2x equity in FY2024 (RM 9.6m vs RM 397k).\n- [MEDIUM] FY2024: a net loss of -RM 2.7m (net margin -20.1%) and negative operating cash flow of -RM 1.8m. Losses in 3 of 3 years.\n\n## Context (not red flags)\n- 100% held by Mutiara Holdings Sdn. Bhd. (SYN-008504); the people behind it are not in this record."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Liabilities are 24.2x equity in FY2024 (RM 9.6m vs RM 397k); FY2024 net loss of -RM 2.7m and negative operating cash flow of -RM 1.8m, with losses in 3 of 3 years.\n\n- **Business:** Mobile app development for e-commerce clients in Kuala Lumpur; active private limited company incorporated 19 Apr 1994 (share capital RM 500k).\n- **Finances:** FY2024 revenue RM 13.4m (down 11% year-on-year); net profit after tax -RM 2.7m; cash RM 1.3m; borrowings RM 2.0m; total equity RM 397k.\n- **People:** Controlled 100% by corporate shareholder Mutiara Holdings Sdn. Bhd.; managed by 5 directors, with Director 5 appointed in Jan 2023 and Director 1 in Mar 2023.\n- **Litigation:** None on record.\n- **Gaps:** The record does not identify the individuals behind the corporate shareholder.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vue4Ut/WnMdVzIG39fC5et02LAJrgMSVoPq7etZkwMCwJy4Le8TcNGcX+e9Fo1wuHybBrvixAkT0rPAgQ/ZHyruzKDgmcXIuS+GTC7nAah7VVGVTMEpbtz5D5LKNwUojhjBbfXWJ+NzSGTWztrmryVbLHgbJS2FLZ6RIFHwt9/T1TV1IAVdQQ5CHiFWc1FBG1fABEXJ8xqKzoEFbU="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187582,
+  "id": "vaUPa630NvLLxdIPmdGhoAs",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 262,
+   "prompt_tokens": 1403,
+   "total_tokens": 1665
+  }
+ },
+ "text": "**Red flags:** Liabilities are 24.2x equity in FY2024 (RM 9.6m vs RM 397k); FY2024 net loss of -RM 2.7m and negative operating cash flow of -RM 1.8m, with losses in 3 of 3 years.\n\n- **Business:** Mobile app development for e-commerce clients in Kuala Lumpur; active private limited company incorporated 19 Apr 1994 (share capital RM 500k).\n- **Finances:** FY2024 revenue RM 13.4m (down 11% year-on-year); net profit after tax -RM 2.7m; cash RM 1.3m; borrowings RM 2.0m; total equity RM 397k.\n- **People:** Controlled 100% by corporate shareholder Mutiara Holdings Sdn. Bhd.; managed by 5 directors, with Director 5 appointed in Jan 2023 and Director 1 in Mar 2023.\n- **Litigation:** None on record.\n- **Gaps:** The record does not identify the individuals behind the corporate shareholder.",
+ "latency_s": 1.36,
+ "saved_at": "2026-12-02T04:59:42+0000"
+}

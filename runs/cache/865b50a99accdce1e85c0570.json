@@ -1,0 +1,47 @@
+{
+ "key": "865b50a99accdce1e85c0570",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Jaya Mega Consulting Sdn. Bhd. (SYN-001070)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Professional Services, Selangor. Business: Architectural design and planning services.\n- Status: Active. Private limited company, incorporated 19 Apr 2018 (8 years before the record date).\n- Share capital RM 500k.\n\n## Directors and shareholders\n- 4 directors: Director 1 (Managing Director, since Feb 2024); Director 2 (Executive Director, since Dec 2019); Director 3 (Independent Director, since Feb 2022); Director 4 (Director, since Nov 2025).\n- 1 of 4 directors appointed in the 12 months to the record date: Director 4 (Nov 2025).\n- Shareholders: Director 2 61.11% (director); Director 1 21.08% (director); Director 4 17.81% (director).\n- Directors together hold 100.0%.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 30 Jun 2024 (18 months before the record date).\n- Audit: FY2022 Audit Firm 1, Unqualified; FY2023 Audit Firm 1, Unqualified; FY2024 Audit Firm 1, Unqualified.\n- Revenue: FY2022 RM 29.8m, FY2023 RM 31.1m, FY2024 RM 33.6m.\n- Gross profit: FY2022 RM 17.0m, FY2023 RM 17.2m, FY2024 RM 17.3m.\n- Operating profit: FY2022 RM 3.8m, FY2023 RM 3.9m, FY2024 RM 5.4m.\n- Profit after tax: FY2022 RM 2.4m, FY2023 RM 2.5m, FY2024 RM 3.6m.\n- Operating cash flow: FY2022 RM 3.9m, FY2023 RM 4.0m, FY2024 RM 4.2m.\n- Cash: FY2022 RM 3.9m, FY2023 RM 2.6m, FY2024 RM 6.2m.\n- Borrowings: FY2022 RM 10.6m, FY2023 RM 11.0m, FY2024 RM 11.9m.\n- Total liabilities: FY2022 RM 15.9m, FY2023 RM 16.0m, FY2024 RM 16.9m.\n- Total equity: FY2022 RM 24.6m, FY2023 RM 26.4m, FY2024 RM 28.9m.\n- Revenue change FY2022 to FY2024: +13%; latest year on year: +8%.\n- FY2024 ratios: gross margin 51.4%, net margin 10.7%, quick ratio 1.38x, liabilities/equity 0.59x, interest cover 8.21x, debt service cover 3.40x, days sales outstanding 29.\n\n## Litigation\n- 2 court cases: 1 against the company (defendant), 1 brought by it.\n- Against the company: Employment claim, Sessions Court (Selangor), filed 22 Jan 2023, Withdrawn, claim RM 123k.\n- Brought by the company: 1 (Debt recovery); 1 withdrawn; total claimed RM 85k.\n\n## Red flags (computed by rules, most severe first)\n- None.\n\n## Context (not red flags)\n- None."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** None found in the record.\n\n- **Business:** Provides architectural design and planning services in Selangor; active private limited company incorporated on 19 Apr 2018.\n- **Finances:** FY2024 revenue grew to RM 33.6m (up 8.0% year-on-year); profit after tax reached RM 3.6m. Balance sheet shows RM 6.2m cash, RM 11.9m borrowings, and RM 28.9m total equity.\n- **People:** Controlled entirely by three director-shareholders: Shareholder 2/Director 2 holds 61.1%, Director 1 holds 21.1%, and Director 4 holds 17.8% (appointed Nov 2025).\n- **Litigation:** 2 total cases (1 employment claim against the company, filed 22 Jan 2023 and withdrawn; 1 debt recovery case brought by the company and withdrawn).",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3u8Uj/SBEcImj9hl4qN2XtdJnXokoDZw8vBmXcEh7ozYw2qGRo5R1OJj9Iot4C92DzhKDM8U36rDAWq48CMN4NHaQoMQil65owCO0gtIMP+mekZ/hLTTrQ7cbryF2SGCWchZoOEW9nx9s+JpzS1IWy/oHnBxw8TgX8FWoiZTi+asKDyw/W9rbIrLK6X5ar5+q0ntSYazTVJJsUU41s="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187719,
+  "id": "RqYPa_i7JObgytMPqM3cqQM",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 218,
+   "prompt_tokens": 1392,
+   "total_tokens": 1610
+  }
+ },
+ "text": "**Red flags:** None found in the record.\n\n- **Business:** Provides architectural design and planning services in Selangor; active private limited company incorporated on 19 Apr 2018.\n- **Finances:** FY2024 revenue grew to RM 33.6m (up 8.0% year-on-year); profit after tax reached RM 3.6m. Balance sheet shows RM 6.2m cash, RM 11.9m borrowings, and RM 28.9m total equity.\n- **People:** Controlled entirely by three director-shareholders: Shareholder 2/Director 2 holds 61.1%, Director 1 holds 21.1%, and Director 4 holds 17.8% (appointed Nov 2025).\n- **Litigation:** 2 total cases (1 employment claim against the company, filed 22 Jan 2023 and withdrawn; 1 debt recovery case brought by the company and withdrawn).",
+ "latency_s": 1.11,
+ "saved_at": "2026-12-02T05:01:59+0000"
+}

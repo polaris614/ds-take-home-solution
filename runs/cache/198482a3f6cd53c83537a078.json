@@ -1,0 +1,47 @@
+{
+ "key": "198482a3f6cd53c83537a078",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Mutiara Seri Runcit Sdn. Bhd. (SYN-001969)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Retail, Kuala Lumpur. Business: Kedai runcit barangan keperluan harian.\n- Status: Active. Private limited company, incorporated 11 Dec 2005 (20 years before the record date).\n- Share capital RM 100k.\n\n## Directors and shareholders\n- 3 directors: Director 1 (Managing Director, since Nov 2014); Director 2 (Director, since Jul 2009); Director 3 (Executive Director, since Jun 2016).\n- Shareholders: Director 2 63.4% (director); Director 1 22.34% (director); Director 3 14.26% (director).\n- Directors together hold 100.0%.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 3, Unqualified; FY2023 Audit Firm 3, Unqualified; FY2024 Audit Firm 3, Unqualified.\n- Revenue: FY2022 RM 30.2m, FY2023 RM 31.2m, FY2024 RM 33.0m.\n- Gross profit: FY2022 RM 9.4m, FY2023 RM 10.3m, FY2024 RM 11.5m.\n- Operating profit: FY2022 RM 1.4m, FY2023 RM 1.6m, FY2024 RM 1.6m.\n- Profit after tax: FY2022 RM 820k, FY2023 RM 970k, FY2024 RM 905k.\n- Operating cash flow: FY2022 RM 1.4m, FY2023 RM 2.2m, FY2024 RM 2.4m.\n- Cash: FY2022 RM 2.6m, FY2023 RM 3.2m, FY2024 RM 3.2m.\n- Borrowings: FY2022 RM 6.5m, FY2023 RM 6.7m, FY2024 RM 7.1m.\n- Total liabilities: FY2022 RM 14.1m, FY2023 RM 14.4m, FY2024 RM 15.7m.\n- Total equity: FY2022 RM 17.4m, FY2023 RM 18.1m, FY2024 RM 18.7m.\n- Revenue change FY2022 to FY2024: +9%; latest year on year: +6%.\n- FY2024 ratios: gross margin 34.7%, net margin 2.7%, quick ratio 1.34x, liabilities/equity 0.84x, interest cover 4.04x, debt service cover 2.14x, days sales outstanding 76.\n\n## Litigation\n- 1 court cases: 1 against the company (defendant), 0 brought by it.\n- Against the company: Tenancy dispute, Magistrates' Court (Kuala Lumpur), filed 3 Jun 2023, Settled, claim RM 55k.\n\n## Red flags (computed by rules, most severe first)\n- None.\n\n## Context (not red flags)\n- None."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** None found in the record.\n\n- **Business:** Operates a daily necessities grocery store in Kuala Lumpur. Active private limited company incorporated on 11 Dec 2005 (20 years old), with a share capital of RM 100k.\n- **Finances:** In FY2024, revenue grew 6% year-on-year to RM 33.0m, with a gross profit of RM 11.5m and profit after tax of RM 905k. The balance sheet shows RM 3.2m in cash, RM 7.1m in borrowings, total liabilities of RM 15.7m, and total equity of RM 18.7m.\n- **People:** Controlled by three director-shareholders: Director 2 (63.4%), Director 1 (22.34%), and Director 3 (14.26%).\n- **Litigation:** 1 case against the company (a settled tenancy dispute of RM 55k filed on 3 Jun 2023 in the Magistrates' Court); 0 cases brought by it.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3tpk6D7hNDshgtQ5iPsMK32dihBfWJbaKBf298T284yPNAMkBhdclI42BY0z9dU2UHYjyWGA8vd/mqnINgGwdsAn+YRsITULBwYYrQzFqfTWMUzXNc/0qXfRqe4qunl3KORtxN0/eVCou7cWLHMAiFC4RN8LUgZi+EYjFO4e2uQPgO8xoQ2W2w7+7j/T4NjHS+JHVmDFRbZe3p2D8I="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187824,
+  "id": "r6YPa5SyJOOhytMPlYnGmQQ",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 249,
+   "prompt_tokens": 1324,
+   "total_tokens": 1573
+  }
+ },
+ "text": "**Red flags:** None found in the record.\n\n- **Business:** Operates a daily necessities grocery store in Kuala Lumpur. Active private limited company incorporated on 11 Dec 2005 (20 years old), with a share capital of RM 100k.\n- **Finances:** In FY2024, revenue grew 6% year-on-year to RM 33.0m, with a gross profit of RM 11.5m and profit after tax of RM 905k. The balance sheet shows RM 3.2m in cash, RM 7.1m in borrowings, total liabilities of RM 15.7m, and total equity of RM 18.7m.\n- **People:** Controlled by three director-shareholders: Director 2 (63.4%), Director 1 (22.34%), and Director 3 (14.26%).\n- **Litigation:** 1 case against the company (a settled tenancy dispute of RM 55k filed on 3 Jun 2023 in the Magistrates' Court); 0 cases brought by it.",
+ "latency_s": 1.08,
+ "saved_at": "2026-12-02T05:03:44+0000"
+}

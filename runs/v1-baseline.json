@@ -1,0 +1,464 @@
+{
+ "responses": {
+  "SYN-000785": {
+   "cache_key": "0957f15ca49638b82c34b762",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 307,
+    "prompt_tokens": 3515,
+    "total_tokens": 3822
+   }
+  },
+  "SYN-001472": {
+   "cache_key": "302986d9e38b1a11942cb801",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 3444,
+    "total_tokens": 3631
+   }
+  },
+  "SYN-000029": {
+   "cache_key": "873dcd7f3453fab4d67a84ac",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 3624,
+    "total_tokens": 3825
+   }
+  },
+  "SYN-000067": {
+   "cache_key": "4fbd0b76d6b6a9bff6052363",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 333,
+    "prompt_tokens": 3596,
+    "total_tokens": 3929
+   }
+  },
+  "SYN-000148": {
+   "cache_key": "b3cab7bee567598d57032d82",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 338,
+    "prompt_tokens": 3593,
+    "total_tokens": 3931
+   }
+  },
+  "SYN-000165": {
+   "cache_key": "2b1d48a92d10ed562ffb9a0d",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 213,
+    "prompt_tokens": 3648,
+    "total_tokens": 3861
+   }
+  },
+  "SYN-000217": {
+   "cache_key": "e2793b587a40eedeb8ddff95",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 229,
+    "prompt_tokens": 3369,
+    "total_tokens": 3598
+   }
+  },
+  "SYN-000267": {
+   "cache_key": "bc51fa7a2c414744bf0b16ae",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 373,
+    "prompt_tokens": 4055,
+    "total_tokens": 4428
+   }
+  },
+  "SYN-000282": {
+   "cache_key": "3edf73f74cd5e3a529e02bca",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 187,
+    "prompt_tokens": 3422,
+    "total_tokens": 3609
+   }
+  },
+  "SYN-000286": {
+   "cache_key": "881e181b6a7f674ee0bfe59c",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 361,
+    "prompt_tokens": 3175,
+    "total_tokens": 3536
+   }
+  },
+  "SYN-000302": {
+   "cache_key": "e36afeec24928ed679eb1a8f",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 166,
+    "prompt_tokens": 820,
+    "total_tokens": 986
+   }
+  },
+  "SYN-000333": {
+   "cache_key": "dc8db0766d2ee4c0163c744e",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 863,
+    "total_tokens": 1057
+   }
+  },
+  "SYN-000381": {
+   "cache_key": "2e9f826d54a936aeff79a55f",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 184,
+    "prompt_tokens": 3531,
+    "total_tokens": 3715
+   }
+  },
+  "SYN-000397": {
+   "cache_key": "af3fb61c991952e0bb403e71",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 322,
+    "prompt_tokens": 3250,
+    "total_tokens": 3572
+   }
+  },
+  "SYN-000451": {
+   "cache_key": "a466d5a3ecffd3d8e0ba0a8f",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 312,
+    "prompt_tokens": 3826,
+    "total_tokens": 4138
+   }
+  },
+  "SYN-000476": {
+   "cache_key": "628816e0866d4c212940cae8",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 207,
+    "prompt_tokens": 3566,
+    "total_tokens": 3773
+   }
+  },
+  "SYN-000510": {
+   "cache_key": "1e8a4af3c7bd517dd0ed9737",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 229,
+    "prompt_tokens": 3507,
+    "total_tokens": 3736
+   }
+  },
+  "SYN-000511": {
+   "cache_key": "35f08835f35c188303e71b91",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 210,
+    "prompt_tokens": 3567,
+    "total_tokens": 3777
+   }
+  },
+  "SYN-000545": {
+   "cache_key": "acea3af6572c9dae93b3cd3d",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 300,
+    "prompt_tokens": 4289,
+    "total_tokens": 4589
+   }
+  },
+  "SYN-000546": {
+   "cache_key": "b9247adc0b5f15097e996261",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 218,
+    "prompt_tokens": 3482,
+    "total_tokens": 3700
+   }
+  },
+  "SYN-000640": {
+   "cache_key": "d59f085dd0b24b6e47939048",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 310,
+    "prompt_tokens": 3968,
+    "total_tokens": 4278
+   }
+  },
+  "SYN-000657": {
+   "cache_key": "1b518fa3d56ca429723fe045",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 315,
+    "prompt_tokens": 3596,
+    "total_tokens": 3911
+   }
+  },
+  "SYN-000674": {
+   "cache_key": "ab342ec07301a0510373f971",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 3775,
+    "total_tokens": 3995
+   }
+  },
+  "SYN-000677": {
+   "cache_key": "dc5c2be6091bdaddec415a8c",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 259,
+    "prompt_tokens": 4158,
+    "total_tokens": 4417
+   }
+  },
+  "SYN-000783": {
+   "cache_key": "c76bbb87ac729d444fea3b80",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 271,
+    "prompt_tokens": 3552,
+    "total_tokens": 3823
+   }
+  },
+  "SYN-000802": {
+   "cache_key": "c4829e088fad1928142595c8",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 259,
+    "prompt_tokens": 1803,
+    "total_tokens": 2062
+   }
+  },
+  "SYN-000923": {
+   "cache_key": "433a2c098eae9af43f9ffa23",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 3619,
+    "total_tokens": 3847
+   }
+  },
+  "SYN-001070": {
+   "cache_key": "bec792d207a819c117354475",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 288,
+    "prompt_tokens": 3767,
+    "total_tokens": 4055
+   }
+  },
+  "SYN-001085": {
+   "cache_key": "f5b9f40372164e6c0b96b749",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 193,
+    "prompt_tokens": 3688,
+    "total_tokens": 3881
+   }
+  },
+  "SYN-001102": {
+   "cache_key": "851f5d4cf5f8b02aa2c70003",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 205,
+    "prompt_tokens": 3528,
+    "total_tokens": 3733
+   }
+  },
+  "SYN-001158": {
+   "cache_key": "e29336478c1ac4f8754df891",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 220,
+    "prompt_tokens": 1787,
+    "total_tokens": 2007
+   }
+  },
+  "SYN-001199": {
+   "cache_key": "6a1e21b43202c220d80afb9b",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 268,
+    "prompt_tokens": 3514,
+    "total_tokens": 3782
+   }
+  },
+  "SYN-001203": {
+   "cache_key": "1b419f347d5ef098894103a0",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 180,
+    "prompt_tokens": 913,
+    "total_tokens": 1093
+   }
+  },
+  "SYN-001212": {
+   "cache_key": "54e5192ac919224b33437157",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 359,
+    "prompt_tokens": 4303,
+    "total_tokens": 4662
+   }
+  },
+  "SYN-001253": {
+   "cache_key": "a427404e8e3e6159562c3ae7",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 201,
+    "prompt_tokens": 2671,
+    "total_tokens": 2872
+   }
+  },
+  "SYN-001294": {
+   "cache_key": "5766a435b4601b156b8f96e7",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 236,
+    "prompt_tokens": 1814,
+    "total_tokens": 2050
+   }
+  },
+  "SYN-001298": {
+   "cache_key": "59fed5ec7a5307239d39f817",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 250,
+    "prompt_tokens": 1832,
+    "total_tokens": 2082
+   }
+  },
+  "SYN-001355": {
+   "cache_key": "551741c0efae073fab730a46",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 238,
+    "prompt_tokens": 3465,
+    "total_tokens": 3703
+   }
+  },
+  "SYN-001389": {
+   "cache_key": "138df2f7006415cadcbef735",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 248,
+    "prompt_tokens": 4469,
+    "total_tokens": 4717
+   }
+  },
+  "SYN-001455": {
+   "cache_key": "d16a0e06ceb7eeaf3e4a8667",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 253,
+    "prompt_tokens": 3471,
+    "total_tokens": 3724
+   }
+  },
+  "SYN-001457": {
+   "cache_key": "c5754d07018e973a29dbf68a",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 225,
+    "prompt_tokens": 3537,
+    "total_tokens": 3762
+   }
+  },
+  "SYN-001529": {
+   "cache_key": "aac04dc027d48d6f01d28189",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 3599,
+    "total_tokens": 3793
+   }
+  },
+  "SYN-001560": {
+   "cache_key": "155bf445647ad3997c85ae8b",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 245,
+    "prompt_tokens": 1787,
+    "total_tokens": 2032
+   }
+  },
+  "SYN-001569": {
+   "cache_key": "6f848ccfa33995682712ac0d",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 3635,
+    "total_tokens": 3879
+   }
+  },
+  "SYN-001618": {
+   "cache_key": "0b2bcee2845e7a5d7eec3395",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 259,
+    "prompt_tokens": 3411,
+    "total_tokens": 3670
+   }
+  },
+  "SYN-001645": {
+   "cache_key": "1fcf7a5274b39f33b9a559b1",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 196,
+    "prompt_tokens": 3552,
+    "total_tokens": 3748
+   }
+  },
+  "SYN-001829": {
+   "cache_key": "bb878d5056734bdf6118aa7c",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 228,
+    "prompt_tokens": 3610,
+    "total_tokens": 3838
+   }
+  },
+  "SYN-001894": {
+   "cache_key": "f3829b499e76eb3ddf725d93",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 3799,
+    "total_tokens": 4020
+   }
+  },
+  "SYN-001969": {
+   "cache_key": "ca10d90c7ff6d4c50bce911f",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 235,
+    "prompt_tokens": 3667,
+    "total_tokens": 3902
+   }
+  },
+  "SYN-001970": {
+   "cache_key": "ecc480b64968544f592525a0",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "completion_tokens": 248,
+    "prompt_tokens": 3115,
+    "total_tokens": 3363
+   }
+  }
+ },
+ "version": "v1-baseline",
+ "model": "gemini-3.5-flash-lite",
+ "sample": 0,
+ "last_run": {
+  "prompt_tokens": 163547,
+  "completion_tokens": 12367,
+  "total_tokens": 175914,
+  "calls": 50,
+  "cached": 0
+ }
+}

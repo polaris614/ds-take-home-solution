@@ -1,0 +1,47 @@
+{
+ "key": "1b419f347d5ef098894103a0",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is the company's full record as JSON, as of 31 December 2025. Decide for yourself what counts as a red flag: anything that should make a vetting analyst look closer before working with this company.\n\n```json\n{\n \"registrationNumber\": \"SYN-001203\",\n \"profile\": {\n  \"companyName\": \"Pacific Seri Freight Sdn. Bhd.\",\n  \"status\": \"Active\",\n  \"companyType\": \"Private limited company\",\n  \"incorporationDate\": \"2007-06-08\",\n  \"industry\": \"Logistics\",\n  \"state\": \"Selangor\",\n  \"natureOfBusiness\": \"Cold chain transport and storage of frozen goods\",\n  \"shareCapital\": 5000000,\n  \"formerNames\": []\n },\n \"relationships\": {\n  \"directors\": [\n   {\n    \"name\": \"Director 1\",\n    \"designation\": \"Managing Director\",\n    \"appointedOn\": \"2010-12-12\"\n   },\n   {\n    \"name\": \"Director 2\",\n    \"designation\": \"Director\",\n    \"appointedOn\": \"2018-06-21\"\n   }\n  ],\n  \"shareholders\": [\n   {\n    \"type\": \"company\",\n    \"name\": \"Gemilang Holdings Sdn. Bhd.\",\n    \"registrationNumber\": \"SYN-008766\",\n    \"incorporatedIn\": \"Malaysia\",\n    \"percentage\": 70.0\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 2\",\n    \"percentage\": 19.45\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 1\",\n    \"percentage\": 10.55\n   }\n  ]\n },\n \"financials\": {\n  \"years\": []\n },\n \"litigation\": {\n  \"cases\": [\n   {\n    \"caseNumber\": \"CASE-2023-0273\",\n    \"role\": \"plaintiff\",\n    \"caseType\": \"Breach of contract\",\n    \"court\": \"Magistrates' Court (Selangor)\",\n    \"filedOn\": \"2023-09-24\",\n    \"status\": \"Settled\",\n    \"claimAmount\": 22500.0\n   }\n  ]\n }\n}\n```"
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** None found in the record.\n\n- **Business:** Pacific Seri Freight Sdn. Bhd. is an active private limited company incorporated in Selangor on 2007-06-08, providing cold chain transport and storage of frozen goods with a share capital of RM 5.0m.\n- **Finances:** Not reported in the record.\n- **People:** Controlled by corporate shareholder Gemilang Holdings Sdn. Bhd. holding 70.0%, alongside individual shareholders Director 2 with 19.45% and Director 1 with 10.55%; no recent changes in directors or owners.\n- **Litigation:** One case brought by the company as plaintiff (CASE-2023-0273, settled).\n- **Gaps:** Financial statements for all years are missing from the record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqMBCqABAVjVB3tcVzPi0o7z5PfQbywqRabW5qHNr61XjiWZTuofqE+MXUq3cyIqeRIBAQEGNOEVFH3yf+FDXm21LtDmkhZcOhJbWAUB1Yh16CqghKLMDaoEwtIA8LM1aesvtochJ3wyRH61jnbnlkcioLC4hxD6cNSa6ylgAgqzhdDKvCqu18kY7GzFY+0Ng5OGuoISvW57i9R5Ey9+9VFEFSUdJw=="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187985,
+  "id": "UacPa4vhBK2OiLMPneSbqQg",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 180,
+   "prompt_tokens": 913,
+   "total_tokens": 1093
+  }
+ },
+ "text": "**Red flags:** None found in the record.\n\n- **Business:** Pacific Seri Freight Sdn. Bhd. is an active private limited company incorporated in Selangor on 2007-06-08, providing cold chain transport and storage of frozen goods with a share capital of RM 5.0m.\n- **Finances:** Not reported in the record.\n- **People:** Controlled by corporate shareholder Gemilang Holdings Sdn. Bhd. holding 70.0%, alongside individual shareholders Director 2 with 19.45% and Director 1 with 10.55%; no recent changes in directors or owners.\n- **Litigation:** One case brought by the company as plaintiff (CASE-2023-0273, settled).\n- **Gaps:** Financial statements for all years are missing from the record.",
+ "latency_s": 0.93,
+ "saved_at": "2026-12-02T05:06:25+0000"
+}

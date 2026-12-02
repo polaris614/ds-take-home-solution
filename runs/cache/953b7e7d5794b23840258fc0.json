@@ -1,0 +1,55 @@
+{
+ "key": "953b7e7d5794b23840258fc0",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Everbright Prima Homestay Sdn. Bhd. (SYN-001389)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Hospitality. Registered in: Selangor. Nature of business (as filed; any place named here may differ from the registered state): Boutique hotel in Penang.\n- Status: Active. Private limited company, incorporated 12 Dec 2013 (12 years before the record date).\n- Share capital RM 100k.\n\n## Directors and shareholders\n- 5 directors: Director 1 (Managing Director, since Jan 2025); Director 2 (Director, since Aug 2014); Director 3 (Executive Director, since Feb 2023); Director 4 (Independent Director, since May 2015); Director 5 (Director, since Jun 2021).\n- 1 of 5 directors appointed in the 12 months to the record date: Director 1 (Jan 2025).\n- Shareholders: Director 3 87.78% (director); Director 5 10.46% (director); Director 1 1.76% (director).\n- Largest shareholder: Director 3 (87.78%).\n- Directors holding no shares: Director 2, Director 4.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 30 Sep 2024 (15 months before the record date).\n- Audit: FY2022 Audit Firm 1, Unqualified; FY2023 Audit Firm 1, Unqualified; FY2024 Audit Firm 1, Unqualified.\n- Revenue: FY2022 RM 30.8m, FY2023 RM 42.1m, FY2024 RM 59.1m.\n- Gross profit: FY2022 RM 17.6m, FY2023 RM 26.8m, FY2024 RM 32.5m.\n- Operating profit: FY2022 RM 2.5m, FY2023 RM 4.7m, FY2024 RM 6.7m.\n- Profit after tax: FY2022 RM 1.3m, FY2023 RM 2.8m, FY2024 RM 4.0m.\n- Operating cash flow: FY2022 RM 3.8m, FY2023 RM 4.4m, FY2024 RM 7.6m.\n- Cash: FY2022 RM 4.7m, FY2023 RM 2.2m, FY2024 RM 7.4m.\n- Borrowings: FY2022 RM 13.1m, FY2023 RM 17.9m, FY2024 RM 25.2m.\n- Total liabilities: FY2022 RM 20.2m, FY2023 RM 30.7m, FY2024 RM 46.7m.\n- Total equity: FY2022 RM 13.9m, FY2023 RM 15.8m, FY2024 RM 18.6m.\n- Revenue change FY2022 to FY2024: +91%; latest year on year: +40%.\n- FY2024 ratios: gross margin 55.0%, net margin 6.8%, quick ratio 1.03x, liabilities/equity 2.50x, interest cover 4.81x, debt service cover 1.60x, days sales outstanding 66.\n\n## Litigation\n- 8 court cases: 8 against the company (defendant), 0 brought by it.\n- Against the company: Breach of contract, Magistrates' Court (Selangor), filed 5 Aug 2021, Settled, claim RM 28k.\n- Against the company: Tenancy dispute, High Court (Selangor), filed 26 May 2022, Settled, claim RM 1.2m.\n- Against the company: Winding-up petition, High Court (Selangor), filed 2 Jul 2023, Settled, claim RM 602k.\n- Against the company: Winding-up petition, High Court (Selangor), filed 19 Feb 2024, Pending, claim RM 50k.\n- Against the company: Tenancy dispute, Sessions Court (Selangor), filed 29 Jan 2025, Pending, claim RM 560k.\n- Against the company: Debt recovery, Sessions Court (Selangor), filed 23 Jun 2025, Withdrawn, claim RM 192k.\n- Against the company: Tenancy dispute, Sessions Court (Selangor), filed 25 Sep 2025, Pending, claim RM 122k.\n- Against the company: Winding-up petition, High Court (Selangor), filed 19 Nov 2025, Withdrawn, claim RM 324k.\n\n## Red flags (computed by rules, most severe first)\n- [HIGH] 1 pending winding-up petition against the company (filed Feb 2024; claims RM 50k).\n- [MEDIUM] Liabilities are 2.5x equity in FY2024 (RM 46.7m vs RM 18.6m).\n- [MEDIUM] 2 earlier winding-up petitions against the company (filed Jul 2023: settled; filed Nov 2025: withdrawn): creditors have pressed for payment before.\n- [MEDIUM] Sued 8 times since 2021 (4 filed in 2025), mostly tenancy dispute; 2 other cases still pending, claims RM 682k, 4% of FY2024 equity.\n\n## Context (not red flags)\n- None."
+   },
+   {
+    "role": "assistant",
+    "content": "**Red flags:** 1 pending winding-up petition against the company filed Feb 2024 claiming RM 50k; liabilities are 2.5x equity in FY2024 at RM 46.7m versus RM 18.6m; 2 earlier winding-up petitions filed Jul 2023 and Nov 2025; sued 8 times since 2021 with 2 cases pending.\n\n- **Business:** Hospitality company operating a boutique hotel in Penang, registered in Selangor. Active private limited company incorporated 12 Dec 2013 with a share capital of RM 100k.\n- **Finances:** FY2024 revenue reached RM 59.1m (+40% year on year) with profit after tax of RM 4.0m, operating cash flow of RM 7.6m, cash of RM 7.4m, and borrowings of RM 25.2m.\n- **People:** Controlled by Director 3 (87.78%), Director 5 (10.46%), and Director 1 (1.76%). Director 1 was appointed Managing Director in Jan 2025.\n- **Litigation:** 8 court cases against the company, 0 brought by it."
+   },
+   {
+    "role": "user",
+    "content": "Your summary has these problems:\n- It is 142 words; the limit is 120. Cut the least decision-relevant detail.\n\nRewrite it to fix them, keeping the same format and everything else that was right. Output only the summary."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** 1 pending winding-up petition filed Feb 2024 claiming RM 50k; FY2024 liabilities are 2.5x equity at RM 46.7m versus RM 18.6m; 2 earlier winding-up petitions filed Jul 2023 and Nov 2025; sued 8 times since 2021 with 2 cases pending.\n\n- **Business:** Hospitality boutique hotel in Penang, registered in Selangor. Active private limited company incorporated 12 Dec 2013, share capital RM 100k.\n- **Finances:** FY2024 revenue reached RM 59.1m (+40%) with profit after tax of RM 4.0m, operating cash flow of RM 7.6m, cash of RM 7.4m, and borrowings of RM 25.2m.\n- **People:** Controlled by Director 3 (87.78%), Director 5 (10.46%), and Director 1 (1.76%). Director 1 joined in Jan 2025.\n- **Litigation:** 8 cases against the company, 0 brought by it.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3tv6zSaFfz9POVU6sjp45NDDcxrl/wQNka11V64xJPz2MSXZNaqkwVF4j37RzTYn348e3YWKe2xwLtDHlDNZH4AtEa63kuBd/LV0ofrHZFfWc4g5dwWGQ5xbhNVOLcEii6SVHSHFLvPK6+6O1TsAOs/OQKhhv6eiPkTWfjoYyzR9XT6WGYQG44emI3qtoPJSWkKk6R3gYvl5Ow4yDY="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189486,
+  "id": "La0Pa-a0Nq-o5NoPipyc4Ag",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 267,
+   "prompt_tokens": 2208,
+   "total_tokens": 2475
+  }
+ },
+ "text": "**Red flags:** 1 pending winding-up petition filed Feb 2024 claiming RM 50k; FY2024 liabilities are 2.5x equity at RM 46.7m versus RM 18.6m; 2 earlier winding-up petitions filed Jul 2023 and Nov 2025; sued 8 times since 2021 with 2 cases pending.\n\n- **Business:** Hospitality boutique hotel in Penang, registered in Selangor. Active private limited company incorporated 12 Dec 2013, share capital RM 100k.\n- **Finances:** FY2024 revenue reached RM 59.1m (+40%) with profit after tax of RM 4.0m, operating cash flow of RM 7.6m, cash of RM 7.4m, and borrowings of RM 25.2m.\n- **People:** Controlled by Director 3 (87.78%), Director 5 (10.46%), and Director 1 (1.76%). Director 1 joined in Jan 2025.\n- **Litigation:** 8 cases against the company, 0 brought by it.",
+ "latency_s": 0.95,
+ "saved_at": "2026-12-02T05:31:26+0000"
+}

@@ -1,0 +1,47 @@
+{
+ "key": "eae190a09199471524ec54eb",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Teguh Cahaya Medical Sdn. Bhd. (SYN-001355)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Healthcare, Kuala Lumpur. Business: Farmasi komuniti dan makanan tambahan.\n- Status: Active. Private limited company, incorporated 9 Apr 1991 (35 years before the record date).\n- Share capital RM 5.0m.\n\n## Directors and shareholders\n- 2 directors: Director 1 (Managing Director, since Oct 2016); Director 2 (Independent Director, since Nov 2004).\n- Shareholders: Director 1 100% (director).\n- Directors together hold 100.0%.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 6, Unqualified; FY2023 Audit Firm 6, Unqualified; FY2024 Audit Firm 6, Unqualified.\n- Revenue: FY2022 RM 40.0m, FY2023 RM 33.0m, FY2024 RM 26.2m.\n- Gross profit: FY2022 RM 17.5m, FY2023 RM 15.0m, FY2024 RM 10.8m.\n- Operating profit: FY2022 RM 5.1m, FY2023 RM 2.2m, FY2024 RM 903k.\n- Profit after tax: FY2022 RM 3.6m, FY2023 RM 1.5m, FY2024 RM 517k.\n- Operating cash flow: FY2022 RM 4.8m, FY2023 RM 2.4m, FY2024 RM 2.7m.\n- Cash: FY2022 RM 1.9m, FY2023 RM 2.4m, FY2024 RM 2.8m.\n- Borrowings: FY2022 RM 6.2m, FY2023 RM 5.1m, FY2024 RM 4.0m.\n- Total liabilities: FY2022 RM 13.7m, FY2023 RM 9.3m, FY2024 RM 7.3m.\n- Total equity: FY2022 RM 18.5m, FY2023 RM 19.5m, FY2024 RM 19.9m.\n- Revenue change FY2022 to FY2024: -35%; latest year on year: -21%.\n- FY2024 ratios: gross margin 41.1%, net margin 2.0%, quick ratio 1.65x, liabilities/equity 0.37x, interest cover 4.06x, debt service cover 2.81x, days sales outstanding 49.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] Revenue fell 35% from FY2022 to FY2024 (RM 40.0m to RM 26.2m).\n\n## Context (not red flags)\n- None."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Revenue fell 35% from FY2022 to FY2024 (RM 40.0m to RM 26.2m).\n\n- **Business:** Community pharmacy and dietary supplements in Kuala Lumpur; active private limited company incorporated on 9 Apr 1991.\n- **Finances:** In FY2024, revenue was RM 26.2m, gross profit RM 10.8m, profit after tax RM 517k, cash RM 2.8m, and borrowings RM 4.0m, backed by total equity of RM 19.9m. Revenue trended down across FY2022 to FY2024.\n- **People:** Controlled by Director 1 who owns 100% of shares and serves as Managing Director since Oct 2016 alongside Director 2.\n- **Litigation:** None on record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vWOoJs4TTiO4vBVlRqg1N5XpVxY0mk4EGC73Nj/UefTUFzVkTLY4UEG2mtvRz3B4ZLaN1tDc5gZHJ0VFeKD0V5vLCZT2JYdkRKU14gZVK2TduHC8N3scoZtcdeisGTQgtdXa2QpDey6W74btKTQhg3ZDd290yGB1mwRbZSJOwJYNBynPtYRHbQpViQzLbSASULWAF+nR3Oi/TUJ5M="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187769,
+  "id": "eKYPa--FIrPjytMPjpnYCQ",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 204,
+   "prompt_tokens": 1264,
+   "total_tokens": 1468
+  }
+ },
+ "text": "**Red flags:** Revenue fell 35% from FY2022 to FY2024 (RM 40.0m to RM 26.2m).\n\n- **Business:** Community pharmacy and dietary supplements in Kuala Lumpur; active private limited company incorporated on 9 Apr 1991.\n- **Finances:** In FY2024, revenue was RM 26.2m, gross profit RM 10.8m, profit after tax RM 517k, cash RM 2.8m, and borrowings RM 4.0m, backed by total equity of RM 19.9m. Revenue trended down across FY2022 to FY2024.\n- **People:** Controlled by Director 1 who owns 100% of shares and serves as Managing Director since Oct 2016 alongside Director 2.\n- **Litigation:** None on record.",
+ "latency_s": 1.01,
+ "saved_at": "2026-12-02T05:02:49+0000"
+}

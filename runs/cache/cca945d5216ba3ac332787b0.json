@@ -1,0 +1,47 @@
+{
+ "key": "cca945d5216ba3ac332787b0",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Indah Prima Medical Sdn. Bhd. (SYN-000148)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Healthcare, Kelantan. Business: Community pharmacy and health supplements.\n- Status: Active. Private limited company, incorporated 30 Apr 1993 (33 years before the record date).\n- Share capital RM 500k.\n\n## Directors and shareholders\n- 5 directors: Director 1 (Managing Director, since Feb 2016); Director 2 (Independent Director, since Jan 2011); Director 3 (Executive Director, since Dec 1996); Director 4 (Director, since Sep 2009); Director 5 (Director, since May 2021).\n- Shareholders: Director 4 75.61% (director); Director 5 13.5% (director); Director 3 10.25% (director); Director 1 0.64% (director).\n- Directors together hold 100.0%.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 30 Sep 2024 (15 months before the record date).\n- Audit: FY2022 Audit Firm 5, Unqualified; FY2023 Audit Firm 5, Unqualified; FY2024 Audit Firm 5, Unqualified.\n- Revenue: FY2022 RM 5.5m, FY2023 RM 5.3m, FY2024 RM 4.8m.\n- Gross profit: FY2022 RM 2.3m, FY2023 RM 2.3m, FY2024 RM 2.3m.\n- Operating profit: FY2022 -RM 456k, FY2023 -RM 766k, FY2024 -RM 1.0m.\n- Profit after tax: FY2022 -RM 516k, FY2023 -RM 824k, FY2024 -RM 1.1m.\n- Operating cash flow: FY2022 -RM 136k, FY2023 -RM 420k, FY2024 -RM 819k.\n- Cash: FY2022 RM 830k, FY2023 RM 462k, FY2024 RM 547k.\n- Borrowings: FY2022 RM 1.1m, FY2023 RM 1.1m, FY2024 RM 964k.\n- Total liabilities: FY2022 RM 4.0m, FY2023 RM 4.6m, FY2024 RM 4.9m.\n- Total equity: FY2022 RM 3.8m, FY2023 RM 3.0m, FY2024 RM 1.9m.\n- Revenue change FY2022 to FY2024: -13%; latest year on year: -9%.\n- FY2024 ratios: gross margin 48.4%, net margin -22.4%, quick ratio 0.60x, liabilities/equity 2.62x, interest cover -19.38x, debt service cover -5.62x, days sales outstanding 50.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] Liabilities are 2.6x equity in FY2024 (RM 4.9m vs RM 1.9m).\n- [MEDIUM] FY2024: a net loss of -RM 1.1m (net margin -22.4%) and negative operating cash flow of -RM 819k. Losses in 3 of 3 years.\n- [MEDIUM] Quick ratio 0.60 in FY2024: liquid assets cover only 60% of current liabilities.\n\n## Context (not red flags)\n- None."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Liabilities are 2.6x equity in FY2024 (RM 4.9m vs RM 1.9m); FY2024 net loss of -RM 1.1m with negative operating cash flow of -RM 819k; Quick ratio 0.60 in FY2024.\n\n- **Business:** Community pharmacy and health supplements in Kelantan. Active private limited company incorporated on 30 Apr 1993, with share capital of RM 500k.\n- **Finances:** FY2024 revenue fell to RM 4.8m (down -9% year on year). Operating loss was -RM 1.0m, profit after tax was -RM 1.1m, and cash stood at RM 547k. Total equity declined to RM 1.9m.\n- **People:** Controlled by 5 directors, with Shareholder 4 holding 75.61%, Shareholder 5 13.5%, Shareholder 3 10.25%, and Shareholder 1 0.64%.\n- **Litigation:** None on record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3tur7XydoTdUOQ9lV+zOn3xYpIfopQT3BaLlault+s5mKC84/wO+ojD5gBViHPCGuaGChzmIk8mCUjRpT29rnqx9rzocONBumqTz0JUyjoGmzoCMQ5HGtiZKfHfMzaOMd4JrNKjwzV4jclJyNSlfBQK+3nYLVTgXOvRmWznW/11Ved73/65KDF6VjUm47ZdqNh5BKj4VxWoPh4cAXU="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187599,
+  "id": "zqUPa-WOIZa_uMYP5fL9EA",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 257,
+   "prompt_tokens": 1423,
+   "total_tokens": 1680
+  }
+ },
+ "text": "**Red flags:** Liabilities are 2.6x equity in FY2024 (RM 4.9m vs RM 1.9m); FY2024 net loss of -RM 1.1m with negative operating cash flow of -RM 819k; Quick ratio 0.60 in FY2024.\n\n- **Business:** Community pharmacy and health supplements in Kelantan. Active private limited company incorporated on 30 Apr 1993, with share capital of RM 500k.\n- **Finances:** FY2024 revenue fell to RM 4.8m (down -9% year on year). Operating loss was -RM 1.0m, profit after tax was -RM 1.1m, and cash stood at RM 547k. Total equity declined to RM 1.9m.\n- **People:** Controlled by 5 directors, with Shareholder 4 holding 75.61%, Shareholder 5 13.5%, Shareholder 3 10.25%, and Shareholder 1 0.64%.\n- **Litigation:** None on record.",
+ "latency_s": 1.03,
+ "saved_at": "2026-12-02T04:59:59+0000"
+}

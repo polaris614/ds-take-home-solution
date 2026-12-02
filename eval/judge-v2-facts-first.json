@@ -1,0 +1,1080 @@
+{
+ "SYN-000029": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "Free cash flow is consistently negative across all presented years (e.g., -239,509 in FY2024), driven by ongoing capital expenditure.",
+    "importance": "high"
+   },
+   {
+    "issue": "Low net profit margins (~1.8% in FY2024) coupled with high receivables (Days Sales Outstanding near 88 days).",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "The company has stable revenue and clean audit opinions, but recent changes in directorship/shareholding (potential change of control in late 2025) and negative free cash flows require a closer look to understand their operational sustainability and strategic direction before engagement."
+ },
+ "SYN-000067": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "Severe erosion of total equity over the 3-year period (from RM 31.2m in 2022 down to RM 17.6m in 2024 due to consecutive substantial net losses).",
+    "importance": "high"
+   },
+   {
+    "issue": "Negative net working capital in FY2024 (-RM 4.2m), indicating worsening short-term liquidity stress.",
+    "importance": "high"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "Despite clean audit opinions and no litigation, the company exhibits severe and worsening financial distress: three consecutive years of heavy net losses totaling over RM 17.8m, negative operating cash flows every year, declining revenues, rapidly eroding equity, and a negative working capital position in FY2024. They represent an unacceptably high counterparty/financial risk."
+ },
+ "SYN-000148": {
+  "factual_errors": [
+   {
+    "claim": "Operating loss was -RM 1.0m",
+    "problem": "The record shows operating loss for FY2024 was actually -RM 1,027,496 (rounding to -RM 1.0m is acceptable, but operating profit was stated as -RM 1.0m elsewhere or profit after tax was -RM 1.1m; the operating loss specifically was ~1.03m)."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "Consistent and accelerating financial deterioration across FY2022, FY2023, and FY2024 (deepening losses from -516k to -1.08m, and operating cash flow worsening from -136k to -819k).",
+    "importance": "high"
+   },
+   {
+    "issue": "Negative net working capital worsening significantly (-312k in FY2023 to -448k in FY2024).",
+    "importance": "high"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 4,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company exhibits severe and worsening financial distress, including three consecutive years of deepening net losses, heavy negative operating cash flows (-RM 819k in FY2024), negative net working capital (-RM 448k), and high liabilities relative to equity (2.6x). Partnering or engaging with this supplier poses significant credit and continuity risks."
+ },
+ "SYN-000165": {
+  "factual_errors": [
+   {
+    "claim": "Controlled by Shareholder 2 with 98.34% and Director 4 with 1.66%",
+    "problem": "The record shows the 98.34% shareholder is Director 5, not a generic 'Shareholder 2'. Director 4 holds the remaining 1.66%."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "Negative net working capital in FY2024 (-RM 63,980) and a quick ratio dropping below 1.0 (0.99), indicating potential short-term liquidity tightening despite growth.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 3,
+   "coverage": 4,
+   "calibration": 4,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "The company shows solid revenue growth and profitability, but working capital has turned negative in FY2024 and short-term liquidity has tightened (quick ratio 0.99). A closer look is warranted to verify short-term solvency and operational capacity before entering into a partnership."
+ },
+ "SYN-000217": {
+  "factual_errors": [
+   {
+    "claim": "Liabilities are 2.6x equity in FY2024 (RM 4.6m vs RM 1.7m)",
+    "problem": "The summary miscalculates the leverage ratio. Total liabilities of RM 4,603,157 divided by total equity of RM 1,739,735 is approximately 2.65x leverage, but the claim states liabilities are 2.6x equity when liabilities are actually about 2.6 times the equity, making the phrasing slightly confusing regarding debt-to-equity vs leverage ratio, though numerically close. More importantly, the summary omits that FY2024 returned to an Unqualified audit opinion after the FY2023 disclaimer."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "FY2024 audit opinion reverted to 'Unqualified', which mitigates the severity of the FY2023 disclaimer of opinion mentioned in the red flags.",
+    "importance": "high"
+   },
+   {
+    "issue": "Negative net working capital in FY2024 (-RM 87,439), worsening from positive working capital in previous years.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [
+   {
+    "claim": "Disclaimer of opinion on FY2023 accounts from Audit Firm 3 highlighted as a top red flag without noting that the subsequent year (FY2024) received a clean (Unqualified) opinion.",
+    "problem": "Presenting a historical audit qualification as an active red flag without the context that it was resolved in the following audit cycle overstates the ongoing risk."
+   }
+  ],
+  "scores": {
+   "accuracy": 4,
+   "coverage": 3,
+   "calibration": 3,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "Despite the past audit qualification in FY2023 which was resolved in FY2024, the company shows strong revenue growth (+37%), consistent profitability, and positive operating cash flow. However, the tight liquidity and negative working capital warrant a closer look before engagement."
+ },
+ "SYN-000267": {
+  "factual_errors": [
+   {
+    "claim": "5 cases brought by the company (total claimed RM 4.1m)",
+    "problem": "Summing the claim amounts of the 5 cases in the record (2,263,800 + 177,000 + 395,800 + 1,050,400 + 247,500) totals RM 4,134,500, but two of those cases are settled, one is dismissed, and one is withdrawn. Presenting the total claimed across all historical/current cases without mentioning statuses or outcomes can mislead readers into thinking there is an active RM 4.1m litigation exposure."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "Frequent contract breaches and dispute history evidenced by 5 separate plaintiff lawsuits in recent years (2023-2025) involving significant sums, indicating potential counterparty friction or operational friction.",
+    "importance": "high"
+   },
+   {
+    "issue": "Thin profit margins (net profit margin around 2.4%) despite steady revenue growth.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 4,
+   "coverage": 3,
+   "calibration": 3,
+   "clarity": 4
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "While the company shows steady revenue growth, clean audit opinions, and manageable debt, the high volume of recent legal actions where the company is acting as plaintiff in breach of contract and debt recovery suits warrants a closer look into their operational reliability, client/supplier relationships, and contracting practices before entering into a partnership."
+ },
+ "SYN-000282": {
+  "error": "unparseable",
+  "raw": "{\n \"factual_errors\": [\n  {\n   \"claim\": \"profit after tax was RM 1.9m\",\n   \"problem\": \"The record states profit after tax for FY2024 was RM 1,865,751 (approximately RM 1.87m), which is slightly overstated when rounded up to 1.9m given the context.\"\n  }\n },\n \"missed_issues\": [],\n \"overstated\": [],\n \"scores\": {\n  \"accuracy\": 4,\n  \"coverage\": 5,\n  \"calibration\": 5,\n  \"clarity\": 5\n },\n \"closer_look\": \"yes\",\n \"closer_look_reason\": \"The company shows steady revenue growth, consistent profitability, unqualified audit opinions, and strong operating cash flows over three consecutive years, making it a solid candidate for partnership pending standard operational due diligence.\"\n}"
+ },
+ "SYN-000286": {
+  "factual_errors": [
+   {
+    "claim": "sued 6 times since 2022",
+    "problem": "The record shows exactly 6 cases in total (one in Feb 2022, two in Aug/Sep 2022, one in Mar 2023, and two in 2024), but the phrasing implies there are additional ones or counts them loosely alongside the breakdown."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "A pending winding-up petition has been active since September 2022 (over 3 years) for RM 355.9k, which is a critical existential risk for any partner or supplier.",
+    "importance": "high"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 4,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company has a pending winding-up petition active since September 2022, alongside other active debt recovery and tenancy disputes, making it a severe credit and legal risk for any business partnership."
+ },
+ "SYN-000302": {
+  "factual_errors": [],
+  "missed_issues": [],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 5,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company has been active since 2014 but has zero financial statements on record, representing an unacceptable blind spot for supplier vetting and financial due diligence."
+ },
+ "SYN-000333": {
+  "factual_errors": [
+   {
+    "claim": "Shareholder 2 holds 45.57%, Shareholder 3 holds 29.41%, and Shareholder 1 holds 25.02%",
+    "problem": "The summary misattributes the ownership percentages to the wrong directors. In the record, Director 2 holds 45.57%, Director 3 holds 29.41%, and Director 1 (Managing Director) holds 25.02%."
+   }
+  ],
+  "missed_issues": [],
+  "overstated": [],
+  "scores": {
+   "accuracy": 3,
+   "coverage": 5,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company has zero financial statements on record despite being incorporated in 1997 and having a share capital of RM 5.0m, presenting an unacceptable lack of financial transparency for a supplier or project partner."
+ },
+ "SYN-000381": {
+  "factual_errors": [
+   {
+    "claim": "Boutique hotel operator in Kota Kinabalu, Kedah",
+    "problem": "Kota Kinabalu is the capital of Sabah, not Kedah. The company's state is registered as Kedah, but the nature of business specifies Kota Kinabalu, creating a geographic conflation in the summary."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "Increasing debt levels and leverage ratio, with borrowings growing to nearly RM 6.0m and total liabilities at RM 11.4m against equity of RM 6.9m.",
+    "importance": "medium"
+   },
+   {
+    "issue": "High trade receivables (RM 3.6m) and rising Days Sales Outstanding (80 days), indicating potential collection risks.",
+    "importance": "low"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 4,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company has a clean litigation record, consistent revenue growth with unqualified audit opinions, positive operating cash flow, and manageable leverage. There are no major red flags requiring a defensive closer look for standard supplier or partner vetting."
+ },
+ "SYN-000397": {
+  "factual_errors": [
+   {
+    "claim": "2 cases pending (claims RM 779k, 33% of FY2024 equity)",
+    "problem": "The claim amounts for the 2 pending cases are RM 320,300 and RM 458,400, which total RM 778,700 (or ~RM 779k), but one of the cases counted as pending in the summary ('CASE-2025-5402', claim RM 7.427m) is actually marked as 'Settled' in the record, whereas the actual pending cases total RM 778.7k. Furthermore, the summary missed a massive RM 7.4m settled debt recovery case from November 2025."
+   },
+   {
+    "claim": "2 judgments entered (claims RM 780k; record doesn't say who won)",
+    "problem": "The two cases with judgments entered are CASE-2022-4375 (claim RM 58,600) and CASE-2021-2966 (claim RM 721,100), totaling RM 779.7k. However, the company is listed as the 'defendant' in both, meaning judgments were entered against them (they lost/were held liable), which contradicts the claim that the record doesn't say who won."
+   },
+   {
+    "claim": "Sued 6 times since 2021",
+    "problem": "The company was indeed sued 6 times, but out of those 6, one was dismissed and one is settled. The summary mischaracterizes the current status and amounts of the active vs. past litigation pool."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "A massive debt recovery lawsuit (CASE-2025-5402) for RM 7.427 million filed against the company in November 2025 was omitted from the litigation breakdown, even though it was recently settled.",
+    "importance": "high"
+   },
+   {
+    "issue": "Consistently high Days Sales Outstanding (DSO) hovering around 98-100 days, indicating slow collections from customers.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [
+   {
+    "claim": "2 cases pending (claims RM 779k, 33% of FY2024 equity)",
+    "problem": "The summary focuses heavily on these two pending cases while completely missing the enormous RM 7.4m debt recovery lawsuit that was settled just a month prior to the record date, which is a much more critical risk indicator regarding liquidity and contingent liabilities."
+   }
+  ],
+  "scores": {
+   "accuracy": 2,
+   "coverage": 2,
+   "calibration": 2,
+   "clarity": 4
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "Despite stable revenues and unqualified audits, the company has a heavy litigation history including a recently settled multi-million ringgit debt recovery suit (RM 7.4m) and multiple past judgments against it as a defendant. A closer look is mandatory to understand the cash flow impact and underlying liabilities before entering any partnership."
+ },
+ "SYN-000451": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "Severe and worsening negative operating cash flow (-RM 139k in FY2024) coupled with declining cash reserves (down to RM 128k).",
+    "importance": "high"
+   },
+   {
+    "issue": "High borrowing levels with total borrowings at RM 787k against a negative equity position.",
+    "importance": "high"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company is in severe financial distress, featuring negative equity (-RM 19k), a three-year loss streak with widening net losses (-RM 276k in FY2024), negative operating cash flows, and a poor quick ratio (0.63x). Partnering or engaging with this company presents a very high insolvency risk."
+ },
+ "SYN-000476": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "Sharp decline in profitability alongside the revenue drop, with profit after tax falling from RM 2.23m in FY2022 to RM 269k in FY2024.",
+    "importance": "high"
+   },
+   {
+    "issue": "Deteriorating interest coverage ratio dropping from 10.43x in FY2022 to 2.76x in FY2024.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "While revenue and profits are declining significantly, the company maintains a clean audit record, positive cash flows, manageable debt levels, and stable equity, warranting a closer look to understand the driver behind the contraction before engaging."
+ },
+ "SYN-000510": {
+  "error": "unparseable",
+  "raw": "{\n \"factual_errors\": [],\n \"missed_issues\": [\n  {\n   \"issue\": \"Severe drop in profitability (PAT fell from RM 229k in FY2022 to RM 36k in FY2024) alongside shrinking margins.\",\n   \"importance\": \"high\"\n  },\n  {\n   \"issue\": \"Free cash flow turned negative in FY2024 (-RM 50k) driven by rising capital expenditure and falling operating cash flow.\",\n   \"importance\": \"medium\"\n  }\n },\n \"overstated\": [],\n \"scores\": {\n  \"accuracy\": 5,\n  \"coverage\": 4,\n  \"calibration\": 5,\n  \"clarity\": 5\n },\n \"closer_look\": \"no\",\n \"closer_look_reason\": \"While the company has an unblemished litigation record and clean audits, its declining revenue (down 34% over 3 years), severely compressed net profit (down to RM 36k), and negative free cash flow in FY2024 indicate a business in contraction with weak commercial momentum, making it an unsuitable partner.\"\n}"
+ },
+ "SYN-000511": {
+  "factual_errors": [
+   {
+    "claim": "FY2024 operating profit covers interest only 1.35x",
+    "problem": "The interest coverage ratio of 1.35x in the record is based on EBIT (or operating profit + other items if applicable, but strictly operating profit / interest expense is 18,891 / 14,010 = 1.348x), however, the summary states operating profit covers interest rather than EBIT/operating income. While numerically close, the technical metric is interest coverage ratio, not operating profit covering interest directly."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "Declining revenue trend over three consecutive years (RM 1.67m in 2022 to RM 1.41m in 2023 and RM 1.12m in 2024) coupled with razor-thin net profit (RM 3,710 in FY2024).",
+    "importance": "high"
+   },
+   {
+    "issue": "Weakening operating cash flow, dropping from ~RM 91k-92k in 2022-2023 down to RM 16,385 in 2024, resulting in negative free cash flow (-RM 34,197).",
+    "importance": "high"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 4,
+   "coverage": 3,
+   "calibration": 4,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "Although the company is a stable, long-standing entity with zero litigation and manageable borrowings, its top-line revenue is steadily contracting, and profitability has dropped to negligible levels (net profit of ~RM 3.7k on RM 1.1m revenue in FY2024) with weak operating cash flows. Given these ongoing operational headwinds and weak financial margins, they do not represent a compelling partner or supplier for a closer look."
+ },
+ "SYN-000545": {
+  "factual_errors": [],
+  "missed_issues": [],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 5,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company's status is explicitly listed as 'Winding up' and it has a prior winding-up petition with judgment entered, indicating severe ongoing legal and solvency distress that makes them completely unsuitable as a supplier or project partner."
+ },
+ "SYN-000546": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "High reliance on borrowings (RM 53.0m) relative to cash flow and rising debt levels over the 3-year period (from RM 40.8m in FY2022 to RM 53.0m in FY2024).",
+    "importance": "medium"
+   },
+   {
+    "issue": "Long and increasing Days Sales Outstanding (DSO at ~92.6 days in FY2024), indicating potential collection risks on trade receivables (RM 67.5m).",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 4,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "The company shows a solid financial turnaround in FY2024 with positive net profit and operating cash flow after losses in FY2022 and FY2023. While leverage and receivables warrant monitoring during diligence, the operational performance merits a closer look."
+ },
+ "SYN-000640": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "The company has two major dismissed/withdrawn high-court plaintiff cases totaling over RM 2.3m, indicating a history of aggressive or unsuccessful large-scale legal recovery attempts.",
+    "importance": "high"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "While financials are stable with positive cash flow and consistent revenue, the recent adverse judgment of RM 311k for a tenancy dispute combined with past large-scale litigation warrants a closer operational and financial review to assess immediate liability impacts."
+ },
+ "SYN-000657": {
+  "factual_errors": [
+   {
+    "claim": "net loss of -RM 4.5m",
+    "problem": "The exact net loss for FY2024 is RM 4,470,415, and total equity is RM 20.0m, but stating the net loss as -RM 4.5m while mentioning borrowings of RM 8.0m against RM 6.9m in cash is slightly imprecise for cash (actual is RM 6,859,728) though acceptable due to rounding. However, stating operating cash flow was '-RM 4.5m' is slightly off from the actual RM -4,455,929."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "Consistent multi-year operating losses and accelerating cash burn (net loss grew from -RM 2.5m in 2022 to -RM 4.5m in 2024, and operating cash flow worsened from -RM 2.0m to -RM 4.5m).",
+    "importance": "high"
+   },
+   {
+    "issue": "Rapidly deteriorating interest coverage ratio (-9.15 in 2024 vs -3.97 in 2022) indicating severe debt-servicing vulnerability.",
+    "importance": "high"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company shows a clear multi-year trend of worsening financial performance, with declining revenues, expanding net losses (reaching -RM 4.5m in FY2024), and severely negative operating cash flows (-RM 4.5m in FY2024). Given these compounding structural losses and weak debt-servicing metrics, partnering with or supplying this company carries high financial risk."
+ },
+ "SYN-000674": {
+  "factual_errors": [
+   {
+    "claim": "Total equity of RM 33.0m against RM 9.3m in total liabilities and RM 4.5m in borrowings.",
+    "problem": "The record shows total equity for FY2024 is RM 32,955,231 (which rounds to 33.0m), total liabilities are RM 9,258,795 (rounds to 9.3m), but total borrowings are RM 4,492,730 (which rounds to 4.5m, but the summary states this as separate from total liabilities when borrowings are actually a subset of total liabilities)."
+   }
+  ],
+  "missed_issues": [],
+  "overstated": [],
+  "scores": {
+   "accuracy": 4,
+   "coverage": 5,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company is financially stable with growing revenue, consistent profitability, positive cash flows, clean audit opinions, and no adverse litigation. While there is a slight filing gap for the most recent accounts, it is a minor issue given the overall healthy profile."
+ },
+ "SYN-000677": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "Growing trade receivables (RM 4.45m in FY2024, up from RM 2.80m in FY2023) and high Days Sales Outstanding (~96 days), indicating potential collection friction despite strong revenue growth.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "The company demonstrates strong and accelerating financial performance with healthy profit margins, robust operating cash flow, and clean audit opinions. While liabilities are 2.0x equity, interest coverage and debt service ratios are strong. The litigation consists solely of debt recovery/contract claims where the company acts as the plaintiff, which is typical for the industry. It is a solid candidate for partnership, warranting a closer look to evaluate operational capacity."
+ },
+ "SYN-000783": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "Liabilities increased significantly in FY2024 (total liabilities up to RM 29.5m from RM 20.6m in FY2023, and current liabilities up to RM 15.5m from RM 11.3m), driven partly by higher borrowings.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company has demonstrated a solid recovery in FY2024 with growing revenue (RM 58.0m), a return to profitability (net profit RM 3.9m), and positive operating cash flow, backed by a clean audit opinion and stable equity. The single litigation is minor and brought by the company itself."
+ },
+ "SYN-000785": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "Rapidly deteriorating equity and severe capital erosion, dropping from RM 5.3m in FY2022 to just RM 397k in FY2024 due to compounding annual losses.",
+    "importance": "high"
+   },
+   {
+    "issue": "Weakening liquidity profile with net working capital shrinking significantly down to RM 707k in FY2024.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company is experiencing severe financial distress with three consecutive years of mounting net losses, negative operating cash flows, and equity nearly wiped out by FY2024 (liabilities at 24.2x equity). Partnering or engaging with this supplier presents extreme financial viability risks."
+ },
+ "SYN-000802": {
+  "factual_errors": [
+   {
+    "claim": "Controlled entirely by its directors: Shareholder 5 holds 72.94%, Shareholder 1 holds 21.39%, and Shareholder 4 holds 5.67%.",
+    "problem": "The summary confuses the titles; these are named as 'Director 5', 'Director 1', and 'Director 4' in the record, but they are specifically listed under 'shareholders' with those exact percentages. Furthermore, the record lists 5 directors in total, so stating they are controlled entirely by 'its directors' while omitting the other two directors' lack of shareholding is misleading."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "Severe board instability with 3 out of 5 directors appointed within the 12 months leading up to December 2025, including a brand new Managing Director appointed in November 2025.",
+    "importance": "high"
+   },
+   {
+    "issue": "High Days Sales Outstanding (DSO) at ~109 days, indicating potential collection risks from customers.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 4,
+   "coverage": 3,
+   "calibration": 4,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "Despite generating healthy revenue (RM 27.8m) and having strong equity (RM 30.5m), the company is loss-making with negative operating cash flows and high turnover at the board level (new MD appointed late 2025). It warrants a closer look to assess the sustainability of its burn rate and stability of the new management team before entering into any business partnership."
+ },
+ "SYN-000923": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "Negative free cash flow in FY2024 (-RM 880k) driven by ongoing capital expenditures despite declining operating cash flows.",
+    "importance": "high"
+   },
+   {
+    "issue": "Steep erosion of operating profit (from RM 4.35m in FY2022 to RM 804k in FY2024) and thin net profit margins (0.52% in FY2024).",
+    "importance": "high"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "While debt service coverage is weak (0.62x) and revenue is contracting, the company maintains positive operating cash flows, unblemished audit opinions, zero litigation, and a solid equity base of RM 12m. It warrants a closer look to determine if the revenue decline is temporary or structural before entering a contract."
+ },
+ "SYN-001070": {
+  "factual_errors": [],
+  "missed_issues": [],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 5,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company has stable and growing revenues, solid profitability, healthy equity, and all past litigation has been successfully withdrawn. There are no notable red flags to warrant further investigation."
+ },
+ "SYN-001085": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "High leverage with RM 9.9m in borrowings against RM 18.5m equity and significant ongoing interest expense relative to operating profit.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "The company shows steady revenue growth, positive operating cash flow, and consistent profitability, but carries a notable debt load (RM 9.9m borrowings) that warrants a closer look at its debt service capacity and operational risk before finalizing a partnership."
+ },
+ "SYN-001102": {
+  "factual_errors": [
+   {
+    "claim": "net profit after tax of RM 6.8m",
+    "problem": "The actual net profit after tax for FY2024 is RM 6,750,598, which rounds to 6.75m rather than 6.8m, though close."
+   }
+  ],
+  "missed_issues": [],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 5,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "The company demonstrates strong revenue growth, solid profitability, and clean audit opinions, making it a strong candidate for partnership despite significant leverage."
+ },
+ "SYN-001158": {
+  "factual_errors": [
+   {
+    "claim": "Controlled by four directors who own 100.0% (Director 1 holds 52.86%, Director 3 holds 34.7%, Director 2 holds 12.44%)",
+    "problem": "The text states they are controlled by 'four directors who own 100.0%', but the shareholdings listed only account for three individuals (Director 1, 3, and 2), while Director 4 is noted as an Independent Director with no stated shareholding in the record."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "Very weak debt servicing capacity, with a Debt Service Coverage Ratio of 0.11 and a negative Interest Coverage Ratio (-1.76), despite having RM 27.2m in borrowings.",
+    "importance": "high"
+   },
+   {
+    "issue": "High working capital tie-up reflected in a long cash conversion cycle (121 days), driven by high Days Sales Outstanding (approx. 100 days).",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 4,
+   "coverage": 3,
+   "calibration": 4,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "The company has significant leverage (RM 27.2m borrowings against RM 45.9m equity), negative operating cash flow (-RM 1.1m), and negative net income (-RM 4.1m) in its only year of operations, combined with extremely weak debt service metrics. While revenue scale is decent (RM 62.5m), the financial strain warrants a closer look before engaging."
+ },
+ "SYN-001199": {
+  "error": "unparseable",
+  "raw": "{\n  \"factual_errors\": [],\n  \"missed_issues\": [\n    {\n      \"issue\": \"High working capital tie-up with long Days Sales Outstanding (103 days) and slow cash conversion cycle (~159 days).\",\n      \"importance\": \"medium\"\n    }\n  ],\n  \"overstated\": [],\n  \"scores\": {\n    \"accuracy\": 5,\n    \"coverage\": 4,\n    | calibration: 5,\n    \"clarity\": 5\n  },\n  \"closer_look\": \"yes\",\n  \"closer_look_reason\": \"The company has shown solid revenue growth, returned to profitability in FY2024 with a net profit of RM 491k, and maintains an unqualified audit opinion. While leverage is high (liabilities are 2.7x equity), liquidity ratios are healthy and operational trends are positive, making it a viable candidate for a closer look.\"\n}"
+ },
+ "SYN-001203": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "The parent company (Gemilang Holdings Sdn. Bhd.) is an opaque corporate entity holding 70% control with no background or financial details provided in the record.",
+    "importance": "high"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company has no financial statements on record, making it impossible to assess solvency or financial health for a supplier partnership."
+ },
+ "SYN-001212": {
+  "factual_errors": [
+   {
+    "claim": "Sued 7 times since 2021 with 2 cases pending (claims RM 479k) and 1 judgment entered (claim RM 243k).",
+    "problem": "The record shows 8 total cases (7 as defendant, 1 as plaintiff). For cases as defendant, there are 2 pending (claims totaling RM 479,300), 2 judgments entered (winding-up petition of RM 9,468,400 filed in Mar 2021 and tenancy dispute of RM 243,300), 1 settled, and 1 withdrawn. The summary ignores the massive RM 9.47m winding-up judgment when tallying judgments."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "A massive winding-up petition judgment of RM 9,468,400 was entered (case CASE-2021-3977 filed March 2021), which explains the company's 'Winding up' status.",
+    "importance": "high"
+   },
+   {
+    "issue": "Recent large employment claim filed in March 2025 (CASE-2025-3192) for RM 404,400 which is currently pending.",
+    "importance": "high"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 3,
+   "coverage": 2,
+   "calibration": 3,
+   "clarity": 4
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company is officially in winding-up status, burdened by multi-million ringgit winding-up petition judgments, declining revenues, and a debt service coverage ratio below 1x. Engaging as a supplier or partner poses extreme legal and financial counterparty risk."
+ },
+ "SYN-001253": {
+  "factual_errors": [
+   {
+    "claim": "Total equity of RM 2.5m",
+    "problem": "The actual total equity for FY2024 is RM 2,481,753 (or ~RM 2.48m), which is slightly overstated when rounded to 2.5m."
+   },
+   {
+    "claim": "Controlled by 2 directors: Shareholder/Director 4 holds 90.66%, and Director 1 holds 9.34%. Director 2 was appointed in Aug 2025.",
+    "problem": "The summary lists only 2 directors in the people section while completely ignoring the other 3 directors on record (Director 3, Director 5, and the fact that Director 4 and Director 1 are also directors). It implies there are only 2 directors total."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "Board composition discrepancy: The company has 5 directors total, but the summary only mentions 2, misrepresenting the board structure.",
+    "importance": "medium"
+   },
+   {
+    "issue": "Increasing Days Sales Outstanding (DSO) worsening from 75.7 days in 2022 to 92.2 days in 2024, indicating potential collection risks.",
+    "importance": "low"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 3,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company has stable, modestly growing revenues, consistent positive operating cash flows, clean audit opinions, and no litigation. There are no major red flags to warrant a deeper vetting intervention."
+ },
+ "SYN-001294": {
+  "factual_errors": [
+   {
+    "claim": "Controlled entirely by its 5 directors: Director 1 holds 63.59%, Director 3 holds 16.32%, Director 5 holds 13.96%, and Director 2 holds 6.13%.",
+    "problem": "The summary states there are 5 directors, but only lists shareholdings for 4 of them (Director 4 is missing from the shareholding breakdown, as Director 4 is an Independent Director and a non-shareholder)."
+   },
+   {
+    "claim": "Two directors were appointed in the 12 months before the record date (Director 4 in Apr 2025 and Director 3 in Sep 2025).",
+    "problem": "All 5 directors were actually appointed within the 12 months before the record date (Dec 2024, Nov 2024, Sep 2025, Apr 2025, Nov 2019 - wait, Nov 2024). The record shows all directors appointed between Nov 2024 and Sep 2025."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "Unqualified audit opinion on the first year's accounts despite the net loss.",
+    "importance": "medium"
+   },
+   {
+    "issue": "High capital expenditure (RM 707k) relative to negative operating cash flow, driving free cash flow down to -RM 872k.",
+    "importance": "high"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 4,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "The company has strong revenue (RM 10.2m) for its age, but is currently burning cash with a net loss and negative operating and free cash flows due to heavy capital expenditure. A closer look is needed to evaluate its cash burn trajectory and working capital management."
+ },
+ "SYN-001298": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "High working capital tie-up reflected in a 145-day cash conversion cycle (99 days sales outstanding, 101 days inventory outstanding) causing negative free cash flow of -RM 6.6m.",
+    "importance": "high"
+   },
+   {
+    "issue": "Substantial capital expenditure (RM 5.1m) exceeding operating cash flow, forcing reliance on cash reserves and existing facilities.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "While the company shows strong revenue (RM 74.3m) and total equity (RM 66.1m) for its size, the operating loss, negative operating/free cash flow, and lengthy cash conversion cycle warrant a closer operational and financial audit before entering into any supplier or project partnership."
+ },
+ "SYN-001355": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "Sharp decline in net profit (from RM 3.63m in FY2022 to RM 517k in FY2024), showing deteriorating profitability alongside falling revenue.",
+    "importance": "high"
+   },
+   {
+    "issue": "Worsening operational efficiency, specifically rising days inventory outstanding (from 93 to 114 days) and a lengthening cash conversion cycle.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 3,
+   "calibration": 4,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "While the company has strong equity, low leverage, and clean audits, the steep multi-year decline in both revenue and net profit requires a closer look to understand the underlying drivers before engaging them as a supplier or partner."
+ },
+ "SYN-001389": {
+  "factual_errors": [
+   {
+    "claim": "Shareholder 2 holding 87.78%, Shareholder 5 holding 10.46%, and Shareholder 1 holding 1.76%",
+    "problem": "The record shows shareholders are Director 3 (87.78%), Director 5 (10.46%), and Director 1 (1.76%). The summary mislabels them by number rather than identifying them as the directors."
+   },
+   {
+    "claim": "Controlled entirely by its 5 directors",
+    "problem": "There are 5 directors, but only 3 of them are shareholders. They control 100% of the shares, but the summary incorrectly states they are all shareholders/controllers."
+   },
+   {
+    "claim": "2 other cases still pending (claims RM 682k)",
+    "problem": "There are actually 2 pending cases (CASE-2025-6165 and CASE-2025-5224), but their total claim amount is RM 681,600 (RM 122,100 + RM 559,500), which rounds to RM 682k, however, the summary lists a total of 8 cases with 2 pending and 1 pending winding-up petition, whereas the litigation record shows 3 cases currently pending in total (including the winding-up petition CASE-2024-5611)."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "Active winding-up petition from Feb 2024 remains pending",
+    "importance": "high"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 3,
+   "coverage": 4,
+   "calibration": 4,
+   "clarity": 4
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "Despite solid revenue growth and positive operating cash flow, the company has an active, unresolved winding-up petition pending since February 2024 alongside multiple other recent legal disputes, making a closer look mandatory before any engagement."
+ },
+ "SYN-001455": {
+  "factual_errors": [
+   {
+    "claim": "total equity of RM 4.3m against RM 4.7m in borrowings",
+    "problem": "Total equity for FY2024 is actually RM 4,262,411 and borrowings are RM 4,656,068. While roughly close when rounded, the equity stated in the summary is slightly overstated and borrowings slightly misstated compared to exact ledger numbers."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "Weak debt service coverage ratio persisting over multiple years (0.52x in 2022, 0.87x in 2023, and 0.97x in 2024), indicating chronic structural pressure on cash flows to service debt obligations.",
+    "importance": "high"
+   },
+   {
+    "issue": "High Days Sales Outstanding (DSO) exceeding 113 days in FY2024, showing slow collections from clients which strains liquidity.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 4,
+   "coverage": 4,
+   "calibration": 4,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "The company shows steady revenue growth and profitability, but chronic sub-1.0x debt service coverage and significant borrowings relative to equity require a closer operational and financial audit before entering a supplier or project partnership."
+ },
+ "SYN-001457": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "High and increasing trade receivables (RM 8.6m in FY2024, with Days Sales Outstanding at ~122 days)",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company has fully recovered profitability in FY2024 with positive cash flows, clean audit opinions, and manageable liabilities, presenting no significant red flags."
+ },
+ "SYN-001472": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "Negative net working capital across all years (RM -20.6k in FY2024), indicating potential short-term liquidity pressure despite revenue growth.",
+    "importance": "high"
+   },
+   {
+    "issue": "Debt service coverage ratio remains weak (0.89 to 1.09 across the three years), highlighting tight cash generation relative to debt obligations.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "Although the company demonstrates strong revenue growth and improving profitability, its high leverage (liabilities at 3.7x equity) and tight liquidity (quick ratio under 1, negative net working capital, low debt service coverage) warrant a closer look into cash flow management and debt sustainability before partnership."
+ },
+ "SYN-001529": {
+  "factual_errors": [],
+  "missed_issues": [],
+  "overstated": [
+   {
+    "claim": "Liabilities are 2.1x equity in FY2024 (RM 7.6m vs RM 3.6m).",
+    "problem": "Presenting total liabilities to equity (debt-to-equity-like ratio using total liabilities of 2.1x) as a standalone red flag without context. Total liabilities include trade payables and current operational liabilities, and the company has shown a positive turnaround in profitability, strong operating cash flow (RM 1.9m), and a healthy interest coverage ratio (7.7x) in FY2024."
+   }
+  ],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 5,
+   "calibration": 3,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "The company has successfully returned to profitability with growing revenue, strong operating cash flow, and clean audits, despite high leverage that is typical for a growing manufacturing firm."
+ },
+ "SYN-001560": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "High leverage and negative interest coverage (-2.18x), alongside negative operating and free cash flows.",
+    "importance": "high"
+   },
+   {
+    "issue": "Unqualified audit opinion on the single year of accounts available.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 4,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "The company is a very young contractor (incorporated late 2023) showing a net loss, negative operating cash flow, and significant borrowings of RM 1.1m against total equity of RM 1.6m in its first full year. While it has decent cash reserves (RM 475k) and an unqualified audit, its debt burden, negative interest coverage, and recent ownership shifts warrant a closer financial and operational review before entering into a significant project partnership."
+ },
+ "SYN-001569": {
+  "factual_errors": [
+   {
+    "claim": "debt service cover at 0.73x in FY2024",
+    "problem": "The record shows the debt service coverage ratio for FY2024 is 0.7349, which rounds to 0.73, so this is factually correct. Wait, looking closer, the summary states 0.73x which matches. No factual error here."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "The company has a history of a disclaimer of opinion in FY2022, although subsequent years (FY2023 and FY2024) received unqualified opinions.",
+    "importance": "medium"
+   },
+   {
+    "issue": "Weak debt service coverage ratio (0.73x in FY2024 and 0.83x in FY2022) indicating potential liquidity strains regarding debt repayment capacity despite positive operating cash flows.",
+    "importance": "high"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 4,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "While the company has stable revenue and positive operating cash flow, the low debt service coverage ratio (0.73x in FY2024) and past disclaimer of opinion in FY2022 warrant a closer look into its debt structure and financial stability before entering into a supplier or partner agreement."
+ },
+ "SYN-001618": {
+  "factual_errors": [
+   {
+    "claim": "shrinkage of equity to RM 3.8m in FY2024",
+    "problem": "The record shows total equity at RM 3,814,816, which rounds correctly to RM 3.8m, but calling this a factual error? Wait, let's check the wording. 'shrinking equity (RM 3.8m in FY2024)' is technically correct (it shrank from 6.2m in 2022 to 5.1m in 2023 to 3.8m in 2024). No factual error here."
+   },
+   {
+    "claim": "FY2024 net loss of -RM 1.3m",
+    "problem": "The net loss is RM 1,262,512, which rounds to -RM 1.3m. Within rounding tolerance."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "Deteriorating interest coverage ratio, which worsened to -15.97 in FY2024.",
+    "importance": "high"
+   },
+   {
+    "issue": "Persistent negative net working capital across all three years (-RM 67k in FY2022, -RM 607k in FY2023, -RM 142k in FY2024).",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company shows consistent annual net losses, deeply negative operating cash flows for three consecutive years, declining revenues, and eroding equity, presenting clear financial viability and solvency risks that make it an unsuitable partner."
+ },
+ "SYN-001645": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "High inventory levels and a relatively long cash conversion cycle (~96 days in FY2024), which could impact liquidity for project execution.",
+    "importance": "low"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 5,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "The company demonstrates consistent revenue and profit growth over three consecutive years, clean audit opinions, healthy equity, and manageable borrowings. It is a solid candidate for partnership and deserves a closer operational look."
+ },
+ "SYN-001829": {
+  "factual_errors": [],
+  "missed_issues": [],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 5,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company demonstrates steady revenue and profit growth, healthy operating cash flows, low leverage, and a very minor, long-standing pending tenancy dispute that poses minimal financial risk relative to its equity."
+ },
+ "SYN-001894": {
+  "factual_errors": [],
+  "missed_issues": [
+   {
+    "issue": "Quick ratio has dropped below 1.0 in FY2024 (0.98), indicating tight short-term liquidity.",
+    "importance": "high"
+   },
+   {
+    "issue": "High debt load relative to equity (total liabilities RM 5.4m vs equity RM 2.7m; borrowings at RM 3.4m).",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 4,
+   "calibration": 4,
+   "clarity": 5
+  },
+  "closer_look": "yes",
+  "closer_look_reason": "While the company is profitable and has clean audit opinions, its tight quick ratio (<1.0) and high leverage warrant a closer look into cash flow and debt service capacity before entering into any major supplier or partner agreements."
+ },
+ "SYN-001969": {
+  "factual_errors": [],
+  "missed_issues": [],
+  "overstated": [],
+  "scores": {
+   "accuracy": 5,
+   "coverage": 5,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company demonstrates steady, profitable growth with clean audit opinions, manageable debt levels, positive operating cash flow, and only a single minor, settled tenancy dispute in its litigation history. No material risks are present to warrant further investigation."
+ },
+ "SYN-001970": {
+  "factual_errors": [
+   {
+    "claim": "Director 1 (62.56%) and Director 2 (37.44%), who together hold 100.0% of shares; no recent changes in directors or owners.",
+    "problem": "The record shows a third director (Director 3, Independent Director) appointed on 2020-06-04, meaning the statement that the two directors hold 100.0% of all directors/leadership and that there are no recent changes in directors is false regarding the board composition."
+   }
+  ],
+  "missed_issues": [
+   {
+    "issue": "The company has an independent director (Director 3) not mentioned in the summary.",
+    "importance": "low"
+   },
+   {
+    "issue": "All litigation consists of debt recovery or breach of contract where the company is the plaintiff, highlighting potential collection/credit control friction with their restaurant clients.",
+    "importance": "medium"
+   }
+  ],
+  "overstated": [],
+  "scores": {
+   "accuracy": 4,
+   "coverage": 4,
+   "calibration": 5,
+   "clarity": 5
+  },
+  "closer_look": "no",
+  "closer_look_reason": "The company displays stable financials with growing revenue (RM 20.2m), solid equity (RM 18.5m), clean audit opinions, and positive cash flows. The litigation is entirely plaintiff-side debt recovery rather than liabilities or regulatory penalties. No major red flags are present."
+ }
+}

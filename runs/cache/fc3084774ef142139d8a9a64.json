@@ -1,0 +1,47 @@
+{
+ "key": "fc3084774ef142139d8a9a64",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Sinar Sinar Pelancongan Sdn. Bhd. (SYN-001212)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Hospitality. Registered in: Kuala Lumpur. Nature of business (as filed; any place named here may differ from the registered state): Hotel butik di Kuching.\n- Status: Winding up. Private limited company, incorporated 17 Jan 1998 (28 years before the record date).\n- Share capital RM 100k.\n\n## Directors and shareholders\n- 3 directors: Director 1 (Managing Director, since Apr 2014); Director 2 (Executive Director, since Oct 2024); Director 3 (Director, since Sep 2001).\n- Shareholders: Director 3 56.47% (director); Director 2 33.42% (director); Director 1 10.11% (director).\n- Largest shareholder: Director 3 (56.47%).\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 30 Sep 2024 (15 months before the record date).\n- Audit: FY2022 Audit Firm 8, Unqualified; FY2023 Audit Firm 8, Unqualified; FY2024 Audit Firm 8, Unqualified.\n- Revenue: FY2022 RM 7.0m, FY2023 RM 5.8m, FY2024 RM 4.5m.\n- Gross profit: FY2022 RM 4.5m, FY2023 RM 3.7m, FY2024 RM 2.5m.\n- Operating profit: FY2022 RM 618k, FY2023 RM 271k, FY2024 RM 106k.\n- Profit after tax: FY2022 RM 405k, FY2023 RM 153k, FY2024 RM 39k.\n- Operating cash flow: FY2022 RM 708k, FY2023 RM 115k, FY2024 RM 109k.\n- Cash: FY2022 RM 1.2m, FY2023 RM 728k, FY2024 RM 556k.\n- Borrowings: FY2022 RM 1.5m, FY2023 RM 1.3m, FY2024 RM 996k.\n- Total liabilities: FY2022 RM 2.8m, FY2023 RM 1.5m, FY2024 RM 1.2m.\n- Total equity: FY2022 RM 7.8m, FY2023 RM 7.9m, FY2024 RM 7.9m.\n- Revenue change FY2022 to FY2024: -35%; latest year on year: -22%.\n- FY2024 ratios: gross margin 55.6%, net margin 0.9%, quick ratio 2.42x, liabilities/equity 0.15x, interest cover 1.93x, debt service cover 0.87x, days sales outstanding 31.\n\n## Litigation\n- 8 court cases: 7 against the company (defendant), 1 brought by it.\n- Against the company: Winding-up petition, High Court (Kuala Lumpur), filed 28 Mar 2021, Judgment entered, claim RM 9.5m.\n- Against the company: Construction dispute, Sessions Court (Kuala Lumpur), filed 6 May 2021, Withdrawn, claim RM 115k.\n- Against the company: Employment claim, Magistrates' Court (Kuala Lumpur), filed 13 Jul 2021, Pending, claim RM 75k.\n- Against the company: Winding-up petition, High Court (Kuala Lumpur), filed 8 Jul 2022, Judgment entered, claim RM 301k.\n- Against the company: Construction dispute, Sessions Court (Kuala Lumpur), filed 14 Jan 2024, Settled, claim RM 107k.\n- Against the company: Tenancy dispute, Sessions Court (Kuala Lumpur), filed 27 Nov 2024, Judgment entered, claim RM 243k.\n- Against the company: Employment claim, Sessions Court (Kuala Lumpur), filed 24 Mar 2025, Pending, claim RM 404k.\n- Brought by the company: 1 (Debt recovery); 1 withdrawn; total claimed RM 313k.\n\n## Red flags (computed by rules, most severe first)\n- [HIGH] Company status is 'Winding up'.\n- [HIGH] Judgment entered on 2 winding-up petitions against the company (filed Mar 2021, claim RM 9.5m; filed Jul 2022, claim RM 301k), consistent with its status 'Winding up'.\n- [MEDIUM] FY2024: debt service cover is 0.87x (below 1x: cash earnings don't cover interest and repayments).\n- [MEDIUM] Revenue fell 35% from FY2022 to FY2024 (RM 7.0m to RM 4.5m).\n- [MEDIUM] Sued 7 times since 2021 (1 filed in 2025), mostly construction dispute; 2 other cases still pending, claims RM 479k, 6% of FY2024 equity; judgment entered in 1 case (claims RM 243k; the record doesn't say which side won).\n\n## Context (not red flags)\n- None."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Company status is 'Winding up'; Judgment entered on 2 winding-up petitions (filed Mar 2021, claim RM 9.5m; filed Jul 2022, claim RM 301k); FY2024 debt service cover is 0.87x; Revenue fell 35% from FY2022 to FY2024 (RM 7.0m to RM 4.5m); Sued 7 times since 2021 (claims pending RM 479k, judgment entered RM 243k).\n\n- **Business:** Operates a boutique hotel in Kuching, registered in Kuala Lumpur. Incorporated on 17 Jan 1998 (28 years old), status is winding up.\n- **Finances:** FY2024 revenue RM 4.5m, net profit RM 39k, and equity RM 7.9m. Revenue and operating profit show a declining trend from FY2022 to FY2024.\n- **People:** Controlled by directors Director 3 (56.47%), Director 2 (33.42%), and Director 1 (10.11%). Director 2 joined in Oct 2024.\n- **Litigation:** 7 cases against the company, 1 brought by it.\n- **Gaps:** The record doesn't state which side won the tenancy dispute judgment of RM 243k.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3tQUedXWpzr9GYtoP1/IOWfpAZuOPFJGnzldfgaUoiGInTm05GLyoph3IJwpVUTlk+vsQ8K1Mql1Ah9RFz6Peb82J8qLBCjl9z9mdZMHwLMwv6erxVgstEr4mcT+9c+WJQT0s9CpNUNvaiocS98gbqAGaUn20h1mrgdvYxyW8VRjhszB378/NnBxDtID65ZNsnf1vHjcAqggQLsm7c="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189426,
+  "id": "8awPa8PPNZSLiLMPocj52Aw",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 328,
+   "prompt_tokens": 1839,
+   "total_tokens": 2167
+  }
+ },
+ "text": "**Red flags:** Company status is 'Winding up'; Judgment entered on 2 winding-up petitions (filed Mar 2021, claim RM 9.5m; filed Jul 2022, claim RM 301k); FY2024 debt service cover is 0.87x; Revenue fell 35% from FY2022 to FY2024 (RM 7.0m to RM 4.5m); Sued 7 times since 2021 (claims pending RM 479k, judgment entered RM 243k).\n\n- **Business:** Operates a boutique hotel in Kuching, registered in Kuala Lumpur. Incorporated on 17 Jan 1998 (28 years old), status is winding up.\n- **Finances:** FY2024 revenue RM 4.5m, net profit RM 39k, and equity RM 7.9m. Revenue and operating profit show a declining trend from FY2022 to FY2024.\n- **People:** Controlled by directors Director 3 (56.47%), Director 2 (33.42%), and Director 1 (10.11%). Director 2 joined in Oct 2024.\n- **Litigation:** 7 cases against the company, 1 brought by it.\n- **Gaps:** The record doesn't state which side won the tenancy dispute judgment of RM 243k.",
+ "latency_s": 1.23,
+ "saved_at": "2026-12-02T05:30:26+0000"
+}

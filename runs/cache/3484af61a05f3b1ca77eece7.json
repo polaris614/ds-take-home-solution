@@ -1,0 +1,55 @@
+{
+ "key": "3484af61a05f3b1ca77eece7",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Maju Jaya Management Sdn. Bhd. (SYN-001294)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Professional Services. Registered in: Pahang. Nature of business (as filed; any place named here may differ from the registered state): Perunding pengurusan untuk PKS.\n- Status: Active. Private limited company, incorporated 1 Nov 2023 (2 years before the record date).\n- Share capital RM 100k.\n\n## Directors and shareholders\n- 5 directors: Director 1 (Managing Director, since Dec 2024); Director 2 (Executive Director, since Nov 2024); Director 3 (Director, since Sep 2025); Director 4 (Independent Director, since Apr 2025); Director 5 (Director, since Nov 2024).\n- 2 of 5 directors appointed in the 12 months to the record date: Director 3 (Sep 2025), Director 4 (Apr 2025).\n- Shareholders: Director 1 63.59% (director); Director 3 16.32% (director); Director 5 13.96% (director); Director 2 6.13% (director).\n- Largest shareholder: Director 1 (63.59%).\n- Directors holding no shares: Director 4.\n\n## Financials\n- 1 year(s) of accounts, FY2024 to FY2024; latest year ended 30 Sep 2024 (15 months before the record date).\n- Audit: FY2024 Audit Firm 5, Unqualified.\n- Revenue: FY2024 RM 10.2m.\n- Gross profit: FY2024 RM 5.7m.\n- Operating profit: FY2024 -RM 770k.\n- Profit after tax: FY2024 -RM 843k.\n- Operating cash flow: FY2024 -RM 165k.\n- Cash: FY2024 RM 786k.\n- Borrowings: FY2024 RM 1.3m.\n- Total liabilities: FY2024 RM 2.6m.\n- Total equity: FY2024 RM 5.2m.\n- FY2024 ratios: gross margin 56.3%, net margin -8.3%, quick ratio 1.69x, liabilities/equity 0.49x, interest cover -10.47x, debt service cover -2.12x, days sales outstanding 39.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] FY2024: a net loss of -RM 843k (net margin -8.3%) and negative operating cash flow of -RM 165k.\n\n## Context (not red flags)\n- Young company: incorporated 1 Nov 2023.\n- Only 1 year(s) of accounts on record."
+   },
+   {
+    "role": "assistant",
+    "content": "**Red flags:** FY2024 net loss of -RM 843k and negative operating cash flow of -RM 165k.\n\n- **Business:** Provides management consultancy for SMEs in Pahang. Active private limited company incorporated on 1 Nov 2023 (2 years old). Share capital is RM 100k.\n- **Finances:** FY2024 revenue was RM 10.2m with a gross profit of RM 5.7m, operating profit of -RM 770k, cash of RM 786k, borrowings of RM 1.3m, liabilities of RM 2.6m, and equity of RM 5.2m. Audit was unqualified.\n- **People:** Controlled by 5 directors who are also shareholders, except Director 4 who holds no shares. Director 1 is the largest shareholder with 63.59%. Director 3 and Director 4 were appointed in the 12 months to the record date.\n- **Litigation:** None on record.\n- **Gaps:** Record only contains 1 year of accounts (FY2024)."
+   },
+   {
+    "role": "user",
+    "content": "Your summary has these problems:\n- It is 136 words; the limit is 120. Cut the least decision-relevant detail.\n\nRewrite it to fix them, keeping the same format and everything else that was right. Output only the summary."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** FY2024 net loss of -RM 843k and negative operating cash flow of -RM 165k.\n\n- **Business:** SME management consultancy in Pahang. Active private limited company incorporated on 1 Nov 2023 (2 years old). Share capital RM 100k.\n- **Finances:** FY2024 revenue RM 10.2m, gross profit RM 5.7m, net loss -RM 843k, operating cash flow -RM 165k, cash RM 786k, borrowings RM 1.3m, and equity RM 5.2m. Audit was unqualified.\n- **People:** Controlled by 5 directors holding shares, except Director 4. Largest shareholder is Director 1 (63.59%). Director 3 and Director 4 were appointed within 12 months.\n- **Litigation:** None on record.\n- **Gaps:** Record only contains 1 year of accounts (FY2024).",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3sd/CZ43bwz0iuJsd7u2ELg33eIdOpDe0JrQmGOXzTa+I6NwCkYzWSD+0JIgGXNQpkvBJ2IHMXpm5xB2hhw1wXNFqS3AQCCZaKRL/AZBr/2tGc2HuZz/afg9C44wtaYWlV6D/Bk1k88TftPXYRDbQBJ4ezWYfWMo6KRds8qJiX4kHSP2rJFZJslVt4JCPlVsgFGaYE+6UYhuRq63OE="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189456,
+  "id": "D60Pa57rN6zhytMP6PKS-A8",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 229,
+   "prompt_tokens": 1502,
+   "total_tokens": 1731
+  }
+ },
+ "text": "**Red flags:** FY2024 net loss of -RM 843k and negative operating cash flow of -RM 165k.\n\n- **Business:** SME management consultancy in Pahang. Active private limited company incorporated on 1 Nov 2023 (2 years old). Share capital RM 100k.\n- **Finances:** FY2024 revenue RM 10.2m, gross profit RM 5.7m, net loss -RM 843k, operating cash flow -RM 165k, cash RM 786k, borrowings RM 1.3m, and equity RM 5.2m. Audit was unqualified.\n- **People:** Controlled by 5 directors holding shares, except Director 4. Largest shareholder is Director 1 (63.59%). Director 3 and Director 4 were appointed within 12 months.\n- **Litigation:** None on record.\n- **Gaps:** Record only contains 1 year of accounts (FY2024).",
+ "latency_s": 0.91,
+ "saved_at": "2026-12-02T05:30:56+0000"
+}

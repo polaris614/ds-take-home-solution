@@ -1,0 +1,47 @@
+{
+ "key": "aff1407ff54cb4f18f2b2902",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Everbright Teguh Hotel Sdn. Bhd. (SYN-001253)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Hospitality, Selangor. Business: Boutique hotel in Kuantan.\n- Status: Active. Private limited company, incorporated 29 Jul 1989 (36 years before the record date).\n- Share capital RM 500k.\n\n## Directors and shareholders\n- 5 directors: Director 1 (Managing Director, since Jun 2018); Director 2 (Director, since Aug 2025); Director 3 (Director, since Oct 2018); Director 4 (Executive Director, since Sep 1999); Director 5 (Independent Director, since Nov 1993).\n- 1 of 5 directors appointed in the 12 months to the record date: Director 2 (Aug 2025).\n- Shareholders: Director 4 90.66% (director); Director 1 9.34% (director).\n- Directors together hold 100.0%.\n\n## Financials\n- 2 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 1, Unqualified; FY2024 Audit Firm 1, Unqualified.\n- Revenue: FY2022 RM 6.2m, FY2024 RM 6.5m.\n- Gross profit: FY2022 RM 3.7m, FY2024 RM 4.0m.\n- Operating profit: FY2022 RM 478k, FY2024 RM 489k.\n- Profit after tax: FY2022 RM 265k, FY2024 RM 269k.\n- Operating cash flow: FY2022 RM 777k, FY2024 RM 602k.\n- Cash: FY2022 RM 476k, FY2024 RM 472k.\n- Borrowings: FY2022 RM 2.3m, FY2024 RM 2.5m.\n- Total liabilities: FY2022 RM 3.5m, FY2024 RM 3.3m.\n- Total equity: FY2022 RM 2.1m, FY2024 RM 2.5m.\n- Revenue change FY2022 to FY2024: +5%; latest year on year: +5%.\n- FY2024 ratios: gross margin 62.0%, net margin 4.1%, quick ratio 1.72x, liabilities/equity 1.35x, interest cover 3.62x, debt service cover 2.61x, days sales outstanding 92.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- None.\n\n## Context (not red flags)\n- Only 2 year(s) of accounts on record."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** None found in the record.\n\n- **Business:** Active boutique hotel operator in Kuantan, Selangor, incorporated on 29 Jul 1989 (36 years old), with share capital of RM 500k.\n- **Finances:** In FY2024, revenue grew 5.0% to RM 6.5m, with operating profit of RM 489k and profit after tax of RM 269k. Balance sheet shows RM 472k in cash, RM 2.5m in borrowings, and total equity of RM 2.5m.\n- **People:** Controlled by 2 directors: Shareholder/Director 4 holds 90.66%, and Director 1 holds 9.34%. Director 2 was appointed in Aug 2025.\n- **Litigation:** None on record.\n- **Gaps:** Only 2 years of accounts on record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3sv3v9mp1fPVrg6qEY70bh2BAOyJsyIwxZvIk/YZqozzHpwJVYNTbjUDPrWatUQBi5JWYKulVewEWOf0rUPOllC4KtesGkBDhK7gOwdrBQlV8XBe+jRPFeeEIQj08ht4Q1hBC0qEP1Nl1HwLV4ep1OKiAUSoLVg2anvKZA52epy3uXzlhl5PnpEHTzB/ZOuArQLTLq45xbH+3apdLE="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187754,
+  "id": "aaYPa9_mI8mUiLMPr7GMsQg",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 210,
+   "prompt_tokens": 1192,
+   "total_tokens": 1402
+  }
+ },
+ "text": "**Red flags:** None found in the record.\n\n- **Business:** Active boutique hotel operator in Kuantan, Selangor, incorporated on 29 Jul 1989 (36 years old), with share capital of RM 500k.\n- **Finances:** In FY2024, revenue grew 5.0% to RM 6.5m, with operating profit of RM 489k and profit after tax of RM 269k. Balance sheet shows RM 472k in cash, RM 2.5m in borrowings, and total equity of RM 2.5m.\n- **People:** Controlled by 2 directors: Shareholder/Director 4 holds 90.66%, and Director 1 holds 9.34%. Director 2 was appointed in Aug 2025.\n- **Litigation:** None on record.\n- **Gaps:** Only 2 years of accounts on record.",
+ "latency_s": 0.93,
+ "saved_at": "2026-12-02T05:02:34+0000"
+}

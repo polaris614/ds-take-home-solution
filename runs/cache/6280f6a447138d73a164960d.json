@@ -1,0 +1,47 @@
+{
+ "key": "6280f6a447138d73a164960d",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Unity Cahaya Bina Sdn. Bhd. (SYN-001645)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Construction. Registered in: Kuala Lumpur. Nature of business (as filed; any place named here may differ from the registered state): Renovation and interior fit-out for offices.\n- Status: Active. Private limited company, incorporated 25 May 2002 (24 years before the record date).\n- Share capital RM 1.0m.\n\n## Directors and shareholders\n- 3 directors: Director 1 (Managing Director, since Apr 2023); Director 2 (Executive Director, since Dec 2021); Director 3 (Director, since Oct 2013).\n- Shareholders: Director 1 74.26% (director); Director 3 25.07% (director); Director 2 0.67% (director).\n- Largest shareholder: Director 1 (74.26%).\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 30 Sep 2024 (15 months before the record date).\n- Audit: FY2022 Audit Firm 1, Unqualified; FY2023 Audit Firm 1, Unqualified; FY2024 Audit Firm 1, Unqualified.\n- Revenue: FY2022 RM 19.4m, FY2023 RM 20.5m, FY2024 RM 21.3m.\n- Gross profit: FY2022 RM 2.8m, FY2023 RM 3.0m, FY2024 RM 3.5m.\n- Operating profit: FY2022 RM 1.0m, FY2023 RM 1.2m, FY2024 RM 1.4m.\n- Profit after tax: FY2022 RM 623k, FY2023 RM 756k, FY2024 RM 931k.\n- Operating cash flow: FY2022 RM 1.5m, FY2023 RM 1.7m, FY2024 RM 1.7m.\n- Cash: FY2022 RM 1.0m, FY2023 RM 985k, FY2024 RM 1.9m.\n- Borrowings: FY2022 RM 3.7m, FY2023 RM 3.9m, FY2024 RM 4.1m.\n- Total liabilities: FY2022 RM 8.3m, FY2023 RM 9.0m, FY2024 RM 9.1m.\n- Total equity: FY2022 RM 11.3m, FY2023 RM 11.8m, FY2024 RM 12.4m.\n- Revenue change FY2022 to FY2024: +10%; latest year on year: +4%.\n- FY2024 ratios: gross margin 16.4%, net margin 4.4%, quick ratio 1.18x, liabilities/equity 0.73x, interest cover 6.46x, debt service cover 3.33x, days sales outstanding 50.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- None.\n\n## Context (not red flags)\n- None."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** None found in the record.\n\n- **Business:** Office renovation and interior fit-out contractor registered in Kuala Lumpur, active since 25 May 2002 with a share capital of RM 1.0m.\n- **Finances:** In FY2024, revenue reached RM 21.3m (+4% year-on-year) with a profit after tax of RM 931k, operating cash flow of RM 1.7m, cash of RM 1.9m, borrowings of RM 4.1m, and total equity of RM 12.4m.\n- **People:** Controlled by Director 1 (74.26%), alongside Director 3 (25.07%) and Director 2 (0.67%), all holding shares and directorships.\n- **Litigation:** None on record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vOc38yO41YQFccOwZ245BtTq0iUywzTxIcmsti7Vak9Nwogua/X9NpE2D+bJ5FuggAcnrFeGH3feojEwg1V3YexSXjoo2iGEL1l9aOvMOTuacgA2lt61tAxbKVeaThgc7ZMC96xLc3z2Lo94lxRHCKkisV7q5LleQ7ZppdFGWyGO51w8AAKxoIYlwugR3iPph/YqwsP61EKKjSym4="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189521,
+  "id": "UK0Pa-X2NdWRytMPzPi_8A8",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 192,
+   "prompt_tokens": 1309,
+   "total_tokens": 1501
+  }
+ },
+ "text": "**Red flags:** None found in the record.\n\n- **Business:** Office renovation and interior fit-out contractor registered in Kuala Lumpur, active since 25 May 2002 with a share capital of RM 1.0m.\n- **Finances:** In FY2024, revenue reached RM 21.3m (+4% year-on-year) with a profit after tax of RM 931k, operating cash flow of RM 1.7m, cash of RM 1.9m, borrowings of RM 4.1m, and total equity of RM 12.4m.\n- **People:** Controlled by Director 1 (74.26%), alongside Director 3 (25.07%) and Director 2 (0.67%), all holding shares and directorships.\n- **Litigation:** None on record.",
+ "latency_s": 1.02,
+ "saved_at": "2026-12-02T05:32:01+0000"
+}

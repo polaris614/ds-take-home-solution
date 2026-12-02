@@ -1,0 +1,55 @@
+{
+ "key": "01bb227972dc5cf327eb2c26",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Teguh Bestari Medical Sdn. Bhd. (SYN-000640)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Healthcare. Registered in: Sabah. Nature of business (as filed; any place named here may differ from the registered state): Dental clinic and orthodontic services.\n- Status: Active. Private limited company, incorporated 17 Oct 1988 (37 years before the record date).\n- Share capital RM 100k.\n\n## Directors and shareholders\n- 2 directors: Director 1 (Managing Director, since May 1989); Director 2 (Director, since Dec 1994).\n- Shareholders: Director 1 63.91% (director); Director 2 36.09% (director).\n- Largest shareholder: Director 1 (63.91%).\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 7, Unqualified; FY2023 Audit Firm 7, Unqualified; FY2024 Audit Firm 7, Unqualified.\n- Revenue: FY2022 RM 1.1m, FY2023 RM 1.1m, FY2024 RM 1.2m.\n- Gross profit: FY2022 RM 507k, FY2023 RM 505k, FY2024 RM 493k.\n- Operating profit: FY2022 RM 129k, FY2023 RM 143k, FY2024 RM 144k.\n- Profit after tax: FY2022 RM 80k, FY2023 RM 90k, FY2024 RM 90k.\n- Operating cash flow: FY2022 RM 161k, FY2023 RM 151k, FY2024 RM 169k.\n- Cash: FY2022 RM 47k, FY2023 RM 134k, FY2024 RM 59k.\n- Borrowings: FY2022 RM 435k, FY2023 RM 443k, FY2024 RM 471k.\n- Total liabilities: FY2022 RM 606k, FY2023 RM 562k, FY2024 RM 571k.\n- Total equity: FY2022 RM 488k, FY2023 RM 551k, FY2024 RM 614k.\n- Revenue change FY2022 to FY2024: +8%; latest year on year: +6%.\n- FY2024 ratios: gross margin 42.5%, net margin 7.8%, quick ratio 1.07x, liabilities/equity 0.93x, interest cover 5.58x, debt service cover 1.88x, days sales outstanding 36.\n\n## Litigation\n- 6 court cases: 1 against the company (defendant), 5 brought by it.\n- Against the company: Tenancy dispute, Sessions Court (Sabah), filed 28 Aug 2025, Judgment entered, claim RM 311k.\n- Brought by the company: 5 (Breach of contract, Debt recovery); 2 judgment entered, 1 dismissed, 1 withdrawn, 1 pending; total claimed RM 4.9m.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] Sued 1 time since 2025 (1 filed in 2025), mostly tenancy dispute; judgment entered in 1 case (claims RM 311k; the record doesn't say which side won).\n\n## Context (not red flags)\n- None."
+   },
+   {
+    "role": "assistant",
+    "content": "**Red flags:** Sued 1 time since 2025 (filed 28 Aug 2025), tenancy dispute, judgment entered, claim RM 311k.\n\n- **Business:** Dental clinic and orthodontic services in Sabah, active 37-year-old private limited company incorporated on 17 Oct 1988 with share capital of RM 100k.\n- **Finances:** FY2024 revenue grew 6% year-on-year to RM 1.2m (up 8% from FY2022's RM 1.1m), with profit after tax steady at RM 90k, positive operating cash flow of RM 169k, cash at RM 59k, borrowings of RM 471k, and total equity at RM 614k.\n- **People:** Controlled by Director 1 (Managing Director, 63.91% shareholder) and Director 2 (Director, 36.09% shareholder), with no recent changes in directors or owners.\n- **Litigation:** 6 cases total (1 against the company resulting in a RM 311k claim, and 5 brought by it claiming RM 4.9m).\n- **Gaps:** The record does not state which side won the tenancy dispute judgment against the company."
+   },
+   {
+    "role": "user",
+    "content": "Your summary has these problems:\n- It is 152 words; the limit is 120. Cut the least decision-relevant detail.\n\nRewrite it to fix them, keeping the same format and everything else that was right. Output only the summary."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Sued 1 time since 2025 (filed 28 Aug 2025), tenancy dispute, judgment entered, claim RM 311k.\n\n- **Business:** Active 37-year-old private limited dental clinic and orthodontic services provider in Sabah, incorporated 17 Oct 1988 with RM 100k share capital.\n- **Finances:** FY2024 revenue reached RM 1.2m, profit after tax was RM 90k, operating cash flow RM 169k, cash RM 59k, borrowings RM 471k, and total equity RM 614k.\n- **People:** Controlled by 63.91% shareholder Director 1 and 36.09% shareholder Director 2, with no recent changes.\n- **Litigation:** 1 case against the company (RM 311k claim) and 5 brought by it (RM 4.9m total claimed).\n- **Gaps:** The record does not state which side won the tenancy dispute judgment.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3s3OGG22btKTOss+ll5MvxY5xgPGLTiA3bmeuOdkJ8+J7vZllQqMwWeilkUMUxJ8Dl917EsE+OQ/rsycU9JceUXgt48XDeeBjUXQH9qPbKZgh6tnuMNtZRYbCeTBjdJTOXIBif20iuAqYftGmxyMZXfJru7RY52NapJFeTXNRNruVPQaxTLTpwElc++zY59fDQl6QeIABFtQ60ZdvY="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189336,
+  "id": "l6wPa-S1NofJiLMP57LVqAw",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 242,
+   "prompt_tokens": 1766,
+   "total_tokens": 2008
+  }
+ },
+ "text": "**Red flags:** Sued 1 time since 2025 (filed 28 Aug 2025), tenancy dispute, judgment entered, claim RM 311k.\n\n- **Business:** Active 37-year-old private limited dental clinic and orthodontic services provider in Sabah, incorporated 17 Oct 1988 with RM 100k share capital.\n- **Finances:** FY2024 revenue reached RM 1.2m, profit after tax was RM 90k, operating cash flow RM 169k, cash RM 59k, borrowings RM 471k, and total equity RM 614k.\n- **People:** Controlled by 63.91% shareholder Director 1 and 36.09% shareholder Director 2, with no recent changes.\n- **Litigation:** 1 case against the company (RM 311k claim) and 5 brought by it (RM 4.9m total claimed).\n- **Gaps:** The record does not state which side won the tenancy dispute judgment.",
+ "latency_s": 1.01,
+ "saved_at": "2026-12-02T05:28:56+0000"
+}

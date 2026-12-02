@@ -1,0 +1,782 @@
+{
+ "version": "v3-checked",
+ "companies": 50,
+ "format_ok": 0.86,
+ "words_median": 116,
+ "words_in_range": 0.86,
+ "numbers_checked": 992,
+ "numbers_grounded": 1.0,
+ "summaries_with_ungrounded_number": 0.0,
+ "red_flag_recall": 0.9836065573770492,
+ "companies_missing_a_red_flag": 1,
+ "false_alarm_rate": 0.0,
+ "summaries_misnaming_people": 0.0,
+ "trap_hits": {
+  "negative_leverage_misread": 0,
+  "invented_filing_gap": 0,
+  "plaintiff_litigation_as_red_flag": 0
+ },
+ "detail": [
+  {
+   "registration_number": "SYN-000029",
+   "words": 118,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 18,
+   "ungrounded": [],
+   "rule_flags": [
+    "control_change"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000067",
+   "words": 116,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 24,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage",
+    "losses_cash",
+    "low_liquidity"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000148",
+   "words": 118,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 24,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage",
+    "losses_cash",
+    "low_liquidity"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000165",
+   "words": 126,
+   "format_ok": false,
+   "format_problems": [
+    "126 words"
+   ],
+   "numbers_total": 22,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000217",
+   "words": 117,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 18,
+   "ungrounded": [],
+   "rule_flags": [
+    "audit_disclaimer",
+    "high_leverage"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000267",
+   "words": 110,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 17,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000282",
+   "words": 118,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 14,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000286",
+   "words": 119,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 26,
+   "ungrounded": [],
+   "rule_flags": [
+    "winding_up_petition_pending",
+    "litigation_against"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000302",
+   "words": 112,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 11,
+   "ungrounded": [],
+   "rule_flags": [
+    "no_financials"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000333",
+   "words": 124,
+   "format_ok": false,
+   "format_problems": [
+    "124 words"
+   ],
+   "numbers_total": 13,
+   "ungrounded": [],
+   "rule_flags": [
+    "no_financials"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000381",
+   "words": 105,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 16,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000397",
+   "words": 116,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 26,
+   "ungrounded": [],
+   "rule_flags": [
+    "litigation_against"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000451",
+   "words": 131,
+   "format_ok": false,
+   "format_problems": [
+    "131 words"
+   ],
+   "numbers_total": 26,
+   "ungrounded": [],
+   "rule_flags": [
+    "negative_equity",
+    "losses_cash",
+    "low_liquidity"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000476",
+   "words": 104,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 20,
+   "ungrounded": [],
+   "rule_flags": [
+    "revenue_decline"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000510",
+   "words": 116,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 22,
+   "ungrounded": [],
+   "rule_flags": [
+    "control_change",
+    "revenue_decline"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000511",
+   "words": 97,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 20,
+   "ungrounded": [],
+   "rule_flags": [
+    "weak_debt_service",
+    "revenue_decline"
+   ],
+   "missed_flags": [
+    "weak_debt_service"
+   ],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000545",
+   "words": 143,
+   "format_ok": false,
+   "format_problems": [
+    "143 words"
+   ],
+   "numbers_total": 29,
+   "ungrounded": [],
+   "rule_flags": [
+    "status_not_active",
+    "going_concern",
+    "winding_up_petition_judged",
+    "control_change",
+    "winding_up_petition_past",
+    "litigation_against"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000546",
+   "words": 114,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 14,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000640",
+   "words": 120,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 22,
+   "ungrounded": [],
+   "rule_flags": [
+    "litigation_against"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000657",
+   "words": 104,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 19,
+   "ungrounded": [],
+   "rule_flags": [
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000674",
+   "words": 116,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 22,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000677",
+   "words": 116,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 27,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000783",
+   "words": 109,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 16,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000785",
+   "words": 111,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 24,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage",
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000802",
+   "words": 106,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 20,
+   "ungrounded": [],
+   "rule_flags": [
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-000923",
+   "words": 93,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 18,
+   "ungrounded": [],
+   "rule_flags": [
+    "weak_debt_service",
+    "revenue_decline"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001070",
+   "words": 118,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 21,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001085",
+   "words": 107,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 12,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001102",
+   "words": 101,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 18,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001158",
+   "words": 120,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 26,
+   "ungrounded": [],
+   "rule_flags": [
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001199",
+   "words": 116,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 19,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001203",
+   "words": 113,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 11,
+   "ungrounded": [],
+   "rule_flags": [
+    "no_financials"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001212",
+   "words": 121,
+   "format_ok": false,
+   "format_problems": [
+    "121 words"
+   ],
+   "numbers_total": 25,
+   "ungrounded": [],
+   "rule_flags": [
+    "status_not_active",
+    "winding_up_petition_judged",
+    "weak_debt_service",
+    "revenue_decline",
+    "litigation_against"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001253",
+   "words": 110,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 21,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001294",
+   "words": 113,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 20,
+   "ungrounded": [],
+   "rule_flags": [
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001298",
+   "words": 124,
+   "format_ok": false,
+   "format_problems": [
+    "124 words"
+   ],
+   "numbers_total": 21,
+   "ungrounded": [],
+   "rule_flags": [
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001355",
+   "words": 116,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 16,
+   "ungrounded": [],
+   "rule_flags": [
+    "revenue_decline"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001389",
+   "words": 125,
+   "format_ok": false,
+   "format_problems": [
+    "125 words"
+   ],
+   "numbers_total": 29,
+   "ungrounded": [],
+   "rule_flags": [
+    "winding_up_petition_pending",
+    "high_leverage",
+    "winding_up_petition_past",
+    "litigation_against"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001455",
+   "words": 91,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 14,
+   "ungrounded": [],
+   "rule_flags": [
+    "weak_debt_service"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001457",
+   "words": 120,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 17,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001472",
+   "words": 119,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 21,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage",
+    "low_liquidity"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001529",
+   "words": 108,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 19,
+   "ungrounded": [],
+   "rule_flags": [
+    "high_leverage"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001560",
+   "words": 106,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 23,
+   "ungrounded": [],
+   "rule_flags": [
+    "control_change",
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001569",
+   "words": 112,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 17,
+   "ungrounded": [],
+   "rule_flags": [
+    "audit_disclaimer",
+    "weak_debt_service"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001618",
+   "words": 114,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 18,
+   "ungrounded": [],
+   "rule_flags": [
+    "losses_cash"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001645",
+   "words": 94,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 14,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001829",
+   "words": 116,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 22,
+   "ungrounded": [],
+   "rule_flags": [
+    "litigation_against"
+   ],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001894",
+   "words": 116,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 20,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001969",
+   "words": 109,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 18,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  },
+  {
+   "registration_number": "SYN-001970",
+   "words": 115,
+   "format_ok": true,
+   "format_problems": [],
+   "numbers_total": 22,
+   "ungrounded": [],
+   "rule_flags": [],
+   "missed_flags": [],
+   "false_alarm": false,
+   "traps": [],
+   "misattributed": []
+  }
+ ]
+}

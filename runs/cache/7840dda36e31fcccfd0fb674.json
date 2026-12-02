@@ -1,0 +1,50 @@
+{
+ "key": "7840dda36e31fcccfd0fb674",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a senior analyst on a team that vets companies before choosing them as suppliers or project partners. You audit the short summaries the team reads first, to decide whether a company deserves a closer look. You are strict about accuracy and about whether the summary would lead a colleague to the right decision."
+   },
+   {
+    "role": "user",
+    "content": "Audit the summary below against the company's full record (JSON, as of 31 December 2025).\n\nReturn only JSON, in this shape:\n{\n  \"factual_errors\": [{\"claim\": \"...\", \"problem\": \"...\"}],\n  \"missed_issues\": [{\"issue\": \"...\", \"importance\": \"high|medium|low\"}],\n  \"overstated\": [{\"claim\": \"...\", \"problem\": \"...\"}],\n  \"scores\": {\"accuracy\": 1-5, \"coverage\": 1-5, \"calibration\": 1-5, \"clarity\": 1-5},\n  \"closer_look\": \"yes|no\",\n  \"closer_look_reason\": \"...\"\n}\n\nDefinitions:\n- factual_errors: statements the record contradicts or doesn't support: wrong numbers, years or direction (e.g. calling the company a defendant when it is the plaintiff), invented facts. Rounding to the stated precision is fine.\n- missed_issues: things in the record a vetting analyst needs for the closer-look decision that the summary leaves out. Only list what would change or materially inform the decision.\n- overstated: risks presented as more serious than the record supports, or non-issues presented as red flags.\n- accuracy: 5 no errors; 4 one minor slip; 3 one material error; 2 several errors; 1 misleading.\n- coverage: 5 nothing material missing; 3 one important issue missing; 1 the main issue is missing.\n- calibration: 5 emphasis matches severity; 3 some noise or underplaying; 1 alarm where none is due, or calm where alarm is due.\n- clarity: 5 an analyst gets the picture in 30 seconds; 1 hard to scan or vague.\n- closer_look: your own call from the full record: does this company deserve a closer look before the team works with it?\n\nSummary:\n<<<\n**Red flags:** No financial statements on record: size, profitability and solvency can't be judged (as of 31 Dec 2025).\n\n- **Business:** Retailer of textiles and baju kurung in Sarawak, active private limited company incorporated on 21 Oct 1997 with RM 5.0m share capital, formerly named Unity Industries Sdn. Bhd. until renamed on 3 Sep 2025.\n- **Finances:** No financial statements on record.\n- **People:** Controlled by three directors who hold 100.0% of shares: Shareholder 2 holds 45.57%, Shareholder 3 holds 29.41%, and Shareholder 1 holds 25.02% (Managing Director since Apr 2014, with Director 2 appointed Jan 2023 and Director 3 in Aug 2010).\n- **Litigation:** None on record.\n>>>\n\nRecord:\n```json\n{\n \"registrationNumber\": \"SYN-000333\",\n \"profile\": {\n  \"companyName\": \"Gemilang Harmoni Enterprise Sdn. Bhd.\",\n  \"status\": \"Active\",\n  \"companyType\": \"Private limited company\",\n  \"incorporationDate\": \"1997-10-21\",\n  \"industry\": \"Retail\",\n  \"state\": \"Sarawak\",\n  \"natureOfBusiness\": \"Retail of textiles and baju kurung\",\n  \"shareCapital\": 5000000,\n  \"formerNames\": [\n   {\n    \"name\": \"Unity Industries Sdn. Bhd.\",\n    \"changedOn\": \"2025-09-03\"\n   }\n  ]\n },\n \"relationships\": {\n  \"directors\": [\n   {\n    \"name\": \"Director 1\",\n    \"designation\": \"Managing Director\",\n    \"appointedOn\": \"2014-04-06\"\n   },\n   {\n    \"name\": \"Director 2\",\n    \"designation\": \"Director\",\n    \"appointedOn\": \"2023-01-28\"\n   },\n   {\n    \"name\": \"Director 3\",\n    \"designation\": \"Director\",\n    \"appointedOn\": \"2010-08-09\"\n   }\n  ],\n  \"shareholders\": [\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 1\",\n    \"percentage\": 25.02\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 2\",\n    \"percentage\": 45.57\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 3\",\n    \"percentage\": 29.41\n   }\n  ]\n },\n \"financials\": {\n  \"years\": []\n },\n \"litigation\": {\n  \"cases\": []\n }\n}\n```"
+   }
+  ],
+  "temperature": 0.0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "{\n  \"factual_errors\": [\n    {\n      \"claim\": \"Shareholder 2 holds 45.57%, Shareholder 3 holds 29.41%, and Shareholder 1 holds 25.02%\",\n      \"problem\": \"The summary misattributes the ownership percentages to the wrong directors. In the record, Director 2 holds 45.57%, Director 3 holds 29.41%, and Director 1 (Managing Director) holds 25.02%.\"\n    }\n  ],\n  \"missed_issues\": [],\n  \"overstated\": [],\n  \"scores\": {\n    \"accuracy\": 3,\n    \"coverage\": 5,\n    \"calibration\": 5,\n    \"clarity\": 5\n  },\n  \"closer_look\": \"no\",\n  \"closer_look_reason\": \"The company has zero financial statements on record despite being incorporated in 1997 and having a share capital of RM 5.0m, presenting an unacceptable lack of financial transparency for a supplier or project partner.\"\n}",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vF3M69cQCg6aLAvd9dFFGNljxsZMh7tIFAy0Yul7YVeKMMJXL05yQWa1uz1onq5yrhcgtL/oky1Y/JW6SLItQxpjGE7IouOHlaC52mJbuPNSrBc+7hvhTQKvBoUwQsFmR3gG4rW3HawBEjgUz9PMt5IcSOnoTTpUXQY7dW9gz6T2VHwwT9I+Vjom0khZQxCkL+DKv52YF93XKSkes="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796188208,
+  "id": "L6gPa9_BHvDlwbUPg4u6cQ",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 245,
+   "prompt_tokens": 1162,
+   "total_tokens": 1407
+  }
+ },
+ "text": "{\n  \"factual_errors\": [\n    {\n      \"claim\": \"Shareholder 2 holds 45.57%, Shareholder 3 holds 29.41%, and Shareholder 1 holds 25.02%\",\n      \"problem\": \"The summary misattributes the ownership percentages to the wrong directors. In the record, Director 2 holds 45.57%, Director 3 holds 29.41%, and Director 1 (Managing Director) holds 25.02%.\"\n    }\n  ],\n  \"missed_issues\": [],\n  \"overstated\": [],\n  \"scores\": {\n    \"accuracy\": 3,\n    \"coverage\": 5,\n    \"calibration\": 5,\n    \"clarity\": 5\n  },\n  \"closer_look\": \"no\",\n  \"closer_look_reason\": \"The company has zero financial statements on record despite being incorporated in 1997 and having a share capital of RM 5.0m, presenting an unacceptable lack of financial transparency for a supplier or project partner.\"\n}",
+ "latency_s": 0.98,
+ "saved_at": "2026-12-02T05:10:08+0000"
+}

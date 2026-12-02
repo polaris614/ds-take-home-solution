@@ -1,0 +1,47 @@
+{
+ "key": "c4829e088fad1928142595c8",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is the company's full record as JSON, as of 31 December 2025. Decide for yourself what counts as a red flag: anything that should make a vetting analyst look closer before working with this company.\n\n```json\n{\n \"registrationNumber\": \"SYN-000802\",\n \"profile\": {\n  \"companyName\": \"Sinar Gemilang Associates Sdn. Bhd.\",\n  \"status\": \"Active\",\n  \"companyType\": \"Private limited company\",\n  \"incorporationDate\": \"2023-12-23\",\n  \"industry\": \"Professional Services\",\n  \"state\": \"Kuala Lumpur\",\n  \"natureOfBusiness\": \"Perunding pengurusan untuk PKS\",\n  \"shareCapital\": 500000,\n  \"formerNames\": []\n },\n \"relationships\": {\n  \"directors\": [\n   {\n    \"name\": \"Director 1\",\n    \"designation\": \"Managing Director\",\n    \"appointedOn\": \"2025-11-23\"\n   },\n   {\n    \"name\": \"Director 2\",\n    \"designation\": \"Independent Director\",\n    \"appointedOn\": \"2025-09-11\"\n   },\n   {\n    \"name\": \"Director 3\",\n    \"designation\": \"Director\",\n    \"appointedOn\": \"2025-02-13\"\n   },\n   {\n    \"name\": \"Director 4\",\n    \"designation\": \"Director\",\n    \"appointedOn\": \"2024-08-03\"\n   },\n   {\n    \"name\": \"Director 5\",\n    \"designation\": \"Executive Director\",\n    \"appointedOn\": \"2024-07-18\"\n   }\n  ],\n  \"shareholders\": [\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 5\",\n    \"percentage\": 72.94\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 1\",\n    \"percentage\": 21.39\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 4\",\n    \"percentage\": 5.67\n   }\n  ]\n },\n \"financials\": {\n  \"years\": [\n   {\n    \"financialYear\": 2024,\n    \"financialYearEnd\": \"2024-06-30\",\n    \"audit\": {\n     \"firm\": \"Audit Firm 1\",\n     \"opinion\": \"Unqualified\"\n    },\n    \"statements\": {\n     \"revenue\": 27799367,\n     \"costOfSales\": 11411400,\n     \"grossProfit\": 16387967,\n     \"operatingExpenses\": 18450073,\n     \"operatingProfit\": -2062106,\n     \"depreciation\": 1599148,\n     \"interestExpense\": 513723,\n     \"profitBeforeTax\": -2575829,\n     \"taxExpense\": 0,\n     \"profitAfterTax\": -2575829,\n     \"cash\": 4905472,\n     \"tradeReceivables\": 8309518,\n     \"inventory\": 0,\n     \"currentAssets\": 15428268,\n     \"nonCurrentAssets\": 28837288,\n     \"totalAssets\": 44265556,\n     \"tradePayables\": 1875705,\n     \"borrowings\": 9340421,\n     \"currentLiabilities\": 5948165,\n     \"totalLiabilities\": 13756794,\n     \"totalEquity\": 30508762,\n     \"operatingCashFlow\": -1727574,\n     \"capitalExpenditure\": 920324,\n     \"borrowingsRepaid\": 1101336\n    },\n    \"ratiosAndMetrics\": {\n     \"profitability\": {\n      \"grossProfitMargin\": 0.5895,\n      \"operatingProfitMargin\": -0.0742,\n      \"ebitda\": -462958,\n      \"ebitdaMargin\": -0.0167,\n      \"operatingExpenseRatio\": 0.6637,\n      \"netProfitMargin\": -0.0927,\n      \"taxEfficiencyRatio\": null\n     },\n     \"liquidityAndCashFlow\": {\n      \"quickRatio\": 2.5938,\n      \"cashRatio\": 0.8247,\n      \"cashToRevenueRatio\": 0.1765,\n      \"operatingCashFlow\": -1727574,\n      \"operatingCashFlowMargin\": -0.0621,\n      \"freeCashFlow\": -2647898,\n      \"accrualRatio\": -0.0192\n     },\n     \"operationalEfficiency\": {\n      \"cashConversionCycle\": 49.1068,\n      \"daysSalesOutstanding\": 109.1023,\n      \"daysInventoryOutstanding\": null,\n      \"daysPayablesOutstanding\": 59.9955,\n      \"inventoryTurnover\": null,\n      \"receivablesTurnover\": 3.3455,\n      \"assetTurnoverRatio\": 0.628,\n      \"netWorkingCapital\": 9480103\n     },\n     \"capitalStructure\": {\n      \"leverageRatio\": 0.4509,\n      \"interestCoverageRatio\": -4.014,\n      \"fixedAssetComposition\": 0.6515,\n      \"depreciationToAssetRatio\": 0.0361,\n      \"debtServiceCoverageRatio\": -0.2867\n     }\n    }\n   }\n  ]\n },\n \"litigation\": {\n  \"cases\": []\n }\n}\n```"
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Operating loss of RM 2.1m and net loss of RM 2.6m in FY2024; negative operating cash flow of RM 1.7m in FY2024; frequent board changes with five directors appointed since February 2024.\n\n- **Business:** Provides management consulting for SMEs in Kuala Lumpur. It is an active private limited company incorporated on 23 December 2023 with a share capital of RM 500k.\n- **Finances:** In FY2024, revenue was RM 27.8m with a gross profit of RM 16.4m (59.0% margin). It recorded an operating loss of RM 2.1m and a net loss of RM 2.6m, supported by total assets of RM 44.3m and total equity of RM 30.5m.\n- **People:** Controlled by Director 5 (72.9%), Director 1 (21.4%), and Director 4 (5.7%). Five directors joined between February 2024 and November 2025.\n- **Litigation:** None on record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqMBCqABAVjVB3uR4fjpG/ADGw8kner0ntqxqd/o/am+t/4WfJoE4pSBxxEMxpNmFtDa4fP7LIJH9hSfy6OpXp/mKQpJEITOSFqnMYBZ8k+0cM+jn13yxqEvvqo7EmxnDBgms+Eupyit/MYZ3tfavn7ASSdrXd7+++MJ2gjoPwzcch+W/tf3WyAMeUZ1WcQc64AfexAksmjIRu2eUEnMoFkW0sRXSQ=="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187950,
+  "id": "LqcPa-uhB8uPytMPhsXo8A8",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 259,
+   "prompt_tokens": 1803,
+   "total_tokens": 2062
+  }
+ },
+ "text": "**Red flags:** Operating loss of RM 2.1m and net loss of RM 2.6m in FY2024; negative operating cash flow of RM 1.7m in FY2024; frequent board changes with five directors appointed since February 2024.\n\n- **Business:** Provides management consulting for SMEs in Kuala Lumpur. It is an active private limited company incorporated on 23 December 2023 with a share capital of RM 500k.\n- **Finances:** In FY2024, revenue was RM 27.8m with a gross profit of RM 16.4m (59.0% margin). It recorded an operating loss of RM 2.1m and a net loss of RM 2.6m, supported by total assets of RM 44.3m and total equity of RM 30.5m.\n- **People:** Controlled by Director 5 (72.9%), Director 1 (21.4%), and Director 4 (5.7%). Five directors joined between February 2024 and November 2025.\n- **Litigation:** None on record.",
+ "latency_s": 1.03,
+ "saved_at": "2026-12-02T05:05:50+0000"
+}

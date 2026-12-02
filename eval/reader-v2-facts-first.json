@@ -1,0 +1,202 @@
+{
+ "SYN-000029": {
+  "closer_look": "yes",
+  "reason": "A recent change of control in November 2025 and outdated financials from FY2024 warrant further investigation before partnering."
+ },
+ "SYN-000067": {
+  "closer_look": "yes",
+  "reason": "The company shows severe financial distress with three consecutive years of losses, negative operating cash flow, and a low quick ratio of 0.55."
+ },
+ "SYN-000148": {
+  "closer_look": "yes",
+  "reason": "The company exhibits significant financial distress in FY2024, characterized by a net loss, negative operating cash flow, declining revenue, and high leverage."
+ },
+ "SYN-000165": {
+  "closer_look": "yes",
+  "reason": "The financial accounts are 21 months outdated relative to the record date, warranting a closer look at the company's current financial health."
+ },
+ "SYN-000217": {
+  "closer_look": "yes",
+  "reason": "The audit firm issued a disclaimer of opinion on the FY2023 accounts, which requires further investigation before proceeding."
+ },
+ "SYN-000267": {
+  "closer_look": "no",
+  "reason": "The summary reports no red flags, stable revenue growth, positive cash reserves, and litigation where the company is exclusively the plaintiff."
+ },
+ "SYN-000282": {
+  "closer_look": "yes",
+  "reason": "An analyst's attention is needed because the latest accounts are for FY2024 and subsequent accounts appear to be overdue."
+ },
+ "SYN-000286": {
+  "closer_look": "yes",
+  "reason": "The company has significant legal risks, including a pending winding-up petition and multiple active lawsuits involving substantial claims."
+ },
+ "SYN-000302": {
+  "closer_look": "yes",
+  "reason": "A closer look is necessary because there are no financial statements on record to judge the company's size, profitability, and solvency."
+ },
+ "SYN-000333": {
+  "closer_look": "yes",
+  "reason": "There are no financial statements on record, making it impossible to judge the company's size, profitability, and solvency before engagement."
+ },
+ "SYN-000381": {
+  "closer_look": "yes",
+  "reason": "A closer look is warranted because the record has a critical gap regarding the ultimate beneficial owners behind Gemilang Holdings Sdn. Bhd., which holds a controlling 51% stake in the company."
+ },
+ "SYN-000397": {
+  "closer_look": "yes",
+  "reason": "The company has significant active litigation with pending claims totaling 33% of its FY2024 equity and multiple recent lawsuits."
+ },
+ "SYN-000451": {
+  "closer_look": "yes",
+  "reason": "The company exhibits severe financial distress, including a three-year loss streak, negative equity, and a pending debt recovery history that warrants further risk assessment."
+ },
+ "SYN-000476": {
+  "closer_look": "yes",
+  "reason": "Revenue has dropped significantly by 36% over two years and the ultimate individuals behind the corporate shareholder remain unidentified."
+ },
+ "SYN-000510": {
+  "closer_look": "yes",
+  "reason": "A closer look is warranted due to the significant revenue decline and the recent sudden change in majority ownership by a director appointed in August 2025."
+ },
+ "SYN-000511": {
+  "closer_look": "yes",
+  "reason": "Weak interest coverage of 1.35x and a sharp 33 percent revenue decline indicate potential financial distress that warrants further investigation."
+ },
+ "SYN-000545": {
+  "closer_look": "yes",
+  "reason": "The company is currently in the process of winding up, has active legal disputes, and carries significant going concern risks."
+ },
+ "SYN-000546": {
+  "closer_look": "yes",
+  "reason": "A closer look is warranted because the accounts for the year following March 2024 are currently missing."
+ },
+ "SYN-000640": {
+  "closer_look": "yes",
+  "reason": "A recent tenancy dispute resulting in a judgment of RM 311k against the company warrants further investigation into its financial stability and legal exposure."
+ },
+ "SYN-000657": {
+  "closer_look": "yes",
+  "reason": "The company shows consecutive net losses, negative operating cash flow, and declining revenue over the analyzed period, which warrants a deeper financial health assessment before engagement."
+ },
+ "SYN-000674": {
+  "closer_look": "yes",
+  "reason": "An analyst's attention is needed to review the overdue financial accounts for the year following March 2024."
+ },
+ "SYN-000677": {
+  "closer_look": "yes",
+  "reason": "Liabilities are high at 2.0x equity with RM 7.2m in borrowings, which warrants a closer look at the company's financial leverage and debt obligations."
+ },
+ "SYN-000783": {
+  "closer_look": "yes",
+  "reason": "An analyst should examine the recent return to profitability after consecutive losses in FY2022 and FY2023, as well as the high concentration of control in a single shareholder."
+ },
+ "SYN-000785": {
+  "closer_look": "yes",
+  "reason": "The company exhibits severe financial distress with high liabilities relative to equity, consecutive annual losses, and negative operating cash flow."
+ },
+ "SYN-000802": {
+  "closer_look": "yes",
+  "reason": "The company shows significant financial red flags including a net loss, negative operating cash flow, and high borrowings relative to cash despite high revenue."
+ },
+ "SYN-000923": {
+  "closer_look": "yes",
+  "reason": "A debt service coverage ratio of 0.62x indicates a significant solvency risk that requires further financial vetting."
+ },
+ "SYN-001070": {
+  "closer_look": "no",
+  "reason": "The summary reports no red flags, stable financial growth with positive equity, and resolved litigation matters."
+ },
+ "SYN-001085": {
+  "closer_look": "yes",
+  "reason": "Recent changes in board composition with two directors appointed in the past 12 months warrant a closer review of management stability and governance."
+ },
+ "SYN-001102": {
+  "closer_look": "no",
+  "reason": "The company has strong financials, unqualified audits, no litigation, and no red flags found in the record."
+ },
+ "SYN-001158": {
+  "closer_look": "yes",
+  "reason": "The company exhibits a net loss, negative operating cash flow, and significant borrowings relative to its short operating history of just one year."
+ },
+ "SYN-001199": {
+  "closer_look": "yes",
+  "reason": "Liabilities are high at 2.7x equity and recent accounts past the record date are missing, requiring further investigation into financial stability."
+ },
+ "SYN-001203": {
+  "closer_look": "yes",
+  "reason": "There are no financial statements on record to assess the company's financial health, size, or stability."
+ },
+ "SYN-001212": {
+  "closer_look": "yes",
+  "reason": "The company is currently in winding up status and has multiple active judgments, severe financial decline, and extensive litigation history."
+ },
+ "SYN-001253": {
+  "closer_look": "yes",
+  "reason": "We should take a closer look because the available record only contains two years of accounts and a relatively high borrowing-to-equity ratio."
+ },
+ "SYN-001294": {
+  "closer_look": "yes",
+  "reason": "The company reported a net loss and negative operating cash flow for FY2024 despite significant revenue, warranting a closer financial review."
+ },
+ "SYN-001298": {
+  "closer_look": "yes",
+  "reason": "The company's FY2024 results show a net loss and negative operating cash flow, combined with only one year of available financial accounts on record."
+ },
+ "SYN-001355": {
+  "closer_look": "yes",
+  "reason": "Revenue fell significantly by 35% between FY2022 and FY2024, which warrants further financial examination before partnering."
+ },
+ "SYN-001389": {
+  "closer_look": "yes",
+  "reason": "The company has a history of multiple winding-up petitions, ongoing litigation, and high liabilities relative to its equity."
+ },
+ "SYN-001455": {
+  "closer_look": "yes",
+  "reason": "A debt service coverage ratio of 0.97x indicates that cash earnings are currently insufficient to cover interest and repayments, presenting a financial risk."
+ },
+ "SYN-001457": {
+  "closer_look": "yes",
+  "reason": "Despite positive recent financial recovery and no red flags, the company experienced losses in FY2022 and FY2023 that warrant closer financial scrutiny before partnership."
+ },
+ "SYN-001472": {
+  "closer_look": "yes",
+  "reason": "High financial leverage with liabilities at 3.7x equity and a low quick ratio of 0.77 warrants further risk assessment."
+ },
+ "SYN-001529": {
+  "closer_look": "yes",
+  "reason": "Liabilities are high at 2.1x equity, requiring further financial health analysis before engagement."
+ },
+ "SYN-001560": {
+  "closer_look": "yes",
+  "reason": "The company shows recent net losses, negative operating cash flow, and significant borrowings relative to its cash reserves, alongside very limited operating history."
+ },
+ "SYN-001569": {
+  "closer_look": "yes",
+  "reason": "A disclaimer of opinion on the FY2022 accounts and a low debt service cover of 0.73x in FY2024 indicate significant financial reporting and solvency risks that require further investigation."
+ },
+ "SYN-001618": {
+  "closer_look": "yes",
+  "reason": "The company shows consistent net losses, negative operating cash flows, shrinking equity, and missing recent financial records that warrant a deeper investigation into its financial stability."
+ },
+ "SYN-001645": {
+  "closer_look": "no",
+  "reason": "The summary shows stable financial growth, no litigation, and no red flags, indicating a low-risk profile suitable for partnership without requiring a closer preliminary look."
+ },
+ "SYN-001829": {
+  "closer_look": "yes",
+  "reason": "Missing the latest financial accounts for the year following March 2024 requires closer analyst review before proceeding."
+ },
+ "SYN-001894": {
+  "closer_look": "yes",
+  "reason": "Total liabilities of RM 5.4m exceed total equity of RM 2.7m, and borrowings are significant at RM 3.4m, which warrants a deeper financial stability review."
+ },
+ "SYN-001969": {
+  "closer_look": "no",
+  "reason": "The company has stable multi-year operations, growing revenue, healthy cash reserves, and no active litigation or red flags."
+ },
+ "SYN-001970": {
+  "closer_look": "yes",
+  "reason": "Only two years of financial accounts are on record, which warrants a closer look to assess longer-term financial stability."
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "key": "76a2250c6363961c554c18bd",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Harmoni Murni Catering Sdn. Bhd. (SYN-001199)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Food & Beverage. Registered in: Selangor. Nature of business (as filed; any place named here may differ from the registered state): Wholesale distribution of frozen food to restaurants.\n- Status: Active. Private limited company, incorporated 24 Oct 2004 (21 years before the record date).\n- Share capital RM 2.5m.\n- Formerly Kirana Industries Sdn. Bhd., renamed 26 Sep 2024.\n\n## Directors and shareholders\n- 3 directors: Director 1 (Managing Director, since Jun 2013); Director 2 (Independent Director, since Jan 2007); Director 3 (Executive Director, since May 2007).\n- Shareholders: Director 1 89.6% (director); Director 3 10.4% (director).\n- Largest shareholder: Director 1 (89.6%).\n- Directors holding no shares: Director 2.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Mar 2024 (21 months before the record date).\n- Audit: FY2022 Audit Firm 6, Unqualified; FY2023 Audit Firm 6, Unqualified; FY2024 Audit Firm 6, Unqualified.\n- Revenue: FY2022 RM 9.2m, FY2023 RM 10.2m, FY2024 RM 12.3m.\n- Gross profit: FY2022 RM 5.0m, FY2023 RM 5.5m, FY2024 RM 7.2m.\n- Operating profit: FY2022 -RM 804k, FY2023 -RM 169k, FY2024 RM 847k.\n- Profit after tax: FY2022 -RM 954k, FY2023 -RM 335k, FY2024 RM 491k.\n- Operating cash flow: FY2022 -RM 1.1m, FY2023 RM 13k, FY2024 RM 599k.\n- Cash: FY2022 RM 321k, FY2023 RM 741k, FY2024 RM 852k.\n- Borrowings: FY2022 RM 2.7m, FY2023 RM 3.0m, FY2024 RM 3.6m.\n- Total liabilities: FY2022 RM 4.0m, FY2023 RM 5.0m, FY2024 RM 6.1m.\n- Total equity: FY2022 RM 2.3m, FY2023 RM 1.9m, FY2024 RM 2.3m.\n- Revenue change FY2022 to FY2024: +33%; latest year on year: +21%.\n- FY2024 ratios: gross margin 58.5%, net margin 4.0%, quick ratio 1.73x, liabilities/equity 2.68x, interest cover 4.23x, debt service cover 1.61x, days sales outstanding 103.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] Liabilities are 2.7x equity in FY2024 (RM 6.1m vs RM 2.3m).\n\n## Context (not red flags)\n- Renamed from Kirana Industries Sdn. Bhd. on 26 Sep 2024.\n- Back in profit in FY2024 (RM 491k) after losses in FY2022 (-RM 954k), FY2023 (-RM 335k).\n- Latest accounts are for the year ended 31 Mar 2024; accounts for the following year would normally have been filed by the record date."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Liabilities are 2.7x equity in FY2024 (RM 6.1m vs RM 2.3m).\n\n- **Business:** Wholesale distribution of frozen food to restaurants. Registered in Selangor, active 21-year-old private limited company incorporated on 24 Oct 2004 (formerly Kirana Industries Sdn. Bhd.).\n- **Finances:** FY2024 revenue grew 21% to RM 12.3m, returning to profit after tax of RM 491k with RM 852k cash and RM 3.6m borrowings against RM 6.1m total liabilities and RM 2.3m total equity.\n- **People:** Controlled by Director 1 owning 89.6% and Director 3 owning 10.4%, with Director 2 holding no shares.\n- **Litigation:** None on record.\n- **Gaps:** Accounts for the year following 31 Mar 2024 are missing as of the record date.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3tMIhanuHyt1sM4k+oyYpoAwOsM1B5sYxekz3Sn3umV8gS8e0MMeHuAsNsU1d/aAV9UP218d5EqqPV43dQCV7uYyD9Xj1ONoQq41skLu1uWp4SVKzXA5QHLyK7xghh9M78S4d+ea/E36CVZzkkzs1A3LIltiFZb0nSpndzzidgClcGyPiTwMcyRgpweaWTzZAQocCuBmLj6D9IiZZI="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189416,
+  "id": "56wPa_mQN6rZytMP3Z2LAQ",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 228,
+   "prompt_tokens": 1460,
+   "total_tokens": 1688
+  }
+ },
+ "text": "**Red flags:** Liabilities are 2.7x equity in FY2024 (RM 6.1m vs RM 2.3m).\n\n- **Business:** Wholesale distribution of frozen food to restaurants. Registered in Selangor, active 21-year-old private limited company incorporated on 24 Oct 2004 (formerly Kirana Industries Sdn. Bhd.).\n- **Finances:** FY2024 revenue grew 21% to RM 12.3m, returning to profit after tax of RM 491k with RM 852k cash and RM 3.6m borrowings against RM 6.1m total liabilities and RM 2.3m total equity.\n- **People:** Controlled by Director 1 owning 89.6% and Director 3 owning 10.4%, with Director 2 holding no shares.\n- **Litigation:** None on record.\n- **Gaps:** Accounts for the year following 31 Mar 2024 are missing as of the record date.",
+ "latency_s": 0.98,
+ "saved_at": "2026-12-02T05:30:16+0000"
+}

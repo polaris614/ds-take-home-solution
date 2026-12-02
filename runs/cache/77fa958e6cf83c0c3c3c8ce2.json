@@ -1,0 +1,55 @@
+{
+ "key": "77fa958e6cf83c0c3c3c8ce2",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Mutiara Delima Bakery Sdn. Bhd. (SYN-000451)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Food & Beverage. Registered in: Kuala Lumpur. Nature of business (as filed; any place named here may differ from the registered state): Mengusahakan kedai kopi dan kafe di Penang.\n- Status: Active. Private limited company, incorporated 28 Aug 1995 (30 years before the record date).\n- Share capital RM 500k.\n- Formerly Gemilang Ventures Sdn. Bhd., renamed 27 Nov 2025.\n\n## Directors and shareholders\n- 5 directors: Director 1 (Managing Director, since Mar 2023); Director 2 (Independent Director, since Aug 2022); Director 3 (Director, since Jun 2010); Director 4 (Executive Director, since Feb 2014); Director 5 (Director, since Oct 1995).\n- Shareholders: Director 1 50.59% (director); Director 3 25.88% (director); Director 4 13.39% (director); Director 5 10.14% (director).\n- Largest shareholder: Director 1 (50.59%).\n- Directors holding no shares: Director 2.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 30 Jun 2024 (18 months before the record date).\n- Audit: FY2022 Audit Firm 4, Unqualified; FY2023 Audit Firm 4, Unqualified; FY2024 Audit Firm 4, Unqualified.\n- Revenue: FY2022 RM 2.3m, FY2023 RM 2.2m, FY2024 RM 2.1m.\n- Gross profit: FY2022 RM 1.3m, FY2023 RM 1.1m, FY2024 RM 1.1m.\n- Operating profit: FY2022 -RM 132k, FY2023 -RM 221k, FY2024 -RM 232k.\n- Profit after tax: FY2022 -RM 180k, FY2023 -RM 267k, FY2024 -RM 276k.\n- Operating cash flow: FY2022 -RM 6k, FY2023 -RM 105k, FY2024 -RM 139k.\n- Cash: FY2022 RM 288k, FY2023 RM 179k, FY2024 RM 128k.\n- Borrowings: FY2022 RM 878k, FY2023 RM 849k, FY2024 RM 787k.\n- Total liabilities: FY2022 RM 1.7m, FY2023 RM 1.9m, FY2024 RM 2.0m.\n- Total equity: FY2022 RM 524k, FY2023 RM 257k, FY2024 -RM 19k.\n- Revenue change FY2022 to FY2024: -10%; latest year on year: -7%.\n- FY2024 ratios: gross margin 52.0%, net margin -13.2%, quick ratio 0.63x, liabilities/equity -106.56x, interest cover -5.37x, debt service cover -0.81x, days sales outstanding 66.\n\n## Litigation\n- 2 court cases: 1 against the company (defendant), 1 brought by it.\n- Against the company: Debt recovery, Sessions Court (Kuala Lumpur), filed 22 Sep 2025, Dismissed, claim RM 107k.\n- Brought by the company: 1 (Debt recovery); 1 settled; total claimed RM 520k.\n\n## Red flags (computed by rules, most severe first)\n- [HIGH] Negative equity of -RM 19k in FY2024: liabilities (RM 2.0m) exceed assets (RM 2.0m).\n- [MEDIUM] FY2024: a net loss of -RM 276k (net margin -13.2%) and negative operating cash flow of -RM 139k. Losses in 3 of 3 years.\n- [MEDIUM] Quick ratio 0.63 in FY2024: liquid assets cover only 63% of current liabilities.\n\n## Context (not red flags)\n- Renamed from Gemilang Ventures Sdn. Bhd. on 27 Nov 2025."
+   },
+   {
+    "role": "assistant",
+    "content": "**Red flags:** Negative equity of -RM 19k in FY2024; FY2024 net loss of -RM 276k and operating cash flow of -RM 139k with losses in 3 of 3 years; Quick ratio 0.63 in FY2024.\n\n- **Business:** Food & Beverage private limited company registered in Kuala Lumpur, active for 30 years since incorporation on 28 Aug 1995. Formerly Gemilang Ventures Sdn. Bhd., renamed on 27 Nov 2025. Operates coffee shops and cafes in Penang.\n- **Finances:** FY2024 revenue RM 2.1m (-7% year-on-year), gross profit RM 1.1m, net loss -RM 276k, and negative equity -RM 19k with total liabilities of RM 2.0m.\n- **People:** Controlled by Director 1 owning 50.59%. Other shareholders are Director 3 (25.88%), Director 4 (13.39%), and Director 5 (10.14%). Director 2 holds no shares.\n- **Litigation:** 2 court cases total: 1 debt recovery case against the company (dismissed, claim RM 107k) and 1 brought by the company (settled, claimed RM 520k)."
+   },
+   {
+    "role": "user",
+    "content": "Your summary has these problems:\n- It is 153 words; the limit is 120. Cut the least decision-relevant detail.\n\nRewrite it to fix them, keeping the same format and everything else that was right. Output only the summary."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Negative equity of -RM 19k in FY2024; FY2024 net loss of -RM 276k and operating cash flow of -RM 139k with losses in 3 years; Quick ratio 0.63 in FY2024.\n\n- **Business:** Food & Beverage private limited company in Kuala Lumpur, incorporated 28 Aug 1995. Formerly Gemilang Ventures Sdn. Bhd., renamed 27 Nov 2025. Operates coffee shops and cafes in Penang.\n- **Finances:** FY2024 revenue RM 2.1m, net loss -RM 276k, negative equity -RM 19k, and total liabilities of RM 2.0m.\n- **People:** Controlled by Director 1 (50.59%), with Director 3 (25.88%), Director 4 (13.39%), and Director 5 (10.14%). Director 2 holds no shares.\n- **Litigation:** 2 court cases: 1 dismissed debt recovery case against the company (RM 107k) and 1 settled case brought by the company (RM 520k).",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vajjnkk1DMkej9fkwn1qpqs1WaTnQukSo9QgLd8gEFdhsYw2H9zxwDnBH+tVts3NzSdGurVtxNO2UTrxolCq6NEOoGEc/hkl/U6MVFm/AJjl1tudTKexEyiByGbNSBtLYPFWtddM1Zt9L0LVAq4iEB2PqQM5b5VpdveBFGQxiz80ZQ18xwRnM1WMnU8FjHZi3DhJ0l0Lu9TFL04/c="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189286,
+  "id": "ZawPa-SoOe3h0_gPy-jG6Qw",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 272,
+   "prompt_tokens": 1980,
+   "total_tokens": 2252
+  }
+ },
+ "text": "**Red flags:** Negative equity of -RM 19k in FY2024; FY2024 net loss of -RM 276k and operating cash flow of -RM 139k with losses in 3 years; Quick ratio 0.63 in FY2024.\n\n- **Business:** Food & Beverage private limited company in Kuala Lumpur, incorporated 28 Aug 1995. Formerly Gemilang Ventures Sdn. Bhd., renamed 27 Nov 2025. Operates coffee shops and cafes in Penang.\n- **Finances:** FY2024 revenue RM 2.1m, net loss -RM 276k, negative equity -RM 19k, and total liabilities of RM 2.0m.\n- **People:** Controlled by Director 1 (50.59%), with Director 3 (25.88%), Director 4 (13.39%), and Director 5 (10.14%). Director 2 holds no shares.\n- **Litigation:** 2 court cases: 1 dismissed debt recovery case against the company (RM 107k) and 1 settled case brought by the company (RM 520k).",
+ "latency_s": 1.18,
+ "saved_at": "2026-12-02T05:28:06+0000"
+}

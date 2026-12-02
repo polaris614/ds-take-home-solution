@@ -1,0 +1,47 @@
+{
+ "key": "c83fa346fd7fb6863e048f3b",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Cahaya Harmoni Hotel Sdn. Bhd. (SYN-000381)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Hospitality, Kedah. Business: Boutique hotel in Kota Kinabalu.\n- Status: Active. Private limited company, incorporated 17 Oct 1995 (30 years before the record date).\n- Share capital RM 1.0m.\n\n## Directors and shareholders\n- 2 directors: Director 1 (Managing Director, since Jul 1996); Director 2 (Executive Director, since May 1999).\n- Shareholders: Gemilang Holdings Sdn. Bhd. 51% (a company, SYN-009757, incorporated in Malaysia); Director 1 24.89% (director); Director 2 24.11% (director).\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 6, Unqualified; FY2023 Audit Firm 6, Unqualified; FY2024 Audit Firm 6, Unqualified.\n- Revenue: FY2022 RM 9.0m, FY2023 RM 12.0m, FY2024 RM 16.4m.\n- Gross profit: FY2022 RM 5.7m, FY2023 RM 6.7m, FY2024 RM 10.4m.\n- Operating profit: FY2022 RM 792k, FY2023 RM 1.4m, FY2024 RM 1.6m.\n- Profit after tax: FY2022 RM 465k, FY2023 RM 854k, FY2024 RM 975k.\n- Operating cash flow: FY2022 RM 580k, FY2023 RM 1.1m, FY2024 RM 1.2m.\n- Cash: FY2022 RM 1.3m, FY2023 RM 1.7m, FY2024 RM 1.9m.\n- Borrowings: FY2022 RM 3.3m, FY2023 RM 4.4m, FY2024 RM 6.0m.\n- Total liabilities: FY2022 RM 4.4m, FY2023 RM 7.2m, FY2024 RM 11.4m.\n- Total equity: FY2022 RM 5.6m, FY2023 RM 6.2m, FY2024 RM 6.9m.\n- Revenue change FY2022 to FY2024: +83%; latest year on year: +37%.\n- FY2024 ratios: gross margin 63.3%, net margin 5.9%, quick ratio 1.36x, liabilities/equity 1.65x, interest cover 4.90x, debt service cover 2.29x, days sales outstanding 80.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- None.\n\n## Context (not red flags)\n- 51% held by Gemilang Holdings Sdn. Bhd. (SYN-009757); the people behind it are not in this record."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** None found in the record.\n\n- **Business:** Boutique hotel operator in Kota Kinabalu, Kedah, active private limited company incorporated on 17 Oct 1995 with share capital of RM 1.0m.\n- **Finances:** FY2024 revenue grew 37% year-on-year to RM 16.4m, with profit after tax of RM 975k and operating cash flow of RM 1.2m. Balance sheet shows RM 1.9m cash, RM 6.0m borrowings, total liabilities of RM 11.4m, and total equity of RM 6.9m.\n- **People:** Controlled by Gemilang Holdings Sdn. Bhd. (51%), Director 1 (24.89%), and Director 2 (24.11%), with no recent changes in directors or owners.\n- **Litigation:** None on record.\n- **Gaps:** The record does not disclose the people behind Gemilang Holdings Sdn. Bhd.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3uqs/cgL0bmXtKOYxHM3onuV84+ViLkGZfBvC+YG46288A/nsvZ/KnuzpU45OcMjpzSEF83s5MTmb7r3MmZKA0yIuBjM8Jxt6yxTRm05gqSvOI9XmmRC4tWOQIv1HDlu2HLkYiv/PkyqehDDmFkJZYulCv2ztru99ne/rX4B87d/roR4VIDKxFm3wNFe9UaKw1LzPkw2dk5Snqku3o="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187644,
+  "id": "-6UPa_i3JbuswbUP_eqZoQg",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 227,
+   "prompt_tokens": 1285,
+   "total_tokens": 1512
+  }
+ },
+ "text": "**Red flags:** None found in the record.\n\n- **Business:** Boutique hotel operator in Kota Kinabalu, Kedah, active private limited company incorporated on 17 Oct 1995 with share capital of RM 1.0m.\n- **Finances:** FY2024 revenue grew 37% year-on-year to RM 16.4m, with profit after tax of RM 975k and operating cash flow of RM 1.2m. Balance sheet shows RM 1.9m cash, RM 6.0m borrowings, total liabilities of RM 11.4m, and total equity of RM 6.9m.\n- **People:** Controlled by Gemilang Holdings Sdn. Bhd. (51%), Director 1 (24.89%), and Director 2 (24.11%), with no recent changes in directors or owners.\n- **Litigation:** None on record.\n- **Gaps:** The record does not disclose the people behind Gemilang Holdings Sdn. Bhd.",
+ "latency_s": 1.08,
+ "saved_at": "2026-12-02T05:00:44+0000"
+}

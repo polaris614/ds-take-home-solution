@@ -1,0 +1,47 @@
+{
+ "key": "a984d6e7dac3f0c63e3f8cf7",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Pacific Seri Freight Sdn. Bhd. (SYN-001203)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Logistics. Registered in: Selangor. Nature of business (as filed; any place named here may differ from the registered state): Cold chain transport and storage of frozen goods.\n- Status: Active. Private limited company, incorporated 8 Jun 2007 (19 years before the record date).\n- Share capital RM 5.0m.\n\n## Directors and shareholders\n- 2 directors: Director 1 (Managing Director, since Dec 2010); Director 2 (Director, since Jun 2018).\n- Shareholders: Gemilang Holdings Sdn. Bhd. 70% (a company, SYN-008766, incorporated in Malaysia); Director 2 19.45% (director); Director 1 10.55% (director).\n- Largest shareholder: Gemilang Holdings Sdn. Bhd. (70%).\n\n## Financials\n- No financial statements on record.\n\n## Litigation\n- 1 court cases: 0 against the company (defendant), 1 brought by it.\n- Brought by the company: 1 (Breach of contract); 1 settled; total claimed RM 22k.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] No financial statements on record: size, profitability and solvency can't be judged.\n\n## Context (not red flags)\n- 70% held by Gemilang Holdings Sdn. Bhd. (SYN-008766); the people behind it are not in this record.\n- All 1 court cases were brought by the company (mostly breach of contract); none are against it."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** No financial statements on record as of 31 Dec 2025, meaning size, profitability and solvency can't be judged.\n\n- **Business:** Cold chain transport and storage of frozen goods, registered in Selangor. Active private limited company incorporated on 8 Jun 2007 with RM 5.0m share capital.\n- **Finances:** No financial statements on record for FY2024 or any other financial year.\n- **People:** Controlled by Gemilang Holdings Sdn. Bhd. (70%), Director 2 (19.45%), and Director 1 (10.55%). No recent changes in directors or owners on record.\n- **Litigation:** 1 case brought by the company (breach of contract, settled, RM 22k claimed); 0 cases against the company.\n- **Gaps:** The record does not show the people behind Gemilang Holdings Sdn. Bhd.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3sr+HCnWp0D2N+aa0qQT8pDxUTVfpfKMViGfhFYYtxKZjQAqi2ANGIHLgPMNVn4mg1kXe8rw80N8SC6gNekHTXUKOtcwEDt9KNpKpHewVG9jJ0EqHMbFH1/gkEBwed/wH38WTmcGO6+jVwu4/ZcqA+/SRlBBOMZRtLPoom4aUzB/HRssLXxAOTn4OGngWD3Lh+cbDYuHezG0Mis9Ms="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189421,
+  "id": "7KwPa-SANqDhytMPr9WDgQc",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 203,
+   "prompt_tokens": 868,
+   "total_tokens": 1071
+  }
+ },
+ "text": "**Red flags:** No financial statements on record as of 31 Dec 2025, meaning size, profitability and solvency can't be judged.\n\n- **Business:** Cold chain transport and storage of frozen goods, registered in Selangor. Active private limited company incorporated on 8 Jun 2007 with RM 5.0m share capital.\n- **Finances:** No financial statements on record for FY2024 or any other financial year.\n- **People:** Controlled by Gemilang Holdings Sdn. Bhd. (70%), Director 2 (19.45%), and Director 1 (10.55%). No recent changes in directors or owners on record.\n- **Litigation:** 1 case brought by the company (breach of contract, settled, RM 22k claimed); 0 cases against the company.\n- **Gaps:** The record does not show the people behind Gemilang Holdings Sdn. Bhd.",
+ "latency_s": 0.94,
+ "saved_at": "2026-12-02T05:30:21+0000"
+}

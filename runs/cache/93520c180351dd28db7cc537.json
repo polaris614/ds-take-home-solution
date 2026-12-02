@@ -1,0 +1,47 @@
+{
+ "key": "93520c180351dd28db7cc537",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Seri Everbright Klinik Sdn. Bhd. (SYN-000783)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Healthcare, Kedah. Business: Perkhidmatan jagaan warga emas di rumah.\n- Status: Active. Private limited company, incorporated 3 Dec 1995 (30 years before the record date).\n- Share capital RM 5.0m.\n\n## Directors and shareholders\n- 2 directors: Director 1 (Managing Director, since Dec 2021); Director 2 (Independent Director, since May 2003).\n- Shareholders: Director 1 100% (director).\n- Directors together hold 100.0%.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 8, Unqualified; FY2023 Audit Firm 8, Unqualified; FY2024 Audit Firm 8, Unqualified.\n- Revenue: FY2022 RM 43.9m, FY2023 RM 48.3m, FY2024 RM 58.0m.\n- Gross profit: FY2022 RM 20.3m, FY2023 RM 22.8m, FY2024 RM 27.3m.\n- Operating profit: FY2022 -RM 5.1m, FY2023 -RM 1.1m, FY2024 RM 5.5m.\n- Profit after tax: FY2022 -RM 5.4m, FY2023 -RM 1.5m, FY2024 RM 3.9m.\n- Operating cash flow: FY2022 -RM 2.7m, FY2023 RM 1.2m, FY2024 RM 6.1m.\n- Cash: FY2022 RM 3.2m, FY2023 RM 7.2m, FY2024 RM 5.6m.\n- Borrowings: FY2022 RM 5.9m, FY2023 RM 6.5m, FY2024 RM 7.8m.\n- Total liabilities: FY2022 RM 13.9m, FY2023 RM 20.6m, FY2024 RM 29.5m.\n- Total equity: FY2022 RM 38.3m, FY2023 RM 36.8m, FY2024 RM 39.5m.\n- Revenue change FY2022 to FY2024: +32%; latest year on year: +20%.\n- FY2024 ratios: gross margin 47.1%, net margin 6.6%, quick ratio 1.21x, liabilities/equity 0.75x, interest cover 12.81x, debt service cover 5.07x, days sales outstanding 61.\n\n## Litigation\n- 1 court cases: 0 against the company (defendant), 1 brought by it.\n- Brought by the company: 1 (Debt recovery); 1 dismissed; total claimed RM 108k.\n\n## Red flags (computed by rules, most severe first)\n- None.\n\n## Context (not red flags)\n- Back in profit in FY2024 (RM 3.9m) after losses in FY2022 (-RM 5.4m), FY2023 (-RM 1.5m).\n- All 1 court cases were brought by the company (mostly debt recovery); none are against it."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** None found in the record.\n\n- **Business:** Provides in-home elder care services in Kedah; active private limited company incorporated on 3 Dec 1995 (30 years old); share capital RM 5.0m.\n- **Finances:** Revenue grew to RM 58.0m in FY2024 (+20% y-o-y). Returned to profitability with operating profit of RM 5.5m and profit after tax of RM 3.9m in FY2024, following losses in FY2022 and FY2023. Total equity stood at RM 39.5m and total liabilities at RM 29.5m for FY2024.\n- **People:** Controlled entirely by Director 1 (Managing Director since Dec 2021 and 100% shareholder), alongside Director 2.\n- **Litigation:** 1 case brought by the company (debt recovery, dismissed, RM 108k claimed); 0 cases against it.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3sPn5ap2MZi1LKZo2TbU6htFzabaS61LIVGT0n2tO5Bk+9teJfFT4Kewf6qKMGJHDMzTm8Ca2o5lIKAKWlx430HJZHdoYI0AMw7SYwPyDJvip+oIddlUBs4Vkxq95SwICMWGwXgq+RSLC375PLUkQUk1Rzeb0y4Gf1gfVolRqa1DjcZY8jDhzlNLjVHwOmlpCELPFs1y/EtAVyGA/w="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187704,
+  "id": "N6YPa6fTIpKv5NoPlqibsQU",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 229,
+   "prompt_tokens": 1342,
+   "total_tokens": 1571
+  }
+ },
+ "text": "**Red flags:** None found in the record.\n\n- **Business:** Provides in-home elder care services in Kedah; active private limited company incorporated on 3 Dec 1995 (30 years old); share capital RM 5.0m.\n- **Finances:** Revenue grew to RM 58.0m in FY2024 (+20% y-o-y). Returned to profitability with operating profit of RM 5.5m and profit after tax of RM 3.9m in FY2024, following losses in FY2022 and FY2023. Total equity stood at RM 39.5m and total liabilities at RM 29.5m for FY2024.\n- **People:** Controlled entirely by Director 1 (Managing Director since Dec 2021 and 100% shareholder), alongside Director 2.\n- **Litigation:** 1 case brought by the company (debt recovery, dismissed, RM 108k claimed); 0 cases against it.",
+ "latency_s": 1.02,
+ "saved_at": "2026-12-02T05:01:44+0000"
+}

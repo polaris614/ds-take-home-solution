@@ -1,0 +1,47 @@
+{
+ "key": "8600658a7acb5250384c23b3",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Teguh Bestari Learning Sdn. Bhd. (SYN-000217)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Education, Selangor. Business: Tadika swasta dan taska di Johor Bahru.\n- Status: Active. Private limited company, incorporated 7 Dec 1991 (34 years before the record date).\n- Share capital RM 2.5m.\n\n## Directors and shareholders\n- 2 directors: Director 1 (Managing Director, since May 1995); Director 2 (Director, since Apr 2000).\n- Shareholders: Director 1 51.02% (director); Director 2 48.98% (director).\n- Directors together hold 100.0%.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 3, Unqualified; FY2023 Audit Firm 3, Disclaimer of opinion; FY2024 Audit Firm 3, Unqualified.\n- Revenue: FY2022 RM 3.0m, FY2023 RM 4.1m, FY2024 RM 5.6m.\n- Gross profit: FY2022 RM 1.5m, FY2023 RM 2.0m, FY2024 RM 3.0m.\n- Operating profit: FY2022 RM 260k, FY2023 RM 404k, FY2024 RM 654k.\n- Profit after tax: FY2022 RM 138k, FY2023 RM 226k, FY2024 RM 386k.\n- Operating cash flow: FY2022 RM 250k, FY2023 RM 393k, FY2024 RM 524k.\n- Cash: FY2022 RM 377k, FY2023 RM 579k, FY2024 RM 709k.\n- Borrowings: FY2022 RM 1.4m, FY2023 RM 1.9m, FY2024 RM 2.7m.\n- Total liabilities: FY2022 RM 2.1m, FY2023 RM 3.2m, FY2024 RM 4.6m.\n- Total equity: FY2022 RM 1.3m, FY2023 RM 1.5m, FY2024 RM 1.7m.\n- Revenue change FY2022 to FY2024: +88%; latest year on year: +37%.\n- FY2024 ratios: gross margin 54.1%, net margin 6.9%, quick ratio 0.96x, liabilities/equity 2.65x, interest cover 4.48x, debt service cover 1.51x, days sales outstanding 64.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [HIGH] The auditor (Audit Firm 3) gave a disclaimer of opinion on the FY2023 accounts: it could not vouch for them. Later years (FY2024) were unqualified.\n- [MEDIUM] Liabilities are 2.6x equity in FY2024 (RM 4.6m vs RM 1.7m).\n\n## Context (not red flags)\n- None."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Disclaimer of opinion on FY2023 accounts from Audit Firm 3; Liabilities are 2.6x equity in FY2024 (RM 4.6m vs RM 1.7m).\n\n- **Business:** Private limited company operating private kindergartens and nurseries in Johor Bahru, based in Selangor. Incorporated 7 Dec 1991 (34 years active), with a share capital of RM 2.5m.\n- **Finances:** FY2024 revenue RM 5.6m (+37% year on year), profit after tax RM 386k, and cash RM 709k. Total equity is RM 1.7m against RM 4.6m in liabilities.\n- **People:** Controlled by Director 1 (51.02%) and Director 2 (48.98%), who together hold 100%. No recent changes in directors or owners.\n- **Litigation:** None on record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vmjf8bQi169UPdpacfEPBeooSqOhzGkZnuCjYXBGeZaLNaDlEV/yA+7eUArU4AIfPJAdZEBk3aisUwVsMI44bWk2s24811jH6Sr5HL9aRMDWNW4MRTeMhERKXLd2sAlp12pIMk++4RIzQrsh59cFlCxszoIWhoPlMzRjzJxN3McnJQNQ6NNxFoNcSwk6pT/GmUxsUU2Ryz1eHe25M="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187614,
+  "id": "3aUPa7-GJdWjytMPhsmqIA",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 218,
+   "prompt_tokens": 1312,
+   "total_tokens": 1530
+  }
+ },
+ "text": "**Red flags:** Disclaimer of opinion on FY2023 accounts from Audit Firm 3; Liabilities are 2.6x equity in FY2024 (RM 4.6m vs RM 1.7m).\n\n- **Business:** Private limited company operating private kindergartens and nurseries in Johor Bahru, based in Selangor. Incorporated 7 Dec 1991 (34 years active), with a share capital of RM 2.5m.\n- **Finances:** FY2024 revenue RM 5.6m (+37% year on year), profit after tax RM 386k, and cash RM 709k. Total equity is RM 1.7m against RM 4.6m in liabilities.\n- **People:** Controlled by Director 1 (51.02%) and Director 2 (48.98%), who together hold 100%. No recent changes in directors or owners.\n- **Litigation:** None on record.",
+ "latency_s": 1.03,
+ "saved_at": "2026-12-02T05:00:14+0000"
+}

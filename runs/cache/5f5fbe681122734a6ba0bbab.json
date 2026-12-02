@@ -1,0 +1,55 @@
+{
+ "key": "5f5fbe681122734a6ba0bbab",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Jaya Prima Travel Sdn. Bhd. (SYN-000067)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Hospitality. Registered in: Kuala Lumpur. Nature of business (as filed; any place named here may differ from the registered state): Travel agency for umrah and inbound tourism.\n- Status: Active. Private limited company, incorporated 1 Apr 1995 (31 years before the record date).\n- Share capital RM 2.5m.\n\n## Directors and shareholders\n- 4 directors: Director 1 (Managing Director, since Sep 2004); Director 2 (Director, since Oct 2025); Director 3 (Independent Director, since Apr 2018); Director 4 (Director, since Oct 2020).\n- 1 of 4 directors appointed in the 12 months to the record date: Director 2 (Oct 2025).\n- Shareholders: Director 1 47.38% (director); Director 2 34.78% (director); Director 4 17.84% (director).\n- Largest shareholder: Director 1 (47.38%).\n- Directors holding no shares: Director 3.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 7, Unqualified; FY2023 Audit Firm 7, Unqualified; FY2024 Audit Firm 7, Unqualified.\n- Revenue: FY2022 RM 49.5m, FY2023 RM 46.5m, FY2024 RM 43.3m.\n- Gross profit: FY2022 RM 28.5m, FY2023 RM 28.8m, FY2024 RM 23.4m.\n- Operating profit: FY2022 -RM 3.3m, FY2023 -RM 5.2m, FY2024 -RM 6.7m.\n- Profit after tax: FY2022 -RM 4.2m, FY2023 -RM 6.1m, FY2024 -RM 7.5m.\n- Operating cash flow: FY2022 -RM 3.3m, FY2023 -RM 6.6m, FY2024 -RM 5.9m.\n- Cash: FY2022 RM 7.2m, FY2023 RM 8.0m, FY2024 RM 5.2m.\n- Borrowings: FY2022 RM 17.1m, FY2023 RM 16.1m, FY2024 RM 15.0m.\n- Total liabilities: FY2022 RM 40.4m, FY2023 RM 42.1m, FY2024 RM 45.1m.\n- Total equity: FY2022 RM 31.2m, FY2023 RM 25.1m, FY2024 RM 17.6m.\n- Revenue change FY2022 to FY2024: -12%; latest year on year: -7%.\n- FY2024 ratios: gross margin 54.1%, net margin -17.4%, quick ratio 0.55x, liabilities/equity 2.56x, interest cover -8.12x, debt service cover -2.70x, days sales outstanding 32.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] Liabilities are 2.6x equity in FY2024 (RM 45.1m vs RM 17.6m).\n- [MEDIUM] FY2024: a net loss of -RM 7.5m (net margin -17.4%) and negative operating cash flow of -RM 5.9m. Losses in 3 of 3 years.\n- [MEDIUM] Quick ratio 0.55 in FY2024: liquid assets cover only 55% of current liabilities.\n\n## Context (not red flags)\n- None."
+   },
+   {
+    "role": "assistant",
+    "content": "**Red flags:** Liabilities are 2.6x equity in FY2024 at RM 45.1m versus RM 17.6m; net loss of -RM 7.5m with negative operating cash flow of -RM 5.9m in FY2024, continuing 3 years of losses; quick ratio of 0.55 in FY2024.\n\n- **Business:** Travel agency for umrah and inbound tourism registered in Kuala Lumpur, active for 31 years since incorporation on 1 Apr 1995 with RM 2.5m share capital.\n- **Finances:** FY2024 revenue fell 7% year-on-year to RM 43.3m (down 12% from FY2022); cash stood at RM 5.2m against RM 15.0m borrowings and total liabilities of RM 45.1m.\n- **People:** Controlled by Director 1 (47.38%), Director 2 (34.78%), and Director 4 (17.84%); Director 2 was appointed in Oct 2025.\n- **Litigation:** None on record."
+   },
+   {
+    "role": "user",
+    "content": "Your summary has these problems:\n- It is 123 words; the limit is 120. Cut the least decision-relevant detail.\n\nRewrite it to fix them, keeping the same format and everything else that was right. Output only the summary."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Liabilities are 2.6x equity in FY2024 at RM 45.1m versus RM 17.6m; net loss of -RM 7.5m with negative operating cash flow of -RM 5.9m in FY2024, continuing 3 years of losses; quick ratio of 0.55 in FY2024.\n\n- **Business:** Travel agency for umrah and inbound tourism in Kuala Lumpur, active for 31 years since 1 Apr 1995 with RM 2.5m share capital.\n- **Finances:** FY2024 revenue fell 7% year-on-year to RM 43.3m; cash stood at RM 5.2m against RM 15.0m borrowings and total liabilities of RM 45.1m.\n- **People:** Controlled by Director 1 (47.38%), Director 2 (34.78%), and Director 4 (17.84%); Director 2 was appointed in Oct 2025.\n- **Litigation:** None on record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3sN7ZME4rLsG1hPWdqDCGq0KaS82h6Bv2fS92dOzxCAuDnkr+GZrymOg/+1JyI3GJJRDHVZ1pWqAUAwW/XblLHfw1On3tsbtCgIwxZdBjDTEJONZtBhGkMiRBIrDzBBIl8lmgzyIZS7amr7kGsy2/nhFwXt+jlZMsSZZtwOKXdQ8yeTdF1rpErFvFRDkKq6tc0n2IAy6MwNwzH5jWc="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189211,
+  "id": "GqwPa--uNsrcytMPxJ-LwA8",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 250,
+   "prompt_tokens": 1821,
+   "total_tokens": 2071
+  }
+ },
+ "text": "**Red flags:** Liabilities are 2.6x equity in FY2024 at RM 45.1m versus RM 17.6m; net loss of -RM 7.5m with negative operating cash flow of -RM 5.9m in FY2024, continuing 3 years of losses; quick ratio of 0.55 in FY2024.\n\n- **Business:** Travel agency for umrah and inbound tourism in Kuala Lumpur, active for 31 years since 1 Apr 1995 with RM 2.5m share capital.\n- **Finances:** FY2024 revenue fell 7% year-on-year to RM 43.3m; cash stood at RM 5.2m against RM 15.0m borrowings and total liabilities of RM 45.1m.\n- **People:** Controlled by Director 1 (47.38%), Director 2 (34.78%), and Director 4 (17.84%); Director 2 was appointed in Oct 2025.\n- **Litigation:** None on record.",
+ "latency_s": 0.97,
+ "saved_at": "2026-12-02T05:26:51+0000"
+}

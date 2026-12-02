@@ -1,0 +1,47 @@
+{
+ "key": "d7442ce5b242e1f6b05f2c78",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Maju Murni Consulting Sdn. Bhd. (SYN-001457)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Professional Services, Labuan. Business: Accounting, tax and company secretarial services.\n- Status: Active. Private limited company, incorporated 2 Sep 2004 (21 years before the record date).\n- Share capital RM 100k.\n\n## Directors and shareholders\n- 5 directors: Director 1 (Managing Director, since Dec 2004); Director 2 (Independent Director, since Nov 2006); Director 3 (Director, since Jan 2008); Director 4 (Executive Director, since Aug 2021); Director 5 (Director, since Mar 2011).\n- Shareholders: Pacific Holdings Sdn. Bhd. 100% (a company, SYN-008076, incorporated in Malaysia).\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 1, Unqualified; FY2023 Audit Firm 1, Unqualified; FY2024 Audit Firm 1, Unqualified.\n- Revenue: FY2022 RM 20.2m, FY2023 RM 22.0m, FY2024 RM 25.7m.\n- Gross profit: FY2022 RM 11.1m, FY2023 RM 11.2m, FY2024 RM 13.1m.\n- Operating profit: FY2022 -RM 3.0m, FY2023 -RM 702k, FY2024 RM 3.1m.\n- Profit after tax: FY2022 -RM 3.1m, FY2023 -RM 872k, FY2024 RM 2.2m.\n- Operating cash flow: FY2022 -RM 2.4m, FY2023 -RM 122k, FY2024 RM 2.6m.\n- Cash: FY2022 RM 1.3m, FY2023 RM 2.3m, FY2024 RM 3.0m.\n- Borrowings: FY2022 RM 2.8m, FY2023 RM 3.1m, FY2024 RM 3.6m.\n- Total liabilities: FY2022 RM 6.7m, FY2023 RM 9.7m, FY2024 RM 12.5m.\n- Total equity: FY2022 RM 17.3m, FY2023 RM 16.4m, FY2024 RM 18.0m.\n- Revenue change FY2022 to FY2024: +27%; latest year on year: +16%.\n- FY2024 ratios: gross margin 51.2%, net margin 8.7%, quick ratio 2.09x, liabilities/equity 0.69x, interest cover 15.79x, debt service cover 5.65x, days sales outstanding 122.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- None.\n\n## Context (not red flags)\n- 100% held by Pacific Holdings Sdn. Bhd. (SYN-008076); the people behind it are not in this record.\n- Back in profit in FY2024 (RM 2.2m) after losses in FY2022 (-RM 3.1m), FY2023 (-RM 872k)."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** None found in the record.\n\n- **Business:** Active private limited company based in Labuan, incorporated on 2 Sep 2004 (21 years old), providing accounting, tax, and company secretarial services with share capital of RM 100k.\n- **Finances:** In FY2024, revenue reached RM 25.7m (+16% year on year), with gross profit of RM 13.1m and profit after tax of RM 2.2m, recovering from losses in FY2022 and FY2023. Total equity stood at RM 18.0m against RM 12.5m in total liabilities.\n- **People:** Controlled by 100% shareholder Pacific Holdings Sdn. Bhd., with 5 directors including long-serving and recent appointments such as Director 4 in Aug 2021.\n- **Litigation:** None on record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vSXsZ0QAwyLKTlL1cx4TN/38Cl1w0BbLEA52HCYoLIxy8HZoLuXfG8KOY2bb/YAQFGgXchpv86afSOReib8pSNpJm00tqHTOfZSs7HEyxx7xXknYpLIGs7RDnYOWpP9iOhBidphYrA8taebtJIJjx/GD93TgDKhdDfWk/VpbDwhK2wuhrOvPuyrMOSDVfXyJpPjNWTWg8Qv8lRlws="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187784,
+  "id": "h6YPa6aoI8iH1sgP5-K7oAM",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 206,
+   "prompt_tokens": 1365,
+   "total_tokens": 1571
+  }
+ },
+ "text": "**Red flags:** None found in the record.\n\n- **Business:** Active private limited company based in Labuan, incorporated on 2 Sep 2004 (21 years old), providing accounting, tax, and company secretarial services with share capital of RM 100k.\n- **Finances:** In FY2024, revenue reached RM 25.7m (+16% year on year), with gross profit of RM 13.1m and profit after tax of RM 2.2m, recovering from losses in FY2022 and FY2023. Total equity stood at RM 18.0m against RM 12.5m in total liabilities.\n- **People:** Controlled by 100% shareholder Pacific Holdings Sdn. Bhd., with 5 directors including long-serving and recent appointments such as Director 4 in Aug 2021.\n- **Litigation:** None on record.",
+ "latency_s": 0.96,
+ "saved_at": "2026-12-02T05:03:04+0000"
+}

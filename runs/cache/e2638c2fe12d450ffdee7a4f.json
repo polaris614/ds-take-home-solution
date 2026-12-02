@@ -1,0 +1,47 @@
+{
+ "key": "e2638c2fe12d450ffdee7a4f",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Jaya Unity Precision Sdn. Bhd. (SYN-001529)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Manufacturing. Registered in: Sarawak. Nature of business (as filed; any place named here may differ from the registered state): Precision machining of metal parts for electronics.\n- Status: Active. Private limited company, incorporated 23 Mar 1988 (38 years before the record date).\n- Share capital RM 250k.\n\n## Directors and shareholders\n- 5 directors: Director 1 (Managing Director, since Jul 2004); Director 2 (Independent Director, since Jul 2012); Director 3 (Executive Director, since Jul 2014); Director 4 (Director, since Jul 2012); Director 5 (Director, since Mar 2006).\n- Shareholders: Director 1 75.67% (director); Director 5 17.16% (director); Director 4 7.17% (director).\n- Largest shareholder: Director 1 (75.67%).\n- Directors holding no shares: Director 2, Director 3.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 30 Sep 2024 (15 months before the record date).\n- Audit: FY2022 Audit Firm 1, Unqualified; FY2023 Audit Firm 1, Unqualified; FY2024 Audit Firm 1, Unqualified.\n- Revenue: FY2022 RM 11.9m, FY2023 RM 13.4m, FY2024 RM 16.1m.\n- Gross profit: FY2022 RM 3.1m, FY2023 RM 3.6m, FY2024 RM 3.8m.\n- Operating profit: FY2022 -RM 976k, FY2023 -RM 212k, FY2024 RM 1.1m.\n- Profit after tax: FY2022 -RM 1.1m, FY2023 -RM 333k, FY2024 RM 745k.\n- Operating cash flow: FY2022 -RM 59k, FY2023 RM 365k, FY2024 RM 1.9m.\n- Cash: FY2022 RM 1.1m, FY2023 RM 1.1m, FY2024 RM 1.3m.\n- Borrowings: FY2022 RM 2.0m, FY2023 RM 2.2m, FY2024 RM 2.7m.\n- Total liabilities: FY2022 RM 4.9m, FY2023 RM 6.3m, FY2024 RM 7.6m.\n- Total equity: FY2022 RM 3.4m, FY2023 RM 3.1m, FY2024 RM 3.6m.\n- Revenue change FY2022 to FY2024: +36%; latest year on year: +20%.\n- FY2024 ratios: gross margin 23.8%, net margin 4.6%, quick ratio 1.03x, liabilities/equity 2.10x, interest cover 7.70x, debt service cover 4.99x, days sales outstanding 71.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] Liabilities are 2.1x equity in FY2024 (RM 7.6m vs RM 3.6m).\n\n## Context (not red flags)\n- Back in profit in FY2024 (RM 745k) after losses in FY2022 (-RM 1.1m), FY2023 (-RM 333k)."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Liabilities are 2.1x equity in FY2024 (RM 7.6m vs RM 3.6m).\n\n- **Business:** Precision machining of metal parts for electronics, registered in Sarawak; active private limited company incorporated on 23 Mar 1988 (38 years old).\n- **Finances:** Revenue grew from RM 11.9m in FY2022 to RM 16.1m in FY2024. Returned to profit in FY2024 with RM 745k net profit and RM 3.6m equity, after net losses in FY2022 and FY2023.\n- **People:** Controlled by Director 1 (75.67% shareholding), alongside directors holding shares (Director 5 at 17.16%; Director 4 at 7.17%) and non-shareholder directors (Director 2, Director 3). No recent changes listed.\n- **Litigation:** None on record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqMBCqABAVjVB3utuP7177g1polnh4xIECOSAIAv2ih39F4mUW3VhZD2o5ykPR0uw3MSQnT9Gdq0O5ksMXoRCukbH//0e+a4ohu1LurXVO/948ab394dZkn83U1GVsAYtaN6OfqRlz+57AcZ1KBypNMaWPuPxdzUR8azJnoOQRJWvILJZVCIAMN+DT6VUjBj6W6jUlv62DoGVMXW3vz9gp5ToEcIIg=="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189502,
+  "id": "Pa0Pa_cepIPK0w_j5r_4Ag",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 227,
+   "prompt_tokens": 1425,
+   "total_tokens": 1652
+  }
+ },
+ "text": "**Red flags:** Liabilities are 2.1x equity in FY2024 (RM 7.6m vs RM 3.6m).\n\n- **Business:** Precision machining of metal parts for electronics, registered in Sarawak; active private limited company incorporated on 23 Mar 1988 (38 years old).\n- **Finances:** Revenue grew from RM 11.9m in FY2022 to RM 16.1m in FY2024. Returned to profit in FY2024 with RM 745k net profit and RM 3.6m equity, after net losses in FY2022 and FY2023.\n- **People:** Controlled by Director 1 (75.67% shareholding), alongside directors holding shares (Director 5 at 17.16%; Director 4 at 7.17%) and non-shareholder directors (Director 2, Director 3). No recent changes listed.\n- **Litigation:** None on record.",
+ "latency_s": 1.29,
+ "saved_at": "2026-12-02T05:31:42+0000"
+}

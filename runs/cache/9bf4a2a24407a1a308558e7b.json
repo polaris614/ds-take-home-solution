@@ -1,0 +1,47 @@
+{
+ "key": "9bf4a2a24407a1a308558e7b",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Mutiara Delima Agro Sdn. Bhd. (SYN-001298)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Agriculture, Kuala Lumpur. Business: Oil palm plantation and fresh fruit bunch supply.\n- Status: Active. Private limited company, incorporated 11 Apr 2023 (3 years before the record date).\n- Share capital RM 250k.\n- Formerly Sejahtera Resources Sdn. Bhd., renamed 27 Nov 2023.\n\n## Directors and shareholders\n- 4 directors: Director 1 (Managing Director, since Oct 2023); Director 2 (Independent Director, since Apr 2025); Director 3 (Director, since Nov 2024); Director 4 (Executive Director, since Apr 2024).\n- 1 of 4 directors appointed in the 12 months to the record date: Director 2 (Apr 2025).\n- Shareholders: Director 3 58.92% (director); Director 4 24.2% (director); Director 1 16.88% (director).\n- Directors together hold 100.0%.\n\n## Financials\n- 1 year(s) of accounts, FY2024 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2024 Audit Firm 6, Unqualified.\n- Revenue: FY2024 RM 74.3m.\n- Gross profit: FY2024 RM 15.7m.\n- Operating profit: FY2024 -RM 2.5m.\n- Profit after tax: FY2024 -RM 3.7m.\n- Operating cash flow: FY2024 -RM 1.6m.\n- Cash: FY2024 RM 10.6m.\n- Borrowings: FY2024 RM 20.5m.\n- Total liabilities: FY2024 RM 35.3m.\n- Total equity: FY2024 RM 66.1m.\n- FY2024 ratios: gross margin 21.1%, net margin -4.9%, quick ratio 1.99x, liabilities/equity 0.53x, interest cover -2.25x, debt service cover 0.22x, days sales outstanding 99.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] FY2024: a net loss of -RM 3.7m (net margin -4.9%) and negative operating cash flow of -RM 1.6m.\n\n## Context (not red flags)\n- Young company: incorporated 11 Apr 2023.\n- Only 1 year(s) of accounts on record."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** FY2024: a net loss of -RM 3.7m (net margin -4.9%) and negative operating cash flow of -RM 1.6m.\n\n- **Business:** Oil palm plantation and fresh fruit bunch supply in Kuala Lumpur. Active private limited company incorporated on 11 Apr 2023 (formerly Sejahtera Resources Sdn. Bhd., renamed 27 Nov 2023) with share capital RM 250k.\n- **Finances:** FY2024 revenue RM 74.3m, gross profit RM 15.7m, operating profit -RM 2.5m, and profit after tax -RM 3.7m. Balance sheet shows cash RM 10.6m, borrowings RM 20.5m, total liabilities RM 35.3m, and total equity RM 66.1m.\n- **People:** Controlled by three director-shareholders: Shareholder 3 holds 58.92%, Shareholder 4 holds 24.2%, and Shareholder 1 holds 16.88%. Director 2 was appointed in Apr 2025.\n- **Litigation:** None on record.\n- **Gaps:** Only 1 year of accounts on record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3t3NnhJV8n2xUXDX6jHJa4MV+ES96xYAGivEw6c3MMX+ApSbz4/cPFX9yZYnmuQEst1kGL8S3flK9nUEmK25IXf2nJg8Mzp7aR2mcybv9kUp3TClt0E1y2+HVhwU+IFwvSAVqqyqUeKSyIHoC/aZYCvqaanX3NWxTCLbMCumKGLPgVNhsbDTSHjZXnXmc8u+8L1x1itpVEf/jFDWSQ="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187764,
+  "id": "c6YPa-SEIfap5NoP-_jd0Aw",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 286,
+   "prompt_tokens": 1132,
+   "total_tokens": 1418
+  }
+ },
+ "text": "**Red flags:** FY2024: a net loss of -RM 3.7m (net margin -4.9%) and negative operating cash flow of -RM 1.6m.\n\n- **Business:** Oil palm plantation and fresh fruit bunch supply in Kuala Lumpur. Active private limited company incorporated on 11 Apr 2023 (formerly Sejahtera Resources Sdn. Bhd., renamed 27 Nov 2023) with share capital RM 250k.\n- **Finances:** FY2024 revenue RM 74.3m, gross profit RM 15.7m, operating profit -RM 2.5m, and profit after tax -RM 3.7m. Balance sheet shows cash RM 10.6m, borrowings RM 20.5m, total liabilities RM 35.3m, and total equity RM 66.1m.\n- **People:** Controlled by three director-shareholders: Shareholder 3 holds 58.92%, Shareholder 4 holds 24.2%, and Shareholder 1 holds 16.88%. Director 2 was appointed in Apr 2025.\n- **Litigation:** None on record.\n- **Gaps:** Only 1 year of accounts on record.",
+ "latency_s": 1.05,
+ "saved_at": "2026-12-02T05:02:44+0000"
+}

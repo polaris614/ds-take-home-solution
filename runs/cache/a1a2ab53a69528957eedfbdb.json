@@ -1,0 +1,50 @@
+{
+ "key": "a1a2ab53a69528957eedfbdb",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a senior analyst on a team that vets companies before choosing them as suppliers or project partners. You audit the short summaries the team reads first, to decide whether a company deserves a closer look. You are strict about accuracy and about whether the summary would lead a colleague to the right decision."
+   },
+   {
+    "role": "user",
+    "content": "Audit the summary below against the company's full record (JSON, as of 31 December 2025).\n\nReturn only JSON, in this shape:\n{\n  \"factual_errors\": [{\"claim\": \"...\", \"problem\": \"...\"}],\n  \"missed_issues\": [{\"issue\": \"...\", \"importance\": \"high|medium|low\"}],\n  \"overstated\": [{\"claim\": \"...\", \"problem\": \"...\"}],\n  \"scores\": {\"accuracy\": 1-5, \"coverage\": 1-5, \"calibration\": 1-5, \"clarity\": 1-5},\n  \"closer_look\": \"yes|no\",\n  \"closer_look_reason\": \"...\"\n}\n\nDefinitions:\n- factual_errors: statements the record contradicts or doesn't support: wrong numbers, years or direction (e.g. calling the company a defendant when it is the plaintiff), invented facts. Rounding to the stated precision is fine.\n- missed_issues: things in the record a vetting analyst needs for the closer-look decision that the summary leaves out. Only list what would change or materially inform the decision.\n- overstated: risks presented as more serious than the record supports, or non-issues presented as red flags.\n- accuracy: 5 no errors; 4 one minor slip; 3 one material error; 2 several errors; 1 misleading.\n- coverage: 5 nothing material missing; 3 one important issue missing; 1 the main issue is missing.\n- calibration: 5 emphasis matches severity; 3 some noise or underplaying; 1 alarm where none is due, or calm where alarm is due.\n- clarity: 5 an analyst gets the picture in 30 seconds; 1 hard to scan or vague.\n- closer_look: your own call from the full record: does this company deserve a closer look before the team works with it?\n\nSummary:\n<<<\n**Red flags:** Recent company name change from Unity Industries Sdn. Bhd. on 2025-09-03.\n\n- **Business:** Gemilang Harmoni Enterprise Sdn. Bhd. is an active private limited company in Sarawak, incorporated on 1997-10-21, with a share capital of RM 5.0m, operating in retail (textiles and baju kurung).\n- **Finances:** No financial data provided.\n- **People:** Controlled by three individual shareholders (Shareholder/Director 1 at 25.0%, Director 2 at 45.6%, and Director 3 at 29.4%). Director 2 was appointed on 2023-01-28.\n- **Litigation:** None on record.\n- **Gaps:** The record contains no financial years, revenue, profit, or balance sheet figures.\n>>>\n\nRecord:\n```json\n{\n \"registrationNumber\": \"SYN-000333\",\n \"profile\": {\n  \"companyName\": \"Gemilang Harmoni Enterprise Sdn. Bhd.\",\n  \"status\": \"Active\",\n  \"companyType\": \"Private limited company\",\n  \"incorporationDate\": \"1997-10-21\",\n  \"industry\": \"Retail\",\n  \"state\": \"Sarawak\",\n  \"natureOfBusiness\": \"Retail of textiles and baju kurung\",\n  \"shareCapital\": 5000000,\n  \"formerNames\": [\n   {\n    \"name\": \"Unity Industries Sdn. Bhd.\",\n    \"changedOn\": \"2025-09-03\"\n   }\n  ]\n },\n \"relationships\": {\n  \"directors\": [\n   {\n    \"name\": \"Director 1\",\n    \"designation\": \"Managing Director\",\n    \"appointedOn\": \"2014-04-06\"\n   },\n   {\n    \"name\": \"Director 2\",\n    \"designation\": \"Director\",\n    \"appointedOn\": \"2023-01-28\"\n   },\n   {\n    \"name\": \"Director 3\",\n    \"designation\": \"Director\",\n    \"appointedOn\": \"2010-08-09\"\n   }\n  ],\n  \"shareholders\": [\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 1\",\n    \"percentage\": 25.02\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 2\",\n    \"percentage\": 45.57\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 3\",\n    \"percentage\": 29.41\n   }\n  ]\n },\n \"financials\": {\n  \"years\": []\n },\n \"litigation\": {\n  \"cases\": []\n }\n}\n```"
+   }
+  ],
+  "temperature": 0.0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "{\n  \"factual_errors\": [],\n  \"missed_issues\": [],\n  \"overstated\": [\n    {\n      \"claim\": \"Recent company name change from Unity Industries Sdn. Bhd. on 2025-09-03 listed as a Red flag.\",\n      \"problem\": \"A corporate name change from an industrial sounding name to a trading name is a standard administrative update and does not constitute a red flag for a vetting analyst without further context.\"\n    }\n  ],\n  \"scores\": {\n    \"accuracy\": 5,\n    \"coverage\": 5,\n    \"calibration\": 3,\n    \"clarity\": 5\n  },\n  \"closer_look\": \"no\",\n  \"closer_look_reason\": \"The company has zero financial history available in the record, representing a black box that prevents proper financial due diligence for a supplier or project partner.\"\n}",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3t2a8cTye79ZrsrDCAvikw97oDykkNSDiukr+N0yCJ1TD4M5unkfpHTj+HLPE3MamShazIW6pWv4A0woa14y47vPYtp94VgsuX0Rt56AsjTGCce/KXUL3og4wsC5cmRU2/nXs0XNYkTdvXtLazVdThYZ1CAYcxLiihjQdW+fvZ7jrcybtaI9kusSD09uWhjOFCLOjhIKyySsX8qj3g="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796188476,
+  "id": "O6kPa4ndHt6FytMPn_iquQg",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 199,
+   "prompt_tokens": 1148,
+   "total_tokens": 1347
+  }
+ },
+ "text": "{\n  \"factual_errors\": [],\n  \"missed_issues\": [],\n  \"overstated\": [\n    {\n      \"claim\": \"Recent company name change from Unity Industries Sdn. Bhd. on 2025-09-03 listed as a Red flag.\",\n      \"problem\": \"A corporate name change from an industrial sounding name to a trading name is a standard administrative update and does not constitute a red flag for a vetting analyst without further context.\"\n    }\n  ],\n  \"scores\": {\n    \"accuracy\": 5,\n    \"coverage\": 5,\n    \"calibration\": 3,\n    \"clarity\": 5\n  },\n  \"closer_look\": \"no\",\n  \"closer_look_reason\": \"The company has zero financial history available in the record, representing a black box that prevents proper financial due diligence for a supplier or project partner.\"\n}",
+ "latency_s": 0.92,
+ "saved_at": "2026-12-02T05:14:36+0000"
+}

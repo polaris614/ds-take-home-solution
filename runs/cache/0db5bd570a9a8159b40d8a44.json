@@ -1,0 +1,50 @@
+{
+ "key": "0db5bd570a9a8159b40d8a44",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a senior analyst on a team that vets companies before choosing them as suppliers or project partners. You audit the short summaries the team reads first, to decide whether a company deserves a closer look. You are strict about accuracy and about whether the summary would lead a colleague to the right decision."
+   },
+   {
+    "role": "user",
+    "content": "Audit the summary below against the company's full record (JSON, as of 31 December 2025).\n\nReturn only JSON, in this shape:\n{\n  \"factual_errors\": [{\"claim\": \"...\", \"problem\": \"...\"}],\n  \"missed_issues\": [{\"issue\": \"...\", \"importance\": \"high|medium|low\"}],\n  \"overstated\": [{\"claim\": \"...\", \"problem\": \"...\"}],\n  \"scores\": {\"accuracy\": 1-5, \"coverage\": 1-5, \"calibration\": 1-5, \"clarity\": 1-5},\n  \"closer_look\": \"yes|no\",\n  \"closer_look_reason\": \"...\"\n}\n\nDefinitions:\n- factual_errors: statements the record contradicts or doesn't support: wrong numbers, years or direction (e.g. calling the company a defendant when it is the plaintiff), invented facts. Rounding to the stated precision is fine.\n- missed_issues: things in the record a vetting analyst needs for the closer-look decision that the summary leaves out. Only list what would change or materially inform the decision.\n- overstated: risks presented as more serious than the record supports, or non-issues presented as red flags.\n- accuracy: 5 no errors; 4 one minor slip; 3 one material error; 2 several errors; 1 misleading.\n- coverage: 5 nothing material missing; 3 one important issue missing; 1 the main issue is missing.\n- calibration: 5 emphasis matches severity; 3 some noise or underplaying; 1 alarm where none is due, or calm where alarm is due.\n- clarity: 5 an analyst gets the picture in 30 seconds; 1 hard to scan or vague.\n- closer_look: your own call from the full record: does this company deserve a closer look before the team works with it?\n\nSummary:\n<<<\n**Red flags:** No financial statements on record (SYN-001203, as of 31 Dec 2025).\n\n- **Business:** Cold chain transport and storage of frozen goods in Selangor; active private limited company incorporated on 8 Jun 2007 with a share capital of RM 5.0m.\n- **Finances:** No financial statements on record to judge size, trend, profitability, or balance sheet for any financial year.\n- **People:** Controlled by Gemilang Holdings Sdn. Bhd. (70%), Director 2 (19.45%), and Director 1 (10.55%). Director 1 has been Managing Director since Dec 2010; Director 2 has been a director since Jun 2018.\n- **Litigation:** 1 case brought by the company (breach of contract, settled, RM 22k claimed); 0 cases against the company.\n- **Gaps:** The record does not show financial statements or the people behind Gemilang Holdings Sdn. Bhd.\n>>>\n\nRecord:\n```json\n{\n \"registrationNumber\": \"SYN-001203\",\n \"profile\": {\n  \"companyName\": \"Pacific Seri Freight Sdn. Bhd.\",\n  \"status\": \"Active\",\n  \"companyType\": \"Private limited company\",\n  \"incorporationDate\": \"2007-06-08\",\n  \"industry\": \"Logistics\",\n  \"state\": \"Selangor\",\n  \"natureOfBusiness\": \"Cold chain transport and storage of frozen goods\",\n  \"shareCapital\": 5000000,\n  \"formerNames\": []\n },\n \"relationships\": {\n  \"directors\": [\n   {\n    \"name\": \"Director 1\",\n    \"designation\": \"Managing Director\",\n    \"appointedOn\": \"2010-12-12\"\n   },\n   {\n    \"name\": \"Director 2\",\n    \"designation\": \"Director\",\n    \"appointedOn\": \"2018-06-21\"\n   }\n  ],\n  \"shareholders\": [\n   {\n    \"type\": \"company\",\n    \"name\": \"Gemilang Holdings Sdn. Bhd.\",\n    \"registrationNumber\": \"SYN-008766\",\n    \"incorporatedIn\": \"Malaysia\",\n    \"percentage\": 70.0\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 2\",\n    \"percentage\": 19.45\n   },\n   {\n    \"type\": \"individual\",\n    \"name\": \"Director 1\",\n    \"percentage\": 10.55\n   }\n  ]\n },\n \"financials\": {\n  \"years\": []\n },\n \"litigation\": {\n  \"cases\": [\n   {\n    \"caseNumber\": \"CASE-2023-0273\",\n    \"role\": \"plaintiff\",\n    \"caseType\": \"Breach of contract\",\n    \"court\": \"Magistrates' Court (Selangor)\",\n    \"filedOn\": \"2023-09-24\",\n    \"status\": \"Settled\",\n    \"claimAmount\": 22500.0\n   }\n  ]\n }\n}\n```"
+   }
+  ],
+  "temperature": 0.0,
+  "response_format": {
+   "type": "json_object"
+  }
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "{\n  \"factual_errors\": [],\n  \"missed_issues\": [\n    {\n      \"issue\": \"The parent company (Gemilang Holdings Sdn. Bhd.) is an opaque corporate entity holding 70% control with no background or financial details provided in the record.\",\n      \"importance\": \"high\"\n    }\n  ],\n  \"overstated\": [],\n  \"scores\": {\n    \"accuracy\": 5,\n    \"coverage\": 4,\n    \"calibration\": 5,\n    \"clarity\": 5\n  },\n  \"closer_look\": \"no\",\n  \"closer_look_reason\": \"The company has no financial statements on record, making it impossible to assess solvency or financial health for a supplier partnership.\"\n}",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vRdahYxtt4eWPgoD5upDaC3dsj/hb/LIY7Y8GUQ6ehRR3gf5lj5YnMW8FsPQqyPn4EgtaIvgHz5ZLqS30qgJNBaNN7UuXDmoDMHTTe9SMIOxfr82yAkuuVf5HF1O7AhRRCBV2lJZlivE1khqPnH/BUiC1PlPZbzbc7gVQOh3juqVVjfEz1SEhVXCTuV/zECY1zuCuwTGav8PJQ0gs="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796188330,
+  "id": "qagPa5WgLYvCytMP6bK-mAQ",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 167,
+   "prompt_tokens": 1232,
+   "total_tokens": 1399
+  }
+ },
+ "text": "{\n  \"factual_errors\": [],\n  \"missed_issues\": [\n    {\n      \"issue\": \"The parent company (Gemilang Holdings Sdn. Bhd.) is an opaque corporate entity holding 70% control with no background or financial details provided in the record.\",\n      \"importance\": \"high\"\n    }\n  ],\n  \"overstated\": [],\n  \"scores\": {\n    \"accuracy\": 5,\n    \"coverage\": 4,\n    \"calibration\": 5,\n    \"clarity\": 5\n  },\n  \"closer_look\": \"no\",\n  \"closer_look_reason\": \"The company has no financial statements on record, making it impossible to assess solvency or financial health for a supplier partnership.\"\n}",
+ "latency_s": 0.97,
+ "saved_at": "2026-12-02T05:12:10+0000"
+}

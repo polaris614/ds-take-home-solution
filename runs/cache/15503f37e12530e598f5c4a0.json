@@ -1,0 +1,47 @@
+{
+ "key": "15503f37e12530e598f5c4a0",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Cahaya Seri Catering Sdn. Bhd. (SYN-000286)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Food & Beverage. Registered in: Sabah. Nature of business (as filed; any place named here may differ from the registered state): Wholesale distribution of frozen food to restaurants.\n- Status: Active. Private limited company, incorporated 20 Nov 2017 (8 years before the record date).\n- Share capital RM 500k.\n\n## Directors and shareholders\n- 3 directors: Director 1 (Managing Director, since Mar 2019); Director 2 (Executive Director, since Aug 2019); Director 3 (Independent Director, since Dec 2024).\n- Shareholders: Director 1 98.86% (director); Director 2 1.14% (director).\n- Largest shareholder: Director 1 (98.86%).\n- Directors holding no shares: Director 3.\n\n## Financials\n- 2 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 8, Unqualified; FY2024 Audit Firm 8, Unqualified.\n- Revenue: FY2022 RM 4.2m, FY2024 RM 4.4m.\n- Gross profit: FY2022 RM 2.1m, FY2024 RM 2.2m.\n- Operating profit: FY2022 RM 340k, FY2024 RM 353k.\n- Profit after tax: FY2022 RM 173k, FY2024 RM 179k.\n- Operating cash flow: FY2022 RM 434k, FY2024 RM 220k.\n- Cash: FY2022 RM 352k, FY2024 RM 305k.\n- Borrowings: FY2022 RM 2.0m, FY2024 RM 2.1m.\n- Total liabilities: FY2022 RM 2.8m, FY2024 RM 2.8m.\n- Total equity: FY2022 RM 1.7m, FY2024 RM 1.9m.\n- Revenue change FY2022 to FY2024: +5%; latest year on year: +5%.\n- FY2024 ratios: gross margin 50.3%, net margin 4.0%, quick ratio 1.40x, liabilities/equity 1.45x, interest cover 3.01x, debt service cover 1.35x, days sales outstanding 80.\n\n## Litigation\n- 6 court cases: 6 against the company (defendant), 0 brought by it.\n- Against the company: Tenancy dispute, Magistrates' Court (Sabah), filed 21 Feb 2022, Dismissed, claim RM 28k.\n- Against the company: Tenancy dispute, Sessions Court (Sabah), filed 26 Aug 2022, Pending, claim RM 111k.\n- Against the company: Winding-up petition, High Court (Sabah), filed 15 Sep 2022, Pending, claim RM 356k.\n- Against the company: Employment claim, Sessions Court (Sabah), filed 31 Mar 2023, Settled, claim RM 231k.\n- Against the company: Construction dispute, Magistrates' Court (Sabah), filed 3 Jun 2024, Settled, claim RM 69k.\n- Against the company: Debt recovery, Magistrates' Court (Sabah), filed 6 Oct 2024, Judgment entered, claim RM 98k.\n\n## Red flags (computed by rules, most severe first)\n- [HIGH] 1 pending winding-up petition against the company (filed Sep 2022; claims RM 356k).\n- [MEDIUM] Sued 6 times since 2022 (0 filed in 2025), mostly tenancy dispute; 1 other case still pending, claims RM 111k, 6% of FY2024 equity; judgment entered in 1 case (claims RM 98k; the record doesn't say which side won).\n\n## Context (not red flags)\n- Only 2 year(s) of accounts on record."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** 1 pending winding-up petition (filed Sep 2022; claims RM 356k); sued 6 times since 2022, with 1 other case pending (claims RM 111k) and 1 judgment entered (claims RM 98k)\n\n- **Business:** Wholesale distribution of frozen food to restaurants, registered in Sabah. Active private limited company incorporated 20 Nov 2017 with RM 500k share capital.\n- **Finances:** FY2024 revenue RM 4.4m (+5% vs FY2022), profit after tax RM 179k, operating cash flow RM 220k, cash RM 305k, total liabilities RM 2.8m, and total equity RM 1.9m.\n- **People:** Controlled by Director 1 (98.86%) and Director 2 (1.14%). Director 3 joined in Dec 2024 and holds no shares.\n- **Litigation:** 6 cases against the company as defendant, 0 brought by it.\n- **Gaps:** Record includes only 2 years of accounts (FY2022 to FY2024).",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vYT+F6nOTjbKAb4XZWXDMS72jMfhgqytlP7TAgrMgZRvTAZuE0mmSDKgCt9lDrnwUh5h592+c8dWe6FjiBnKno6bWmSCgRVHWstnGutXV/Krhgvkh13HPUiCiHnoHzWizUjFM8LBZJwaXkq6c8b5eMAIluSCPXdyBCq5pka/Dv+SxvJhQ4OA3KQ9nuZRCJ1bia6uAHr48rHCPHO00="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189231,
+  "id": "LqwPa6fHNpSLiLMPocj52Aw",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 274,
+   "prompt_tokens": 1532,
+   "total_tokens": 1806
+  }
+ },
+ "text": "**Red flags:** 1 pending winding-up petition (filed Sep 2022; claims RM 356k); sued 6 times since 2022, with 1 other case pending (claims RM 111k) and 1 judgment entered (claims RM 98k)\n\n- **Business:** Wholesale distribution of frozen food to restaurants, registered in Sabah. Active private limited company incorporated 20 Nov 2017 with RM 500k share capital.\n- **Finances:** FY2024 revenue RM 4.4m (+5% vs FY2022), profit after tax RM 179k, operating cash flow RM 220k, cash RM 305k, total liabilities RM 2.8m, and total equity RM 1.9m.\n- **People:** Controlled by Director 1 (98.86%) and Director 2 (1.14%). Director 3 joined in Dec 2024 and holds no shares.\n- **Litigation:** 6 cases against the company as defendant, 0 brought by it.\n- **Gaps:** Record includes only 2 years of accounts (FY2022 to FY2024).",
+ "latency_s": 1.21,
+ "saved_at": "2026-12-02T05:27:11+0000"
+}

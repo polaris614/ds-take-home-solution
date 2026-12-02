@@ -1,0 +1,47 @@
+{
+ "key": "a947dd6c9a0c27659e82c32e",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Gemilang Harmoni Enterprise Sdn. Bhd. (SYN-000333)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Retail, Sarawak. Business: Retail of textiles and baju kurung.\n- Status: Active. Private limited company, incorporated 21 Oct 1997 (28 years before the record date).\n- Share capital RM 5.0m.\n- Formerly Unity Industries Sdn. Bhd., renamed 3 Sep 2025.\n\n## Directors and shareholders\n- 3 directors: Director 1 (Managing Director, since Apr 2014); Director 2 (Director, since Jan 2023); Director 3 (Director, since Aug 2010).\n- Shareholders: Director 2 45.57% (director); Director 3 29.41% (director); Director 1 25.02% (director).\n- Directors together hold 100.0%.\n\n## Financials\n- No financial statements on record.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] No financial statements on record: size, profitability and solvency can't be judged.\n\n## Context (not red flags)\n- Renamed from Unity Industries Sdn. Bhd. on 3 Sep 2025."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** No financial statements on record: size, profitability and solvency can't be judged (as of 31 Dec 2025).\n\n- **Business:** Retailer of textiles and baju kurung in Sarawak, active private limited company incorporated on 21 Oct 1997 with RM 5.0m share capital, formerly named Unity Industries Sdn. Bhd. until renamed on 3 Sep 2025.\n- **Finances:** No financial statements on record.\n- **People:** Controlled by three directors who hold 100.0% of shares: Shareholder 2 holds 45.57%, Shareholder 3 holds 29.41%, and Shareholder 1 holds 25.02% (Managing Director since Apr 2014, with Director 2 appointed Jan 2023 and Director 3 in Aug 2010).\n- **Litigation:** None on record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3si5dxxNpe4U6ZQ8aEBPwsUnHnVy+82nVYb9t2ew85pOHa0pvdUXjqfBb1zmgx379xJeU5SycVGj6+/XRfE6s7IH6X0+oGpICWyHskhVm8pPAoRRCV8IEXpxmzqNGHkqHmEOcm8Rk6NWzEhdGQSUG45knidUSoDiY95UQn9TvmXkiBN863/pM6HLFcClwUy7KyZ1MVdJPqnUAUaLug="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187639,
+  "id": "9qUPa7HvH7OoxdIPusmQsQw",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 208,
+   "prompt_tokens": 767,
+   "total_tokens": 975
+  }
+ },
+ "text": "**Red flags:** No financial statements on record: size, profitability and solvency can't be judged (as of 31 Dec 2025).\n\n- **Business:** Retailer of textiles and baju kurung in Sarawak, active private limited company incorporated on 21 Oct 1997 with RM 5.0m share capital, formerly named Unity Industries Sdn. Bhd. until renamed on 3 Sep 2025.\n- **Finances:** No financial statements on record.\n- **People:** Controlled by three directors who hold 100.0% of shares: Shareholder 2 holds 45.57%, Shareholder 3 holds 29.41%, and Shareholder 1 holds 25.02% (Managing Director since Apr 2014, with Director 2 appointed Jan 2023 and Director 3 in Aug 2010).\n- **Litigation:** None on record.",
+ "latency_s": 1.16,
+ "saved_at": "2026-12-02T05:00:39+0000"
+}

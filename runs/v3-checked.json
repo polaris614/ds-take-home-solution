@@ -1,0 +1,923 @@
+{
+ "responses": {
+  "SYN-000029": {
+   "cache_keys": [
+    "eedb45966db93937b4946cfd"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 230,
+     "prompt_tokens": 1425,
+     "total_tokens": 1655
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000067": {
+   "cache_keys": [
+    "7ff14cfa567cca09a68bb418",
+    "5f5fbe681122734a6ba0bbab"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 265,
+     "prompt_tokens": 1499,
+     "total_tokens": 1764
+    },
+    {
+     "completion_tokens": 250,
+     "prompt_tokens": 1821,
+     "total_tokens": 2071
+    }
+   ],
+   "repair_problems": [
+    "It is 123 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-000148": {
+   "cache_keys": [
+    "51e7d155b5ae0672dbdfe299"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 261,
+     "prompt_tokens": 1477,
+     "total_tokens": 1738
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000165": {
+   "cache_keys": [
+    "b01e521550c9d22a24a708da",
+    "8ab660cdeb868db91205c521"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 273,
+     "prompt_tokens": 1434,
+     "total_tokens": 1707
+    },
+    {
+     "completion_tokens": 243,
+     "prompt_tokens": 1764,
+     "total_tokens": 2007
+    }
+   ],
+   "repair_problems": [
+    "It is 149 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-000217": {
+   "cache_keys": [
+    "4d41eacf73a9790c8f30a989"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 238,
+     "prompt_tokens": 1355,
+     "total_tokens": 1593
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000267": {
+   "cache_keys": [
+    "f9240712d138fb1c0e123b58"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 207,
+     "prompt_tokens": 1426,
+     "total_tokens": 1633
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000282": {
+   "cache_keys": [
+    "b7ffaeffb3872104369cbc25",
+    "2d18c5b11f03442c672eafca"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 247,
+     "prompt_tokens": 1311,
+     "total_tokens": 1558
+    },
+    {
+     "completion_tokens": 205,
+     "prompt_tokens": 1615,
+     "total_tokens": 1820
+    }
+   ],
+   "repair_problems": [
+    "It is 141 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-000286": {
+   "cache_keys": [
+    "15503f37e12530e598f5c4a0",
+    "a8f8ccdeec27edc23d801738"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 274,
+     "prompt_tokens": 1532,
+     "total_tokens": 1806
+    },
+    {
+     "completion_tokens": 247,
+     "prompt_tokens": 1863,
+     "total_tokens": 2110
+    }
+   ],
+   "repair_problems": [
+    "It is 134 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-000302": {
+   "cache_keys": [
+    "eb654c12114079acb69221fd"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 200,
+     "prompt_tokens": 770,
+     "total_tokens": 970
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000333": {
+   "cache_keys": [
+    "efbe2065e9c05fd7df5cbd26",
+    "b15d45532d21102938399656"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 250,
+     "prompt_tokens": 810,
+     "total_tokens": 1060
+    },
+    {
+     "completion_tokens": 222,
+     "prompt_tokens": 1117,
+     "total_tokens": 1339
+    }
+   ],
+   "repair_problems": [
+    "It is 149 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-000381": {
+   "cache_keys": [
+    "dc479df602e81a81390f2892"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 218,
+     "prompt_tokens": 1341,
+     "total_tokens": 1559
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000397": {
+   "cache_keys": [
+    "e08b9ff78914101c1098bb8e",
+    "dc9f6b54c3f419a612eac213"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 283,
+     "prompt_tokens": 1526,
+     "total_tokens": 1809
+    },
+    {
+     "completion_tokens": 247,
+     "prompt_tokens": 1866,
+     "total_tokens": 2113
+    }
+   ],
+   "repair_problems": [
+    "It is 132 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-000451": {
+   "cache_keys": [
+    "fc11bdc6ca6a14a98289bcc9",
+    "77fa958e6cf83c0c3c3c8ce2"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 311,
+     "prompt_tokens": 1612,
+     "total_tokens": 1923
+    },
+    {
+     "completion_tokens": 272,
+     "prompt_tokens": 1980,
+     "total_tokens": 2252
+    }
+   ],
+   "repair_problems": [
+    "It is 153 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-000476": {
+   "cache_keys": [
+    "bb1f26ee720dc7291ce391dd"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 223,
+     "prompt_tokens": 1408,
+     "total_tokens": 1631
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000510": {
+   "cache_keys": [
+    "3cf4b1210e8ffbffc4290299"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 243,
+     "prompt_tokens": 1423,
+     "total_tokens": 1666
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000511": {
+   "cache_keys": [
+    "a5fe9d4bebfeb8707553d3da",
+    "6f6f502325128402f4c6edb8"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 261,
+     "prompt_tokens": 1400,
+     "total_tokens": 1661
+    },
+    {
+     "completion_tokens": 213,
+     "prompt_tokens": 1746,
+     "total_tokens": 1959
+    }
+   ],
+   "repair_problems": [
+    "It is 128 words; the limit is 120. Cut the least decision-relevant detail.",
+    "The red-flags line leaves out: FY2024: operating profit covers interest only 1.35x."
+   ]
+  },
+  "SYN-000545": {
+   "cache_keys": [
+    "d4a0f84c43c5b1093d9c3525",
+    "a9231022831d52073be7c135"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 307,
+     "prompt_tokens": 1931,
+     "total_tokens": 2238
+    },
+    {
+     "completion_tokens": 295,
+     "prompt_tokens": 2295,
+     "total_tokens": 2590
+    }
+   ],
+   "repair_problems": [
+    "It is 150 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-000546": {
+   "cache_keys": [
+    "74b3f897b14718252f11e781",
+    "6e39c920943b1c852e697cec"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 227,
+     "prompt_tokens": 1373,
+     "total_tokens": 1600
+    },
+    {
+     "completion_tokens": 203,
+     "prompt_tokens": 1657,
+     "total_tokens": 1860
+    }
+   ],
+   "repair_problems": [
+    "It is 129 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-000640": {
+   "cache_keys": [
+    "d89869b14244a175fb0591e1",
+    "01bb227972dc5cf327eb2c26"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 297,
+     "prompt_tokens": 1412,
+     "total_tokens": 1709
+    },
+    {
+     "completion_tokens": 242,
+     "prompt_tokens": 1766,
+     "total_tokens": 2008
+    }
+   ],
+   "repair_problems": [
+    "It is 152 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-000657": {
+   "cache_keys": [
+    "e70113881f25dc311d3405b3"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 217,
+     "prompt_tokens": 1407,
+     "total_tokens": 1624
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000674": {
+   "cache_keys": [
+    "fa4a516825f875748c4678c7",
+    "902bf3f05774a8875aa77c4e"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 245,
+     "prompt_tokens": 1403,
+     "total_tokens": 1648
+    },
+    {
+     "completion_tokens": 230,
+     "prompt_tokens": 1705,
+     "total_tokens": 1935
+    }
+   ],
+   "repair_problems": [
+    "It is 132 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-000677": {
+   "cache_keys": [
+    "2fe35bbc855b079c5ba1de34",
+    "7141c99069880b8b542118c5"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 265,
+     "prompt_tokens": 1461,
+     "total_tokens": 1726
+    },
+    {
+     "completion_tokens": 252,
+     "prompt_tokens": 1783,
+     "total_tokens": 2035
+    }
+   ],
+   "repair_problems": [
+    "It is 129 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-000783": {
+   "cache_keys": [
+    "e14c0b62fcbe6783a390eb73"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 210,
+     "prompt_tokens": 1394,
+     "total_tokens": 1604
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000785": {
+   "cache_keys": [
+    "80367685d1b41335a05aa759",
+    "4ab01138700d32ca920176c3"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 269,
+     "prompt_tokens": 1488,
+     "total_tokens": 1757
+    },
+    {
+     "completion_tokens": 237,
+     "prompt_tokens": 1814,
+     "total_tokens": 2051
+    }
+   ],
+   "repair_problems": [
+    "It is 129 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-000802": {
+   "cache_keys": [
+    "fad89bb0dba7b64b379ee549"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 233,
+     "prompt_tokens": 1203,
+     "total_tokens": 1436
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000923": {
+   "cache_keys": [
+    "e21061b76f9570e28f60c53a"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 201,
+     "prompt_tokens": 1431,
+     "total_tokens": 1632
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001070": {
+   "cache_keys": [
+    "b6ab12e00acdc261c8924c80",
+    "843954a4a41ca8e92ce9ef54"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 294,
+     "prompt_tokens": 1446,
+     "total_tokens": 1740
+    },
+    {
+     "completion_tokens": 245,
+     "prompt_tokens": 1797,
+     "total_tokens": 2042
+    }
+   ],
+   "repair_problems": [
+    "It is 149 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-001085": {
+   "cache_keys": [
+    "522accd6616caca64c8af57e"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 193,
+     "prompt_tokens": 1402,
+     "total_tokens": 1595
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001102": {
+   "cache_keys": [
+    "8851bc51140217a34ca17624"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 206,
+     "prompt_tokens": 1316,
+     "total_tokens": 1522
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001158": {
+   "cache_keys": [
+    "6d936aa0707c1a223e5bd50e"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 266,
+     "prompt_tokens": 1175,
+     "total_tokens": 1441
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001199": {
+   "cache_keys": [
+    "76a2250c6363961c554c18bd"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 228,
+     "prompt_tokens": 1460,
+     "total_tokens": 1688
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001203": {
+   "cache_keys": [
+    "a984d6e7dac3f0c63e3f8cf7",
+    "fa1979b9aa5bf7ff377e21b5"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 203,
+     "prompt_tokens": 868,
+     "total_tokens": 1071
+    },
+    {
+     "completion_tokens": 192,
+     "prompt_tokens": 1134,
+     "total_tokens": 1326
+    }
+   ],
+   "repair_problems": [
+    "These figures don't appear in the fact sheet: 'FY2024'. Remove them or use the fact sheet's figures exactly."
+   ]
+  },
+  "SYN-001212": {
+   "cache_keys": [
+    "fc3084774ef142139d8a9a64",
+    "e25f8cfa34b214c0a6ee57c8"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 328,
+     "prompt_tokens": 1839,
+     "total_tokens": 2167
+    },
+    {
+     "completion_tokens": 268,
+     "prompt_tokens": 2224,
+     "total_tokens": 2492
+    }
+   ],
+   "repair_problems": [
+    "It is 154 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-001253": {
+   "cache_keys": [
+    "4ccf59d2d525800084a4af2e"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 227,
+     "prompt_tokens": 1254,
+     "total_tokens": 1481
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001294": {
+   "cache_keys": [
+    "25a8704a11c2e65070e40879",
+    "3484af61a05f3b1ca77eece7"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 250,
+     "prompt_tokens": 1195,
+     "total_tokens": 1445
+    },
+    {
+     "completion_tokens": 229,
+     "prompt_tokens": 1502,
+     "total_tokens": 1731
+    }
+   ],
+   "repair_problems": [
+    "It is 136 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-001298": {
+   "cache_keys": [
+    "856264e5715a85f5e277a0b2",
+    "5160cc1b016042ed278c528c"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 291,
+     "prompt_tokens": 1186,
+     "total_tokens": 1477
+    },
+    {
+     "completion_tokens": 266,
+     "prompt_tokens": 1534,
+     "total_tokens": 1800
+    }
+   ],
+   "repair_problems": [
+    "It is 142 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-001355": {
+   "cache_keys": [
+    "cb90b156619b528971cba143"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 217,
+     "prompt_tokens": 1316,
+     "total_tokens": 1533
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001389": {
+   "cache_keys": [
+    "f9589b9fd7ccc6261ff3195e",
+    "953b7e7d5794b23840258fc0"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 284,
+     "prompt_tokens": 1867,
+     "total_tokens": 2151
+    },
+    {
+     "completion_tokens": 267,
+     "prompt_tokens": 2208,
+     "total_tokens": 2475
+    }
+   ],
+   "repair_problems": [
+    "It is 142 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-001455": {
+   "cache_keys": [
+    "abce397296441db0758f0541",
+    "df003d8ee1457a5f920e0879"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 233,
+     "prompt_tokens": 1369,
+     "total_tokens": 1602
+    },
+    {
+     "completion_tokens": 183,
+     "prompt_tokens": 1659,
+     "total_tokens": 1842
+    }
+   ],
+   "repair_problems": [
+    "It is 124 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-001457": {
+   "cache_keys": [
+    "d9d93cdf60265824e9ab58bd"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 225,
+     "prompt_tokens": 1448,
+     "total_tokens": 1673
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001472": {
+   "cache_keys": [
+    "c8df06b4804fa26bfe4aa863"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 244,
+     "prompt_tokens": 1385,
+     "total_tokens": 1629
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001529": {
+   "cache_keys": [
+    "e2638c2fe12d450ffdee7a4f"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 227,
+     "prompt_tokens": 1425,
+     "total_tokens": 1652
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001560": {
+   "cache_keys": [
+    "77f64be945766cd4a48650ad",
+    "f3bc03b3fec8515ce2d42182"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 270,
+     "prompt_tokens": 1206,
+     "total_tokens": 1476
+    },
+    {
+     "completion_tokens": 242,
+     "prompt_tokens": 1533,
+     "total_tokens": 1775
+    }
+   ],
+   "repair_problems": [
+    "It is 123 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-001569": {
+   "cache_keys": [
+    "f9bd27b5d7cc55445c9053a7",
+    "dd67da39705fd20795a14a24"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 233,
+     "prompt_tokens": 1437,
+     "total_tokens": 1670
+    },
+    {
+     "completion_tokens": 225,
+     "prompt_tokens": 1727,
+     "total_tokens": 1952
+    }
+   ],
+   "repair_problems": [
+    "It is 122 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-001618": {
+   "cache_keys": [
+    "c89b8f40ccf6d4b137028916",
+    "efe2694445f106d779584158"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 249,
+     "prompt_tokens": 1423,
+     "total_tokens": 1672
+    },
+    {
+     "completion_tokens": 218,
+     "prompt_tokens": 1729,
+     "total_tokens": 1947
+    }
+   ],
+   "repair_problems": [
+    "It is 125 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-001645": {
+   "cache_keys": [
+    "6280f6a447138d73a164960d"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 192,
+     "prompt_tokens": 1309,
+     "total_tokens": 1501
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001829": {
+   "cache_keys": [
+    "8516514c89fae1a948c8f057",
+    "eff1a4ac1e5a73d1c7fae27a"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 303,
+     "prompt_tokens": 1441,
+     "total_tokens": 1744
+    },
+    {
+     "completion_tokens": 233,
+     "prompt_tokens": 1801,
+     "total_tokens": 2034
+    }
+   ],
+   "repair_problems": [
+    "It is 151 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-001894": {
+   "cache_keys": [
+    "59f8ca88c92ffbdbb9cb4333"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 228,
+     "prompt_tokens": 1406,
+     "total_tokens": 1634
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001969": {
+   "cache_keys": [
+    "3711915de705a3abbd063ed5",
+    "005dccf85a70c5472fd5dd70"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 257,
+     "prompt_tokens": 1366,
+     "total_tokens": 1623
+    },
+    {
+     "completion_tokens": 211,
+     "prompt_tokens": 1680,
+     "total_tokens": 1891
+    }
+   ],
+   "repair_problems": [
+    "It is 136 words; the limit is 120. Cut the least decision-relevant detail."
+   ]
+  },
+  "SYN-001970": {
+   "cache_keys": [
+    "e1466c772426b0c0c0deb5c4"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 229,
+     "prompt_tokens": 1275,
+     "total_tokens": 1504
+    }
+   ],
+   "repair_problems": []
+  }
+ },
+ "version": "v3-checked",
+ "model": "gemini-3.5-flash-lite",
+ "sample": 0,
+ "last_run": {
+  "prompt_tokens": 114386,
+  "completion_tokens": 18469,
+  "total_tokens": 132855,
+  "calls": 76,
+  "cached": 0
+ }
+}

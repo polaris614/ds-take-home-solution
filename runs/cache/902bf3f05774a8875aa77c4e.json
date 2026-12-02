@@ -1,0 +1,55 @@
+{
+ "key": "902bf3f05774a8875aa77c4e",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Indah Bestari Hotel Sdn. Bhd. (SYN-000674)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Hospitality. Registered in: Selangor. Nature of business (as filed; any place named here may differ from the registered state): Boutique hotel in the Klang Valley.\n- Status: Active. Private limited company, incorporated 8 Jul 2018 (7 years before the record date).\n- Share capital RM 250k.\n\n## Directors and shareholders\n- 3 directors: Director 1 (Managing Director, since Feb 2020); Director 2 (Executive Director, since Aug 2023); Director 3 (Director, since Nov 2021).\n- Shareholders: Director 1 66.06% (director); Director 3 19.39% (director); Director 2 14.55% (director).\n- Largest shareholder: Director 1 (66.06%).\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Mar 2024 (21 months before the record date).\n- Audit: FY2022 Audit Firm 1, Unqualified; FY2023 Audit Firm 1, Unqualified; FY2024 Audit Firm 1, Unqualified.\n- Revenue: FY2022 RM 35.8m, FY2023 RM 37.0m, FY2024 RM 38.8m.\n- Gross profit: FY2022 RM 23.3m, FY2023 RM 22.4m, FY2024 RM 22.0m.\n- Operating profit: FY2022 RM 3.6m, FY2023 RM 3.4m, FY2024 RM 3.5m.\n- Profit after tax: FY2022 RM 2.6m, FY2023 RM 2.4m, FY2024 RM 2.5m.\n- Operating cash flow: FY2022 RM 3.7m, FY2023 RM 4.5m, FY2024 RM 4.4m.\n- Cash: FY2022 RM 3.1m, FY2023 RM 5.0m, FY2024 RM 2.5m.\n- Borrowings: FY2022 RM 4.1m, FY2023 RM 4.3m, FY2024 RM 4.5m.\n- Total liabilities: FY2022 RM 9.5m, FY2023 RM 9.1m, FY2024 RM 9.3m.\n- Total equity: FY2022 RM 29.5m, FY2023 RM 31.2m, FY2024 RM 33.0m.\n- Revenue change FY2022 to FY2024: +8%; latest year on year: +5%.\n- FY2024 ratios: gross margin 56.6%, net margin 6.4%, quick ratio 2.65x, liabilities/equity 0.28x, interest cover 14.24x, debt service cover 7.44x, days sales outstanding 64.\n\n## Litigation\n- 2 court cases: 0 against the company (defendant), 2 brought by it.\n- Brought by the company: 2 (Debt recovery); 1 withdrawn, 1 settled; total claimed RM 2.1m.\n\n## Red flags (computed by rules, most severe first)\n- None.\n\n## Context (not red flags)\n- Latest accounts are for the year ended 31 Mar 2024; accounts for the following year would normally have been filed by the record date.\n- All 2 court cases were brought by the company (mostly debt recovery); none are against it."
+   },
+   {
+    "role": "assistant",
+    "content": "**Red flags:** None found in the record.\n\n- **Business:** Active boutique hotel operator in the Klang Valley, registered in Selangor as a private limited company. Incorporated 8 Jul 2018 (7 years old).\n- **Finances:** FY2024 revenue RM 38.8m (+5% year on year), profit after tax RM 2.5m, operating cash flow RM 4.4m, and total equity RM 33.0m, supported by RM 2.5m in cash and RM 4.5m in borrowings.\n- **People:** Controlled by Director 1 (66.06%), Director 3 (19.39%), and Director 2 (14.55%), all of whom are directors and shareholders.\n- **Litigation:** 2 cases brought by the company (debt recovery, totalling RM 2.1m claimed; 1 withdrawn, 1 settled), with 0 cases against it.\n- **Gaps:** Latest accounts ended 31 Mar 2024 (21 months before record date); accounts for the following year are missing."
+   },
+   {
+    "role": "user",
+    "content": "Your summary has these problems:\n- It is 132 words; the limit is 120. Cut the least decision-relevant detail.\n\nRewrite it to fix them, keeping the same format and everything else that was right. Output only the summary."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** None found in the record.\n\n- **Business:** Active boutique hotel operator in the Klang Valley, registered in Selangor. Incorporated 8 Jul 2018 (7 years old).\n- **Finances:** FY2024 revenue RM 38.8m (+5%), profit after tax RM 2.5m, operating cash flow RM 4.4m, and total equity RM 33.0m, with RM 2.5m cash and RM 4.5m borrowings.\n- **People:** Controlled by Director 1 (66.06%), Director 3 (19.39%), and Director 2 (14.55%), all serving as directors and shareholders.\n- **Litigation:** 2 cases brought by the company (debt recovery, RM 2.1m claimed; 1 withdrawn, 1 settled), with 0 against it.\n- **Gaps:** Latest accounts ended 31 Mar 2024 (21 months before record date); following year's accounts are missing.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3saH0edotSvHyKrEeLnks9UVfBv3d1D5HmuqALgDupHx5Oqzxui8mR+TZqYk7j8GpyJncQeOtItlOAfULphtTx8GZKkCRxgx43freUFmKcs78vFoV36vrgZkVfTkZ8mRlz/Ruo03UnItaV949ox4u+qjIXhDO37R4J5b7pKyaM3agGZy3ieGJ1aB2mSf9UFi4kXcTivg5PJBCBOplI="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189366,
+  "id": "tawPa-jMNZir5NoP6Izi-Qg",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 230,
+   "prompt_tokens": 1705,
+   "total_tokens": 1935
+  }
+ },
+ "text": "**Red flags:** None found in the record.\n\n- **Business:** Active boutique hotel operator in the Klang Valley, registered in Selangor. Incorporated 8 Jul 2018 (7 years old).\n- **Finances:** FY2024 revenue RM 38.8m (+5%), profit after tax RM 2.5m, operating cash flow RM 4.4m, and total equity RM 33.0m, with RM 2.5m cash and RM 4.5m borrowings.\n- **People:** Controlled by Director 1 (66.06%), Director 3 (19.39%), and Director 2 (14.55%), all serving as directors and shareholders.\n- **Litigation:** 2 cases brought by the company (debt recovery, RM 2.1m claimed; 1 withdrawn, 1 settled), with 0 against it.\n- **Gaps:** Latest accounts ended 31 Mar 2024 (21 months before record date); following year's accounts are missing.",
+ "latency_s": 1.0,
+ "saved_at": "2026-12-02T05:29:26+0000"
+}

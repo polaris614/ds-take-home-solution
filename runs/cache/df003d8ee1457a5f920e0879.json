@@ -1,0 +1,55 @@
+{
+ "key": "df003d8ee1457a5f920e0879",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Sejahtera Kirana Engineering Sdn. Bhd. (SYN-001455)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Construction. Registered in: Terengganu. Nature of business (as filed; any place named here may differ from the registered state): Kerja-kerja kejuruteraan awam jalan dan saliran.\n- Status: Active. Private limited company, incorporated 30 Apr 2001 (25 years before the record date).\n- Share capital RM 500k.\n\n## Directors and shareholders\n- 2 directors: Director 1 (Managing Director, since Apr 2018); Director 2 (Independent Director, since Apr 2008).\n- Shareholders: Mega Holdings Sdn. Bhd. 60% (a company, SYN-008452, incorporated in Malaysia); Director 1 40% (director).\n- Largest shareholder: Mega Holdings Sdn. Bhd. (60%).\n- Directors holding no shares: Director 2.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 7, Unqualified; FY2023 Audit Firm 7, Unqualified; FY2024 Audit Firm 7, Unqualified.\n- Revenue: FY2022 RM 7.4m, FY2023 RM 7.7m, FY2024 RM 8.2m.\n- Gross profit: FY2022 RM 1.1m, FY2023 RM 1.3m, FY2024 RM 1.2m.\n- Operating profit: FY2022 RM 395k, FY2023 RM 450k, FY2024 RM 542k.\n- Profit after tax: FY2022 RM 123k, FY2023 RM 159k, FY2024 RM 217k.\n- Operating cash flow: FY2022 RM 91k, FY2023 RM 241k, FY2024 RM 528k.\n- Cash: FY2022 RM 448k, FY2023 RM 730k, FY2024 RM 638k.\n- Borrowings: FY2022 RM 4.2m, FY2023 RM 4.4m, FY2024 RM 4.7m.\n- Total liabilities: FY2022 RM 6.2m, FY2023 RM 6.5m, FY2024 RM 7.0m.\n- Total equity: FY2022 RM 4.0m, FY2023 RM 4.1m, FY2024 RM 4.3m.\n- Revenue change FY2022 to FY2024: +10%; latest year on year: +6%.\n- FY2024 ratios: gross margin 14.9%, net margin 2.6%, quick ratio 1.14x, liabilities/equity 1.64x, interest cover 2.12x, debt service cover 0.97x, days sales outstanding 113.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] FY2024: debt service cover is 0.97x (below 1x: cash earnings don't cover interest and repayments).\n\n## Context (not red flags)\n- 60% held by Mega Holdings Sdn. Bhd. (SYN-008452); the people behind it are not in this record."
+   },
+   {
+    "role": "assistant",
+    "content": "**Red flags:** FY2024 debt service cover is 0.97x (below 1x).\n\n- **Business:** Construction company doing civil engineering work for roads and drainage, registered in Terengganu, active private limited company incorporated on 30 Apr 2001.\n- **Finances:** FY2024 revenue reached RM 8.2m (+6% y-o-y), with operating profit of RM 542k, profit after tax of RM 217k, total equity of RM 4.3m, cash of RM 638k, and borrowings of RM 4.7m.\n- **People:** Controlled by Mega Holdings Sdn. Bhd. (60%) and Director 1 (40%). Director 1 has been Managing Director since Apr 2018, while Director 2 serves as Independent Director since Apr 2008 and holds no shares.\n- **Litigation:** None on record.\n- **Gaps:** The record does not identify the people behind Mega Holdings Sdn. Bhd."
+   },
+   {
+    "role": "user",
+    "content": "Your summary has these problems:\n- It is 124 words; the limit is 120. Cut the least decision-relevant detail.\n\nRewrite it to fix them, keeping the same format and everything else that was right. Output only the summary."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** FY2024 debt service cover is 0.97x (below 1x).\n\n- **Business:** Construction company in Terengganu doing road and drainage civil engineering, active since 30 Apr 2001.\n- **Finances:** FY2024 revenue reached RM 8.2m, profit after tax RM 217k, equity RM 4.3m, cash RM 638k, and borrowings RM 4.7m.\n- **People:** Controlled by Mega Holdings Sdn. Bhd. (60%) and Director 1 (40%, Managing Director since Apr 2018). Director 2 holds no shares.\n- **Litigation:** None on record.\n- **Gaps:** The record does not identify the people behind Mega Holdings Sdn. Bhd.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3sJlN+sKSFe9aRXNGXvkv/wdaOydBo8gqUa/BRCm5J3bSFTjP8Z3zGfEV532eo/IpVvdLN4zsppge8++OagVxPcQ9jvhGvIcFVD5SCVMf+Yze9Rz2EL7mfNesLq6yNkUC8lIi0EOPUnv7lPK4k+vu8/8Har5Dz1Tpuh4L2KpbA/B8OziTFMLA+zcubq4iZy6X0VGWug3hEBcFigoQY="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189496,
+  "id": "N60Pa8STNrmiytMP1PaPkAY",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 183,
+   "prompt_tokens": 1659,
+   "total_tokens": 1842
+  }
+ },
+ "text": "**Red flags:** FY2024 debt service cover is 0.97x (below 1x).\n\n- **Business:** Construction company in Terengganu doing road and drainage civil engineering, active since 30 Apr 2001.\n- **Finances:** FY2024 revenue reached RM 8.2m, profit after tax RM 217k, equity RM 4.3m, cash RM 638k, and borrowings RM 4.7m.\n- **People:** Controlled by Mega Holdings Sdn. Bhd. (60%) and Director 1 (40%, Managing Director since Apr 2018). Director 2 holds no shares.\n- **Litigation:** None on record.\n- **Gaps:** The record does not identify the people behind Mega Holdings Sdn. Bhd.",
+ "latency_s": 0.91,
+ "saved_at": "2026-12-02T05:31:36+0000"
+}

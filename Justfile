@@ -20,3 +20,19 @@ lint:
     uv run ruff check
     uv run ruff format --check
     uv run pyrefly check
+
+# Write one version of the summaries to summaries/<version>.jsonl (needs GEMINI_API_KEY; replays saved responses).
+generate version *args:
+    uv run python -m summariser.generate {{version}} {{args}}
+
+# Print the fact sheet the rules build for a company.
+facts +ids:
+    uv run python -m summariser.facts {{ids}}
+
+# Score versions: automatic checks, LLM judge, reader test, hand labels, then eval/REPORT.md.
+evaluate +versions="v1-baseline v2-facts-first":
+    uv run python -m summariser.checks {{versions}}
+    uv run python -m summariser.judge judge {{versions}}
+    uv run python -m summariser.judge reader {{versions}}
+    uv run python -m summariser.judge labels {{versions}}
+    uv run python -m summariser.report {{versions}}

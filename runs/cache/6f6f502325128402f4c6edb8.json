@@ -1,0 +1,55 @@
+{
+ "key": "6f6f502325128402f4c6edb8",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Sinar Everbright Trading Sdn. Bhd. (SYN-000511)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Retail. Registered in: Kuala Lumpur. Nature of business (as filed; any place named here may differ from the registered state): Online retail of baby products and toys.\n- Status: Active. Private limited company, incorporated 29 Dec 2007 (18 years before the record date).\n- Share capital RM 100k.\n\n## Directors and shareholders\n- 5 directors: Director 1 (Managing Director, since Jan 2015); Director 2 (Executive Director, since Feb 2020); Director 3 (Director, since May 2017); Director 4 (Director, since Feb 2011); Director 5 (Independent Director, since Apr 2023).\n- Shareholders: Director 3 72.7% (director); Director 2 16.81% (director); Director 1 10.35% (director); Director 4 0.14% (director).\n- Largest shareholder: Director 3 (72.7%).\n- Directors holding no shares: Director 5.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 31 Dec 2024 (12 months before the record date).\n- Audit: FY2022 Audit Firm 1, Unqualified; FY2023 Audit Firm 1, Unqualified; FY2024 Audit Firm 1, Unqualified.\n- Revenue: FY2022 RM 1.7m, FY2023 RM 1.4m, FY2024 RM 1.1m.\n- Gross profit: FY2022 RM 511k, FY2023 RM 452k, FY2024 RM 387k.\n- Operating profit: FY2022 RM 80k, FY2023 RM 46k, FY2024 RM 19k.\n- Profit after tax: FY2022 RM 45k, FY2023 RM 21k, FY2024 RM 4k.\n- Operating cash flow: FY2022 RM 92k, FY2023 RM 91k, FY2024 RM 16k.\n- Cash: FY2022 RM 96k, FY2023 RM 193k, FY2024 RM 167k.\n- Borrowings: FY2022 RM 381k, FY2023 RM 321k, FY2024 RM 255k.\n- Total liabilities: FY2022 RM 835k, FY2023 RM 548k, FY2024 RM 417k.\n- Total equity: FY2022 RM 1.3m, FY2023 RM 1.3m, FY2024 RM 1.3m.\n- Revenue change FY2022 to FY2024: -33%; latest year on year: -21%.\n- FY2024 ratios: gross margin 34.7%, net margin 0.3%, quick ratio 1.39x, liabilities/equity 0.33x, interest cover 1.35x, debt service cover 1.04x, days sales outstanding 31.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] FY2024: operating profit covers interest only 1.35x.\n- [MEDIUM] Revenue fell 33% from FY2022 to FY2024 (RM 1.7m to RM 1.1m).\n\n## Context (not red flags)\n- None."
+   },
+   {
+    "role": "assistant",
+    "content": "**Red flags:** FY2024 operating profit covers interest only 1.35x; revenue fell 33% from FY2022 to FY2024 (RM 1.7m to RM 1.1m).\n\n- **Business:** Online retail of baby products and toys in Kuala Lumpur, active private limited company incorporated 29 Dec 2007, with share capital of RM 100k.\n- **Finances:** FY2024 revenue RM 1.1m, gross profit RM 387k, operating profit RM 19k, profit after tax RM 4k, cash RM 167k, borrowings RM 255k, total liabilities RM 417k, and total equity RM 1.3m, showing declining revenue trend and low profitability.\n- **People:** Controlled by five directors holding shares: Director 3 (72.7%), Director 2 (16.81%), Director 1 (10.35%), and Director 4 (0.14%), with Director 5 holding no shares; no recent change in directors or owners noted.\n- **Litigation:** None on record."
+   },
+   {
+    "role": "user",
+    "content": "Your summary has these problems:\n- It is 128 words; the limit is 120. Cut the least decision-relevant detail.\n- The red-flags line leaves out: FY2024: operating profit covers interest only 1.35x.\n\nRewrite it to fix them, keeping the same format and everything else that was right. Output only the summary."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** FY2024 operating profit covers interest only 1.35x; revenue fell 33% from FY2022 to FY2024 (RM 1.7m to RM 1.1m).\n\n- **Business:** Online retail of baby products and toys in Kuala Lumpur, active private limited company incorporated 29 Dec 2007.\n- **Finances:** FY2024 revenue RM 1.1m, operating profit RM 19k, profit after tax RM 4k, cash RM 167k, borrowings RM 255k, and equity RM 1.3m, showing declining revenue.\n- **People:** Controlled by Director 3 (72.7%), Director 2 (16.81%), Director 1 (10.35%), and Director 4 (0.14%), with Director 5 holding no shares.\n- **Litigation:** None on record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3s76cQiKCr1K+S+2OCPik4QcmkpasjPBSHYLvYyBGgN31G0tUrDqYkD5iOZ/DbCT1Nm/I8Hjmflyucff49uAtdY6/mSalP48HOopm2bPlLzUMGlBlQ9DrLXt+iFlzfLGUhyvoa9IB8jBcsh7jl2wKBfJz0R2if0hRnjm7WY/B7lcnPMtUBWPHWgow8iBbpuXFIJ2mkeYZ0MiDUvXpw="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189321,
+  "id": "iKwPa7-0NpK_uMYPlYTKOQ",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 213,
+   "prompt_tokens": 1746,
+   "total_tokens": 1959
+  }
+ },
+ "text": "**Red flags:** FY2024 operating profit covers interest only 1.35x; revenue fell 33% from FY2022 to FY2024 (RM 1.7m to RM 1.1m).\n\n- **Business:** Online retail of baby products and toys in Kuala Lumpur, active private limited company incorporated 29 Dec 2007.\n- **Finances:** FY2024 revenue RM 1.1m, operating profit RM 19k, profit after tax RM 4k, cash RM 167k, borrowings RM 255k, and equity RM 1.3m, showing declining revenue.\n- **People:** Controlled by Director 3 (72.7%), Director 2 (16.81%), Director 1 (10.35%), and Director 4 (0.14%), with Director 5 holding no shares.\n- **Litigation:** None on record.",
+ "latency_s": 0.9,
+ "saved_at": "2026-12-02T05:28:41+0000"
+}

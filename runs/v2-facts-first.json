@@ -1,0 +1,714 @@
+{
+ "responses": {
+  "SYN-000785": {
+   "cache_keys": [
+    "9d1f22da1f0ac47f0cde8bde"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 262,
+     "prompt_tokens": 1403,
+     "total_tokens": 1665
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001472": {
+   "cache_keys": [
+    "f31e084f3ee35b4c8a008e49"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 223,
+     "prompt_tokens": 1342,
+     "total_tokens": 1565
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000029": {
+   "cache_keys": [
+    "af58db4477121184507e4d1b"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 250,
+     "prompt_tokens": 1371,
+     "total_tokens": 1621
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000067": {
+   "cache_keys": [
+    "c2d76dd7b4aeb45c3d76e7b7"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 290,
+     "prompt_tokens": 1445,
+     "total_tokens": 1735
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000148": {
+   "cache_keys": [
+    "cca945d5216ba3ac332787b0"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 257,
+     "prompt_tokens": 1423,
+     "total_tokens": 1680
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000165": {
+   "cache_keys": [
+    "c4a1d73d286bc002749fb3b7"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 225,
+     "prompt_tokens": 1372,
+     "total_tokens": 1597
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000217": {
+   "cache_keys": [
+    "8600658a7acb5250384c23b3"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 218,
+     "prompt_tokens": 1312,
+     "total_tokens": 1530
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000267": {
+   "cache_keys": [
+    "0bc1fa88b608a4bcb7e14926"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 236,
+     "prompt_tokens": 1372,
+     "total_tokens": 1608
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000282": {
+   "cache_keys": [
+    "fa71af3730434cf47a069ae1"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 241,
+     "prompt_tokens": 1268,
+     "total_tokens": 1509
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000286": {
+   "cache_keys": [
+    "684252959972abfac1e87f91"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 253,
+     "prompt_tokens": 1478,
+     "total_tokens": 1731
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000302": {
+   "cache_keys": [
+    "07309e1b2f269a3900780daa"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 190,
+     "prompt_tokens": 728,
+     "total_tokens": 918
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000333": {
+   "cache_keys": [
+    "a947dd6c9a0c27659e82c32e"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 208,
+     "prompt_tokens": 767,
+     "total_tokens": 975
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000381": {
+   "cache_keys": [
+    "c83fa346fd7fb6863e048f3b"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 227,
+     "prompt_tokens": 1285,
+     "total_tokens": 1512
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000397": {
+   "cache_keys": [
+    "56adad42565090e88edcd25b"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 289,
+     "prompt_tokens": 1483,
+     "total_tokens": 1772
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000451": {
+   "cache_keys": [
+    "77137f08347491e2272e57f3"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 292,
+     "prompt_tokens": 1558,
+     "total_tokens": 1850
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000476": {
+   "cache_keys": [
+    "e606db21917aa1dd08a410ab"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 221,
+     "prompt_tokens": 1328,
+     "total_tokens": 1549
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000510": {
+   "cache_keys": [
+    "35a725acdac3dfa63b5f388b"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 230,
+     "prompt_tokens": 1365,
+     "total_tokens": 1595
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000511": {
+   "cache_keys": [
+    "beae173b673ae836407680b7"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 217,
+     "prompt_tokens": 1347,
+     "total_tokens": 1564
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000545": {
+   "cache_keys": [
+    "38c8ed331dd88caaa3f561ba"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 383,
+     "prompt_tokens": 1888,
+     "total_tokens": 2271
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000546": {
+   "cache_keys": [
+    "7fd204005f4e0535bbd5d933"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 242,
+     "prompt_tokens": 1330,
+     "total_tokens": 1572
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000640": {
+   "cache_keys": [
+    "919db13ccaa36a1528db038f"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 235,
+     "prompt_tokens": 1369,
+     "total_tokens": 1604
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000657": {
+   "cache_keys": [
+    "eb9e9331b57c28fe691ba039"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 225,
+     "prompt_tokens": 1353,
+     "total_tokens": 1578
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000674": {
+   "cache_keys": [
+    "9f8fe4ed81602fcc4599c191"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 272,
+     "prompt_tokens": 1360,
+     "total_tokens": 1632
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000677": {
+   "cache_keys": [
+    "0c712116943b4ac98fd185c1"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 252,
+     "prompt_tokens": 1407,
+     "total_tokens": 1659
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000783": {
+   "cache_keys": [
+    "93520c180351dd28db7cc537"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 229,
+     "prompt_tokens": 1342,
+     "total_tokens": 1571
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000802": {
+   "cache_keys": [
+    "d9d05116d03b211959ae7da6"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 252,
+     "prompt_tokens": 1145,
+     "total_tokens": 1397
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-000923": {
+   "cache_keys": [
+    "3670f044042bb0ce4c6af854"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 263,
+     "prompt_tokens": 1377,
+     "total_tokens": 1640
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001070": {
+   "cache_keys": [
+    "865b50a99accdce1e85c0570"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 218,
+     "prompt_tokens": 1392,
+     "total_tokens": 1610
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001085": {
+   "cache_keys": [
+    "13a4f778a98e654d9bce7d74"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 235,
+     "prompt_tokens": 1348,
+     "total_tokens": 1583
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001102": {
+   "cache_keys": [
+    "a4a7ffd711609b60cab6efd0"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 196,
+     "prompt_tokens": 1274,
+     "total_tokens": 1470
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001158": {
+   "cache_keys": [
+    "741edad867d6fe6cdf16f7d9"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 285,
+     "prompt_tokens": 1121,
+     "total_tokens": 1406
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001199": {
+   "cache_keys": [
+    "4d4c131a030f09bb1d10bb28"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 262,
+     "prompt_tokens": 1407,
+     "total_tokens": 1669
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001203": {
+   "cache_keys": [
+    "3fc7e358adcb687a6185249c"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 228,
+     "prompt_tokens": 812,
+     "total_tokens": 1040
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001212": {
+   "cache_keys": [
+    "8d91823cd26a601f1a8ff77f"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 398,
+     "prompt_tokens": 1796,
+     "total_tokens": 2194
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001253": {
+   "cache_keys": [
+    "aff1407ff54cb4f18f2b2902"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 210,
+     "prompt_tokens": 1192,
+     "total_tokens": 1402
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001294": {
+   "cache_keys": [
+    "6e75cdc1adfc336ab776407c"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 277,
+     "prompt_tokens": 1141,
+     "total_tokens": 1418
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001298": {
+   "cache_keys": [
+    "9bf4a2a24407a1a308558e7b"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 286,
+     "prompt_tokens": 1132,
+     "total_tokens": 1418
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001355": {
+   "cache_keys": [
+    "eae190a09199471524ec54eb"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 204,
+     "prompt_tokens": 1264,
+     "total_tokens": 1468
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001389": {
+   "cache_keys": [
+    "b4d54b0f969a5d6752a252ac"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 321,
+     "prompt_tokens": 1809,
+     "total_tokens": 2130
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001455": {
+   "cache_keys": [
+    "dbd95224046325c31a4f13ba"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 235,
+     "prompt_tokens": 1303,
+     "total_tokens": 1538
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001457": {
+   "cache_keys": [
+    "d7442ce5b242e1f6b05f2c78"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 206,
+     "prompt_tokens": 1365,
+     "total_tokens": 1571
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001529": {
+   "cache_keys": [
+    "92fa5ddafbe0d940b706698a"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 264,
+     "prompt_tokens": 1367,
+     "total_tokens": 1631
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001560": {
+   "cache_keys": [
+    "c6551570b329b017ee38dce5"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 315,
+     "prompt_tokens": 1163,
+     "total_tokens": 1478
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001569": {
+   "cache_keys": [
+    "bb4f4c24d93bb1ede925ccbd"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 239,
+     "prompt_tokens": 1386,
+     "total_tokens": 1625
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001618": {
+   "cache_keys": [
+    "67abe7e5f8bee210104e990c"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 240,
+     "prompt_tokens": 1351,
+     "total_tokens": 1591
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001645": {
+   "cache_keys": [
+    "ba5d83cdba049c0211a44332"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 191,
+     "prompt_tokens": 1266,
+     "total_tokens": 1457
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001829": {
+   "cache_keys": [
+    "5c5feec1192ff488728dbf2c"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 289,
+     "prompt_tokens": 1398,
+     "total_tokens": 1687
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001894": {
+   "cache_keys": [
+    "aa5bcb32cbaabc73c31492a1"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 222,
+     "prompt_tokens": 1350,
+     "total_tokens": 1572
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001969": {
+   "cache_keys": [
+    "198482a3f6cd53c83537a078"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 249,
+     "prompt_tokens": 1324,
+     "total_tokens": 1573
+    }
+   ],
+   "repair_problems": []
+  },
+  "SYN-001970": {
+   "cache_keys": [
+    "f8f8e16fa664cf6f0977e215"
+   ],
+   "model": "gemini-3.5-flash-lite",
+   "usage": [
+    {
+     "completion_tokens": 227,
+     "prompt_tokens": 1221,
+     "total_tokens": 1448
+    }
+   ],
+   "repair_problems": []
+  }
+ },
+ "version": "v2-facts-first",
+ "model": "gemini-3.5-flash-lite",
+ "sample": 0,
+ "last_run": {
+  "prompt_tokens": 66400,
+  "completion_tokens": 12479,
+  "total_tokens": 78879,
+  "calls": 50,
+  "cached": 50
+ }
+}

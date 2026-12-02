@@ -1,0 +1,47 @@
+{
+ "key": "77137f08347491e2272e57f3",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- People are anonymised as Director 1, Shareholder 2 and so on; refer to them that way.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Mutiara Delima Bakery Sdn. Bhd. (SYN-000451)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Food & Beverage, Kuala Lumpur. Business: Mengusahakan kedai kopi dan kafe di Penang.\n- Status: Active. Private limited company, incorporated 28 Aug 1995 (30 years before the record date).\n- Share capital RM 500k.\n- Formerly Gemilang Ventures Sdn. Bhd., renamed 27 Nov 2025.\n\n## Directors and shareholders\n- 5 directors: Director 1 (Managing Director, since Mar 2023); Director 2 (Independent Director, since Aug 2022); Director 3 (Director, since Jun 2010); Director 4 (Executive Director, since Feb 2014); Director 5 (Director, since Oct 1995).\n- Shareholders: Director 1 50.59% (director); Director 3 25.88% (director); Director 4 13.39% (director); Director 5 10.14% (director).\n- Directors together hold 100.0%.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 30 Jun 2024 (18 months before the record date).\n- Audit: FY2022 Audit Firm 4, Unqualified; FY2023 Audit Firm 4, Unqualified; FY2024 Audit Firm 4, Unqualified.\n- Revenue: FY2022 RM 2.3m, FY2023 RM 2.2m, FY2024 RM 2.1m.\n- Gross profit: FY2022 RM 1.3m, FY2023 RM 1.1m, FY2024 RM 1.1m.\n- Operating profit: FY2022 -RM 132k, FY2023 -RM 221k, FY2024 -RM 232k.\n- Profit after tax: FY2022 -RM 180k, FY2023 -RM 267k, FY2024 -RM 276k.\n- Operating cash flow: FY2022 -RM 6k, FY2023 -RM 105k, FY2024 -RM 139k.\n- Cash: FY2022 RM 288k, FY2023 RM 179k, FY2024 RM 128k.\n- Borrowings: FY2022 RM 878k, FY2023 RM 849k, FY2024 RM 787k.\n- Total liabilities: FY2022 RM 1.7m, FY2023 RM 1.9m, FY2024 RM 2.0m.\n- Total equity: FY2022 RM 524k, FY2023 RM 257k, FY2024 -RM 19k.\n- Revenue change FY2022 to FY2024: -10%; latest year on year: -7%.\n- FY2024 ratios: gross margin 52.0%, net margin -13.2%, quick ratio 0.63x, liabilities/equity -106.56x, interest cover -5.37x, debt service cover -0.81x, days sales outstanding 66.\n\n## Litigation\n- 2 court cases: 1 against the company (defendant), 1 brought by it.\n- Against the company: Debt recovery, Sessions Court (Kuala Lumpur), filed 22 Sep 2025, Dismissed, claim RM 107k.\n- Brought by the company: 1 (Debt recovery); 1 settled; total claimed RM 520k.\n\n## Red flags (computed by rules, most severe first)\n- [HIGH] Negative equity of -RM 19k in FY2024: liabilities (RM 2.0m) exceed assets (RM 2.0m).\n- [MEDIUM] FY2024: a net loss of -RM 276k (net margin -13.2%) and negative operating cash flow of -RM 139k. Losses in 3 of 3 years.\n- [MEDIUM] Quick ratio 0.63 in FY2024: liquid assets cover only 63% of current liabilities.\n\n## Context (not red flags)\n- Renamed from Gemilang Ventures Sdn. Bhd. on 27 Nov 2025."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Negative equity of -RM 19k in FY2024 with liabilities of RM 2.0m; FY2024 net loss of -RM 276k, negative operating cash flow of -RM 139k, and 3-year loss streak; Quick ratio of 0.63x in FY2024.\n\n- **Business:** Operates coffee shops and cafes in Penang, headquartered in Kuala Lumpur. Active private limited company incorporated on 28 Aug 1995 with RM 500k share capital and renamed on 27 Nov 2025.\n- **Finances:** FY2024 revenue fell to RM 2.1m (down 10% from RM 2.3m in FY2022). Unprofitable, with FY2024 operating profit at -RM 232k and negative equity of -RM 19k.\n- **People:** Controlled entirely by 5 directors, with Director 1 holding 50.59% as majority shareholder.\n- **Litigation:** 2 court cases total (1 debt recovery case against the company for RM 107k filed on 22 Sep 2025 and dismissed; 1 brought by the company for RM 520k which settled).",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vpCQHp3BZ8eM+Fg0kzXSHVIyxr+972Uz/6WXZXDEMX9y+5me6aj2X6+jPPGG18InNbzTPsIB+/VVvn8XTRXG/4bajkccHGEaA8leTiFnOWEqCQd3AtkL/SBLxuzAT3Rs1/Z4swVyL/ERfCmh+20eA64FDnKARRuZI9KtXYYy59CSBxUfVz1oY2kkT/G7xlNGlb/kaFzBHSDdMYM+g="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796187654,
+  "id": "BaYPa4fOIMuzytMP_eIz",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 292,
+   "prompt_tokens": 1558,
+   "total_tokens": 1850
+  }
+ },
+ "text": "**Red flags:** Negative equity of -RM 19k in FY2024 with liabilities of RM 2.0m; FY2024 net loss of -RM 276k, negative operating cash flow of -RM 139k, and 3-year loss streak; Quick ratio of 0.63x in FY2024.\n\n- **Business:** Operates coffee shops and cafes in Penang, headquartered in Kuala Lumpur. Active private limited company incorporated on 28 Aug 1995 with RM 500k share capital and renamed on 27 Nov 2025.\n- **Finances:** FY2024 revenue fell to RM 2.1m (down 10% from RM 2.3m in FY2022). Unprofitable, with FY2024 operating profit at -RM 232k and negative equity of -RM 19k.\n- **People:** Controlled entirely by 5 directors, with Director 1 holding 50.59% as majority shareholder.\n- **Litigation:** 2 court cases total (1 debt recovery case against the company for RM 107k filed on 22 Sep 2025 and dismissed; 1 brought by the company for RM 520k which settled).",
+ "latency_s": 1.17,
+ "saved_at": "2026-12-02T05:00:54+0000"
+}

@@ -1,0 +1,47 @@
+{
+ "key": "eedb45966db93937b4946cfd",
+ "sample": 0,
+ "request": {
+  "model": "gemini-3.5-flash-lite",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You write the summary a supplier-vetting analyst reads first, to decide whether a company deserves a closer look before the team works with it. The analyst will read the full record afterwards if needed, so the summary's job is to surface what matters, accurately, in under a minute of reading."
+   },
+   {
+    "role": "user",
+    "content": "Write the summary in Markdown, 80 to 120 words in total, in exactly this shape:\n\n**Red flags:** <every red flag, most severe first, separated by semicolons, each with its key number or date>\n\n(or, when there are none, exactly: **Red flags:** None found in the record.)\n\n- **Business:** what it does, where, how old it is, and its status.\n- **Finances:** size, trend, profitability and balance sheet, naming the financial year (e.g. FY2024).\n- **People:** who controls it, and any recent change in directors or owners.\n- **Litigation:** cases against the company versus cases it brought, or \"None on record.\"\n- **Gaps:** what the record doesn't tell you. Leave this bullet out if nothing is missing or dated.\n\nRules:\n- Use only facts in the input. Never guess, and never recommend approving or rejecting the company.\n- Write money as RM with k or m (RM 850k, RM 5.2m) and percentages with at most one decimal.\n- Refer to every person exactly as the input names them (e.g. Director 3), never by their position in a list. Only say directors own the company if the input says which directors hold shares.\n- Output only the summary: no preamble, no code fences.\n\nBelow is a fact sheet computed from the company's record (as of 31 December 2025). Its \"Red flags\" section lists, most severe first, everything that counts as a red flag under the team's rules. Your red-flags line must cover every one of them (you may merge two that describe the same thing) and nothing else: don't promote items from \"Context\" or add red flags of your own. Context items can go in the bullets. Use only numbers that appear in the fact sheet.\n\n# Unity Global Trading Sdn. Bhd. (SYN-000029)\nRecord as of 31 Dec 2025.\n\n## Profile\n- Industry: Retail. Registered in: Selangor. Nature of business (as filed; any place named here may differ from the registered state): Retail of textiles and baju kurung.\n- Status: Active. Private limited company, incorporated 15 Jun 2018 (8 years before the record date).\n- Share capital RM 250k.\n\n## Directors and shareholders\n- 5 directors: Director 1 (Managing Director, since Feb 2021); Director 2 (Independent Director, since Jan 2022); Director 3 (Director, since Nov 2022); Director 4 (Director, since Nov 2025); Director 5 (Executive Director, since Nov 2025).\n- 2 of 5 directors appointed in the 12 months to the record date: Director 4 (Nov 2025), Director 5 (Nov 2025).\n- Shareholders: Director 4 58.25% (director); Director 5 21.22% (director); Director 1 12.21% (director); Director 3 8.32% (director).\n- Largest shareholder: Director 4 (58.25%).\n- Directors holding no shares: Director 2.\n\n## Financials\n- 3 year(s) of accounts, FY2022 to FY2024; latest year ended 30 Jun 2024 (18 months before the record date).\n- Audit: FY2022 Audit Firm 8, Unqualified; FY2023 Audit Firm 8, Unqualified; FY2024 Audit Firm 8, Unqualified.\n- Revenue: FY2022 RM 5.1m, FY2023 RM 5.2m, FY2024 RM 5.4m.\n- Gross profit: FY2022 RM 1.5m, FY2023 RM 1.5m, FY2024 RM 1.9m.\n- Operating profit: FY2022 RM 261k, FY2023 RM 242k, FY2024 RM 244k.\n- Profit after tax: FY2022 RM 114k, FY2023 RM 98k, FY2024 RM 97k.\n- Operating cash flow: FY2022 RM 127k, FY2023 RM 228k, FY2024 RM 114k.\n- Cash: FY2022 RM 378k, FY2023 RM 857k, FY2024 RM 529k.\n- Borrowings: FY2022 RM 2.0m, FY2023 RM 2.1m, FY2024 RM 2.1m.\n- Total liabilities: FY2022 RM 3.4m, FY2023 RM 3.5m, FY2024 RM 3.6m.\n- Total equity: FY2022 RM 4.3m, FY2023 RM 4.4m, FY2024 RM 4.4m.\n- Revenue change FY2022 to FY2024: +4%; latest year on year: +2%.\n- FY2024 ratios: gross margin 35.1%, net margin 1.8%, quick ratio 1.35x, liabilities/equity 0.81x, interest cover 2.10x, debt service cover 1.07x, days sales outstanding 88.\n\n## Litigation\n- No court cases on record.\n\n## Red flags (computed by rules, most severe first)\n- [MEDIUM] Largest shareholder Director 4 (58.25%) only became a director on 30 Nov 2025: a possible recent change of control.\n\n## Context (not red flags)\n- None."
+   }
+  ],
+  "temperature": 0.2
+ },
+ "response": {
+  "choices": [
+   {
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "**Red flags:** Largest shareholder Director 4 (58.25%) only became a director on 30 Nov 2025.\n\n- **Business:** Active private limited company incorporated in Selangor on 15 Jun 2018, retailing textiles and baju kurung with a share capital of RM 250k.\n- **Finances:** FY2024 revenue grew to RM 5.4m with operating profit of RM 244k, profit after tax of RM 97k, cash of RM 529k, borrowings of RM 2.1m, and total equity of RM 4.4m, following three consecutive years of unqualified audits.\n- **People:** Controlled by four directors who hold shares: Director 4 (58.25%), Director 5 (21.22%), Director 1 (12.21%), and Director 3 (8.32%). Director 4 and Director 5 were appointed in Nov 2025.\n- **Litigation:** None on record.",
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqMBCqABAVjVB3s24K9bPKXkCPIcUzz3terJu9cZrW2cH9GgKxf+QKgnkJZJOtxDCdWxmfHMSK4LeKkhhDKrkvMOhgnxYt4GDDvRqNAlj0tYpKP7xTAjAfvPUGo7CmrWRu6n+RsFt4ilkyz/eY1avGE+LYWy01ha6rhtujROJwgi+g73K4dKiUmoqLowLVQCi/lgfRzmz+CdszfCPKWMMCyR3w0QUQ=="
+      }
+     },
+     "role": "assistant"
+    }
+   }
+  ],
+  "created": 1796189186,
+  "id": "AqwPa6TsDIyiytMP4PrgmAQ",
+  "model": "gemini-3.5-flash-lite",
+  "object": "chat.completion",
+  "usage": {
+   "completion_tokens": 230,
+   "prompt_tokens": 1425,
+   "total_tokens": 1655
+  }
+ },
+ "text": "**Red flags:** Largest shareholder Director 4 (58.25%) only became a director on 30 Nov 2025.\n\n- **Business:** Active private limited company incorporated in Selangor on 15 Jun 2018, retailing textiles and baju kurung with a share capital of RM 250k.\n- **Finances:** FY2024 revenue grew to RM 5.4m with operating profit of RM 244k, profit after tax of RM 97k, cash of RM 529k, borrowings of RM 2.1m, and total equity of RM 4.4m, following three consecutive years of unqualified audits.\n- **People:** Controlled by four directors who hold shares: Director 4 (58.25%), Director 5 (21.22%), Director 1 (12.21%), and Director 3 (8.32%). Director 4 and Director 5 were appointed in Nov 2025.\n- **Litigation:** None on record.",
+ "latency_s": 1.26,
+ "saved_at": "2026-12-02T05:26:27+0000"
+}
