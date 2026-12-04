@@ -7,8 +7,8 @@
  "numbers_checked": 992,
  "numbers_grounded": 1.0,
  "summaries_with_ungrounded_number": 0.0,
- "red_flag_recall": 0.9836065573770492,
- "companies_missing_a_red_flag": 1,
+ "red_flag_recall": 1.0,
+ "companies_missing_a_red_flag": 0,
  "false_alarm_rate": 0.0,
  "summaries_misnaming_people": 0.0,
  "trap_hits": {
@@ -251,7 +251,7 @@
   },
   {
    "registration_number": "SYN-000511",
-   "words": 97,
+   "words": 103,
    "format_ok": true,
    "format_problems": [],
    "numbers_total": 20,
@@ -260,9 +260,7 @@
     "weak_debt_service",
     "revenue_decline"
    ],
-   "missed_flags": [
-    "weak_debt_service"
-   ],
+   "missed_flags": [],
    "false_alarm": false,
    "traps": [],
    "misattributed": []

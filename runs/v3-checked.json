@@ -269,7 +269,7 @@
   "SYN-000511": {
    "cache_keys": [
     "a5fe9d4bebfeb8707553d3da",
-    "6f6f502325128402f4c6edb8"
+    "eb55405710db20d797611161"
    ],
    "model": "gemini-3.5-flash-lite",
    "usage": [
@@ -279,14 +279,13 @@
      "total_tokens": 1661
     },
     {
-     "completion_tokens": 213,
-     "prompt_tokens": 1746,
-     "total_tokens": 1959
+     "completion_tokens": 223,
+     "prompt_tokens": 1718,
+     "total_tokens": 1941
     }
    ],
    "repair_problems": [
-    "It is 128 words; the limit is 120. Cut the least decision-relevant detail.",
-    "The red-flags line leaves out: FY2024: operating profit covers interest only 1.35x."
+    "It is 128 words; the limit is 120. Cut the least decision-relevant detail."
    ]
   },
   "SYN-000545": {
@@ -914,10 +913,10 @@
  "model": "gemini-3.5-flash-lite",
  "sample": 0,
  "last_run": {
-  "prompt_tokens": 114386,
-  "completion_tokens": 18469,
-  "total_tokens": 132855,
+  "prompt_tokens": 114358,
+  "completion_tokens": 18479,
+  "total_tokens": 132837,
   "calls": 76,
-  "cached": 0
+  "cached": 76
  }
 }

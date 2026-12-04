@@ -42,7 +42,7 @@ FLAG_PATTERNS = {
     r"debt[- ]to[- ]equity|liabilities/equity|equity[^;]{0,30}(eroded|thin|depleted)|thin equity|"
     r"liabilities[^;]{0,40}(against|versus|vs\.?)[^;]{0,30}equity|equity[^;]{0,40}(against|versus|vs\.?)[^;]{0,30}liabilit",
     "losses_cash": r"loss|negative operating cash|unprofitable|cash burn|operating cash outflow",
-    "weak_debt_service": r"debt service|interest cover|coverage",
+    "weak_debt_service": r"debt service|interest cover|covers? interest|coverage",
     "low_liquidity": r"quick ratio|liquidity|current liabilities|working capital|current ratio",
     "revenue_decline": r"revenue[^;]{0,40}(fell|declin|drop|down|decreas|shr[ai]nk|contract|slump)|"
     r"(fall|declin|drop)\w*[^;]{0,15}revenue",

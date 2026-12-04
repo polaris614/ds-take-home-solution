@@ -1,5 +1,9 @@
 # DS Take-Home: Company Summaries
 
+> **My submission:** [`CASE_STUDY.md`](CASE_STUDY.md) explains what I built and how I evaluated it. The recommended
+> summaries are [`summaries/v3-checked.jsonl`](summaries/v3-checked.jsonl), and the code is in
+> [`summariser/`](summariser/). The original assessment brief follows.
+
 **tl;dr:** Build a system that writes a short summary of a company, then write a case study on how you built it and how you know it works. We give you 50 companies, and you can use all of them or just a sample. Plan for 6 to 8 hours, ideally over a weekend. Free LLM APIs are all you need.
 
 **Who it's for:** early-career data scientists with 0 to 2 years of experience. Fresh graduates are very welcome.

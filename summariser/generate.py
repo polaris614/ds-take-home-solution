@@ -12,6 +12,7 @@ import argparse
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 
 from summariser import llm
 from summariser.checks import repair_feedback
@@ -44,11 +45,8 @@ def main() -> None:
 
     out_name = args.version if args.sample == 0 else f"{args.version}.s{args.sample}"
     out_path = SUMMARIES / f"{out_name}.jsonl"
-    existing: dict[str, str] = {}
-    if out_path.exists():  # keep summaries for companies not in this run
-        for line in out_path.read_text(encoding="utf-8").splitlines():
-            row = json.loads(line)
-            existing[row["registrationNumber"]] = row["summary"]
+    draft_path = SUMMARIES / f"{out_name}-draft.jsonl"
+    existing = _read(out_path)  # keep summaries for companies not in this run
 
     manifest_path = RUNS / f"{out_name}.json"
     manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {"responses": {}}
@@ -95,19 +93,28 @@ def main() -> None:
     order = [c["registrationNumber"] for c in load_companies()]
     SUMMARIES.mkdir(exist_ok=True)
     if spec.get("repair"):  # keep the first drafts too, so the repair step can be measured
-        drafts = {c["registrationNumber"]: clean(r[0].text) for c, (r, _) in zip(companies, results, strict=True)}
-        with (SUMMARIES / f"{out_name}-draft.jsonl").open("w", encoding="utf-8") as f:
-            for reg in order:
-                if reg in drafts:
-                    f.write(json.dumps({"registrationNumber": reg, "summary": drafts[reg]}, ensure_ascii=False) + "\n")
-    with out_path.open("w", encoding="utf-8") as f:
-        for reg in order:
-            if reg in existing:
-                f.write(json.dumps({"registrationNumber": reg, "summary": existing[reg]}, ensure_ascii=False) + "\n")
+        drafts = _read(draft_path)
+        drafts.update({c["registrationNumber"]: clean(r[0].text) for c, (r, _) in zip(companies, results, strict=True)})
+        _write(draft_path, drafts, order)
+    _write(out_path, existing, order)
     manifest.update({"version": args.version, "model": model, "sample": args.sample, "last_run": totals})
     RUNS.mkdir(exist_ok=True)
     manifest_path.write_text(json.dumps(manifest, indent=1), encoding="utf-8")
     print(f"Wrote {out_path.relative_to(SUMMARIES.parent)}: {totals}")
+
+
+def _read(path: Path) -> dict[str, str]:
+    if not path.exists():
+        return {}
+    rows = (json.loads(line) for line in path.read_text(encoding="utf-8").splitlines())
+    return {row["registrationNumber"]: row["summary"] for row in rows}
+
+
+def _write(path: Path, summaries: dict[str, str], order: list[str]) -> None:
+    with path.open("w", encoding="utf-8") as f:
+        for reg in order:
+            if reg in summaries:
+                f.write(json.dumps({"registrationNumber": reg, "summary": summaries[reg]}, ensure_ascii=False) + "\n")
 
 
 if __name__ == "__main__":

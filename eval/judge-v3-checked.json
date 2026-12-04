@@ -333,31 +333,31 @@
   "closer_look_reason": "Although the company is stable with clean audits and zero litigation, its revenue and profitability are in a clear multi-year downward trend, culminating in negative free cash flow in FY2024. Given the small scale and declining operational momentum, they are not an optimal partner."
  },
  "SYN-000511": {
-  "factual_errors": [
-   {
-    "claim": "FY2024 operating profit covers interest only 1.35x",
-    "problem": "The interest coverage ratio (EBIT / Interest Expense) for FY2024 is actually 1.35x based on operating profit, but the summary attributes this metric as operating profit covering interest, whereas standard interest coverage uses EBIT. However, the numeric value 1.35x matches the record's interestCoverageRatio of 1.3484, so this is a minor semantic framing rather than a pure number error."
-   }
-  ],
+  "factual_errors": [],
   "missed_issues": [
    {
-    "issue": "Sharp decline in operating cash flow from RM 91,321 in FY2023 to RM 16,385 in FY2024, coupled with negative free cash flow (-RM 34,197) in FY2024.",
+    "issue": "Free cash flow is negative in FY2024 (-RM 34k) due to falling operating cash flow and ongoing capital expenditure.",
     "importance": "high"
    },
    {
-    "issue": "Razor-thin net profit margins (0.33% in FY2024, yielding a net profit after tax of just RM 3,710 on revenue of over RM 1.1m).",
-    "importance": "medium"
+    "issue": "Debt service coverage ratio has deteriorated significantly, dropping to 1.04 in FY2024, indicating very thin margins to service total debt obligations.",
+    "importance": "high"
    }
   ],
-  "overstated": [],
+  "overstated": [
+   {
+    "claim": "FY2024 operating profit covers interest only 1.35x",
+    "problem": "While technically accurate (1.3484), framing this as the primary red flag misses the broader context of declining revenues and profitability, though the low interest coverage is indeed a valid concern."
+   }
+  ],
   "scores": {
-   "accuracy": 4,
-   "coverage": 3,
+   "accuracy": 5,
+   "coverage": 4,
    "calibration": 4,
    "clarity": 5
   },
   "closer_look": "yes",
-  "closer_look_reason": "While the company is debt-compliant with clean audit opinions and no litigation, its multi-year revenue decline and razor-thin profitability (RM 3,710 net profit in FY2024) combined with dropping operating cash flow warrant a closer look into its operational viability before entering any supplier or partner agreement."
+  "closer_look_reason": "The company shows a clear multi-year downward trend in revenue (down 33%) and razor-thin profitability (PAT of RM 3,710 in FY2024), alongside weak debt service coverage (1.04x) and negative free cash flow. While solvent with decent equity, its operational decline warrants a closer look before entering any commercial partnerships."
  },
  "SYN-000545": {
   "factual_errors": [
