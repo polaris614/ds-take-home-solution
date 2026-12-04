@@ -366,7 +366,9 @@ checks fix those more cheaply and more visibly.
 - **Claude Code** (Anthropic), run in a cloud session, was my pair programmer:
   - It proposed options at each decision point. I chose the purpose (red flags first), the design comparison (raw
     record against facts-first), the evaluation methods and the length.
-  - It wrote most of the code and the labelling page, and the first draft of this case study, which I then edited.
+  - It wrote most of the code and the labelling page, and the first draft of this case study. I reviewed the code,
+    checked the summaries and results against the records, and verified this case study before submitting. I can
+    explain every part of it.
   - It also ran the generation and evaluation.
 - **Google Gemini** (`gemini-3.5-flash-lite`, free tier) writes the summaries and acts as the LLM judge.
   `gemini-3.6-flash` was tried first and dropped because of its daily quota.
